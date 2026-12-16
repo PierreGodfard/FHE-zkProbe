@@ -1,0 +1,2011 @@
+{
+ "commit": "3ac706e",
+ "date": "2026-12-16",
+ "previous_pass": {
+  "commit": "270bfb1",
+  "date": "2026-12-15"
+ },
+ "machines": {
+  "pod": {
+   "gpu": "NVIDIA A100-SXM4-80GB",
+   "cpu": "AMD EPYC 7742, 128 threads",
+   "cpu_quota_cores": 13.6,
+   "python": "3.12.3",
+   "numpy": "2.1.2",
+   "cupy": "14.2.0",
+   "gcc": "13.3.0",
+   "nvidia_driver": "595.112.13"
+  },
+  "workstation": {
+   "cpu": "AMD Ryzen 9 8945HX, 32 threads",
+   "python": "3.14.4",
+   "numpy": "2.3.5",
+   "gcc": "15.2.0"
+  }
+ },
+ "chain_c": [
+  {
+   "preset": "sec128_fast",
+   "batch": 1,
+   "d": 4096,
+   "n": 2560,
+   "n_s": 1024,
+   "N": 2048,
+   "pcs_rate_log2": -3,
+   "pcs_queries": 121,
+   "table_log2": 25,
+   "prover_reps": 7,
+   "prover_s_min": 0.7122,
+   "prover_s_median": 0.7678,
+   "prover_s_max": 0.8207,
+   "prover_per_decision_s_min": 0.7122,
+   "prover_per_decision_s_median": 0.7678,
+   "computation_with_capture_s_min": 0.0789,
+   "computation_without_proof_tfhe_gpu_s_min": 1.4689,
+   "proof_bytes": 328376,
+   "proof_bytes_per_decision": 328376.0,
+   "output_ciphertext_bytes_per_decision": 16392,
+   "sent_bytes_per_decision": 344768.0,
+   "verifier_c_1thread_s_min": 0.6853,
+   "verifier_c_1thread_s_median": 0.7033,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 8.9914,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 99.2,
+   "gpu_pool_end_gib": 6.06,
+   "proof_sha256": "1e4295ed5f3d021e57eb50ea015a9bbe34970f819bf19a18a9e96c50ed8c16f1"
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 4,
+   "d": 4096,
+   "n": 2560,
+   "n_s": 1024,
+   "N": 2048,
+   "pcs_rate_log2": -3,
+   "pcs_queries": 121,
+   "table_log2": 27,
+   "prover_reps": 7,
+   "prover_s_min": 1.1952,
+   "prover_s_median": 1.2677,
+   "prover_s_max": 1.591,
+   "prover_per_decision_s_min": 0.2988,
+   "prover_per_decision_s_median": 0.3169,
+   "computation_with_capture_s_min": 0.1013,
+   "computation_without_proof_tfhe_gpu_s_min": 1.491,
+   "proof_bytes": 395424,
+   "proof_bytes_per_decision": 98856.0,
+   "output_ciphertext_bytes_per_decision": 16392,
+   "sent_bytes_per_decision": 115248.0,
+   "verifier_c_1thread_s_min": 0.6911,
+   "verifier_c_1thread_s_median": 0.7145,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 8.6614,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 97.76,
+   "gpu_pool_end_gib": 19.5,
+   "proof_sha256": "5626e43fb2eb173a7abd490f26cda72f6327f1cdfe24c868a9a70eb128c01448"
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 8,
+   "d": 4096,
+   "n": 2560,
+   "n_s": 1024,
+   "N": 2048,
+   "pcs_rate_log2": -1,
+   "pcs_queries": 241,
+   "table_log2": 28,
+   "prover_reps": 7,
+   "prover_s_min": 1.3654,
+   "prover_s_median": 1.394,
+   "prover_s_max": 1.5988,
+   "prover_per_decision_s_min": 0.1707,
+   "prover_per_decision_s_median": 0.1742,
+   "computation_with_capture_s_min": 0.1471,
+   "computation_without_proof_tfhe_gpu_s_min": 1.4431,
+   "proof_bytes": 663632,
+   "proof_bytes_per_decision": 82954.0,
+   "output_ciphertext_bytes_per_decision": 16392,
+   "sent_bytes_per_decision": 99346.0,
+   "verifier_c_1thread_s_min": 0.7505,
+   "verifier_c_1thread_s_median": 0.7608,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 9.4313,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 98.42,
+   "gpu_pool_end_gib": 13.5,
+   "proof_sha256": "acce3191c17cb61315b062e8088caf88dfecf0158324d684e48cd20c86fe6d9c"
+  },
+  {
+   "preset": "sec128",
+   "batch": 1,
+   "d": 4096,
+   "n": 2560,
+   "n_s": 1024,
+   "N": 2048,
+   "pcs_rate_log2": -3,
+   "pcs_queries": 121,
+   "table_log2": 26,
+   "prover_reps": 7,
+   "prover_s_min": 0.9223,
+   "prover_s_median": 0.9776,
+   "prover_s_max": 1.0049,
+   "prover_per_decision_s_min": 0.9223,
+   "prover_per_decision_s_median": 0.9776,
+   "computation_with_capture_s_min": 0.1082,
+   "computation_without_proof_tfhe_gpu_s_min": 1.4369,
+   "proof_bytes": 367152,
+   "proof_bytes_per_decision": 367152.0,
+   "output_ciphertext_bytes_per_decision": 16392,
+   "sent_bytes_per_decision": 383544.0,
+   "verifier_c_1thread_s_min": 0.7213,
+   "verifier_c_1thread_s_median": 0.7362,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 11.9762,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 98.55,
+   "gpu_pool_end_gib": 10.88,
+   "proof_sha256": "850174aa80cd6f0539553a7fff89fe31108191573076ec34efaacbc52cd5d3ee"
+  },
+  {
+   "preset": "demo",
+   "batch": 1,
+   "d": 4096,
+   "n": 1024,
+   "n_s": 512,
+   "N": 1024,
+   "pcs_rate_log2": -3,
+   "pcs_queries": 121,
+   "table_log2": 24,
+   "prover_reps": 7,
+   "prover_s_min": 0.4442,
+   "prover_s_median": 0.4582,
+   "prover_s_max": 0.4757,
+   "prover_per_decision_s_min": 0.4442,
+   "prover_per_decision_s_median": 0.4582,
+   "computation_with_capture_s_min": 0.0328,
+   "computation_without_proof_tfhe_gpu_s_min": 0.7128,
+   "proof_bytes": 299240,
+   "proof_bytes_per_decision": 299240.0,
+   "output_ciphertext_bytes_per_decision": 8200,
+   "sent_bytes_per_decision": 307440.0,
+   "verifier_c_1thread_s_min": 0.3794,
+   "verifier_c_1thread_s_median": 0.3815,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 2.8535,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 99.69,
+   "gpu_pool_end_gib": 2.59,
+   "proof_sha256": "aaad71503c259e7a4fff68f8d81d0759eb52bbc64f9b42c4fb07b97147e81999"
+  },
+  {
+   "preset": "demo",
+   "batch": 8,
+   "d": 4096,
+   "n": 1024,
+   "n_s": 512,
+   "N": 1024,
+   "pcs_rate_log2": -3,
+   "pcs_queries": 121,
+   "table_log2": 27,
+   "prover_reps": 7,
+   "prover_s_min": 1.0975,
+   "prover_s_median": 1.1194,
+   "prover_s_max": 1.3134,
+   "prover_per_decision_s_min": 0.1372,
+   "prover_per_decision_s_median": 0.1399,
+   "computation_with_capture_s_min": 0.0729,
+   "computation_without_proof_tfhe_gpu_s_min": 0.73,
+   "proof_bytes": 395360,
+   "proof_bytes_per_decision": 49420.0,
+   "output_ciphertext_bytes_per_decision": 8200,
+   "sent_bytes_per_decision": 57620.0,
+   "verifier_c_1thread_s_min": 0.4209,
+   "verifier_c_1thread_s_median": 0.4255,
+   "verifier_c_reps": 7,
+   "verifier_numpy_s_one_run": 2.89,
+   "accepted": true,
+   "wrong_output_rejected": true,
+   "bits_equal_score_signs": true,
+   "outputs_equal_capture_free_computation": true,
+   "pcs_proven_bits": 97.76,
+   "gpu_pool_end_gib": 18.09,
+   "proof_sha256": "8f5cafc37ff286d93c5f2758d690f37a4395b4e818c29d78c37f0e092f4413d1"
+  }
+ ],
+ "deferred": {
+  "n": 3072,
+  "groups": [
+   {
+    "prover": "GPU",
+    "what": "one score proven alone",
+    "tag": "mean",
+    "Q": 1,
+    "proofs_timed": 96,
+    "proof_ms_min": 180.85049279034138,
+    "proof_ms_median": 183.93964669667184,
+    "proof_ms_per_score_median": 183.93964669667184,
+    "ciphertext_ms_per_score": 0.7861393503844738,
+    "ciphertext_batch": 80,
+    "bob_ms_per_score_median": 184.72578604705632,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 301956,
+    "proof_bytes_per_score": 301956.0,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "96 / 96",
+    "verify_numpy_proofs": 16,
+    "verify_numpy_ms_min": 3665.804895106703,
+    "verify_numpy_ms_median": 3762.2820790857077,
+    "verify_numpy_ms_per_score_median": 3762.2820790857077,
+    "verify_native_1_thread_proofs": 96,
+    "verify_native_1_thread_ms_min": 110.4598450474441,
+    "verify_native_1_thread_ms_median": 120.30893214978278,
+    "verify_native_1_thread_ms_per_score_median": 120.30893214978278
+   },
+   {
+    "prover": "GPU",
+    "what": "proof of 16",
+    "tag": "mean",
+    "Q": 16,
+    "proofs_timed": 5,
+    "proof_ms_min": 615.1631018146873,
+    "proof_ms_median": 619.4123546592891,
+    "proof_ms_per_score_median": 38.71327216620557,
+    "ciphertext_ms_per_score": 0.2793019462842494,
+    "ciphertext_batch": 80,
+    "bob_ms_per_score_median": 38.99257411248982,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 508724,
+    "proof_bytes_per_score": 31795.25,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "80 / 80",
+    "verify_numpy_proofs": 5,
+    "verify_numpy_ms_min": 3789.190218783915,
+    "verify_numpy_ms_median": 3827.6897887699306,
+    "verify_numpy_ms_per_score_median": 239.23061179812066,
+    "verify_native_1_thread_proofs": 5,
+    "verify_native_1_thread_ms_min": 145.65572096034884,
+    "verify_native_1_thread_ms_median": 155.47049697488546,
+    "verify_native_1_thread_ms_per_score_median": 9.716906060930341
+   },
+   {
+    "prover": "GPU",
+    "what": "proof of 256",
+    "tag": "token",
+    "Q": 256,
+    "proofs_timed": 5,
+    "proof_ms_min": 2960.9650718048215,
+    "proof_ms_median": 3029.7686867415905,
+    "proof_ms_per_score_median": 11.835033932584338,
+    "ciphertext_ms_per_score": 0.10250857667415403,
+    "ciphertext_batch": 256,
+    "bob_ms_per_score_median": 11.937542509258492,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 1293684,
+    "proof_bytes_per_score": 5053.453125,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "1280 / 1280",
+    "verify_numpy_proofs": 5,
+    "verify_numpy_ms_min": 3240.042932331562,
+    "verify_numpy_ms_median": 3342.754228040576,
+    "verify_numpy_ms_per_score_median": 13.0576337032835,
+    "verify_native_1_thread_proofs": 5,
+    "verify_native_1_thread_ms_min": 327.2208231501281,
+    "verify_native_1_thread_ms_median": 339.20839754864573,
+    "verify_native_1_thread_ms_per_score_median": 1.3250328029243974
+   },
+   {
+    "prover": "GPU",
+    "what": "proof of 256, inside the any-token run",
+    "tag": "any",
+    "Q": 256,
+    "proofs_timed": 31,
+    "proof_ms_min": 2996.0615201853216,
+    "proof_ms_median": 3037.509061396122,
+    "proof_ms_per_score_median": 11.865269771078601,
+    "ciphertext_ms_per_score": 0.12380779349898245,
+    "ciphertext_batch": 7994,
+    "bob_ms_per_score_median": 11.989077564577585,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 1293684,
+    "proof_bytes_per_score": 5053.453125,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "80 / 80",
+    "verify_native_1_thread_proofs": 31,
+    "verify_native_1_thread_ms_min": 383.96802404895425,
+    "verify_native_1_thread_ms_median": 397.6741381920874,
+    "verify_native_1_thread_ms_per_score_median": 1.5534146023128415
+   },
+   {
+    "prover": "CPU, C helpers",
+    "what": "one score proven alone",
+    "tag": "mean",
+    "Q": 1,
+    "proofs_timed": 80,
+    "proof_ms_min": 240.62207527458668,
+    "proof_ms_median": 243.6332677025348,
+    "proof_ms_per_score_median": 243.6332677025348,
+    "ciphertext_ms_per_score": 24.25240953452885,
+    "ciphertext_batch": 80,
+    "bob_ms_per_score_median": 267.88567723706365,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 301956,
+    "proof_bytes_per_score": 301956.0,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "80 / 80",
+    "verify_native_1_thread_proofs": 80,
+    "verify_native_1_thread_ms_min": 111.21576186269522,
+    "verify_native_1_thread_ms_median": 113.81658376194537,
+    "verify_native_1_thread_ms_per_score_median": 113.81658376194537
+   },
+   {
+    "prover": "CPU, C helpers",
+    "what": "proof of 16",
+    "tag": "mean",
+    "Q": 16,
+    "proofs_timed": 5,
+    "proof_ms_min": 1655.4523394443095,
+    "proof_ms_median": 1669.4790688343346,
+    "proof_ms_per_score_median": 104.34244180214591,
+    "ciphertext_ms_per_score": 3.016088285949081,
+    "ciphertext_batch": 80,
+    "bob_ms_per_score_median": 107.358530088095,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 508724,
+    "proof_bytes_per_score": 31795.25,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "80 / 80",
+    "verify_native_1_thread_proofs": 5,
+    "verify_native_1_thread_ms_min": 144.44463467225432,
+    "verify_native_1_thread_ms_median": 152.21222070977092,
+    "verify_native_1_thread_ms_per_score_median": 9.513263794360682
+   },
+   {
+    "prover": "CPU, C helpers",
+    "what": "proof of 256",
+    "tag": "token",
+    "Q": 256,
+    "proofs_timed": 1,
+    "proof_ms_min": 35153.187344782054,
+    "proof_ms_median": 35153.187344782054,
+    "proof_ms_per_score_median": 137.3171380655549,
+    "ciphertext_ms_per_score": 1.0858984878723277,
+    "ciphertext_batch": 256,
+    "bob_ms_per_score_median": 138.40303655342723,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 1293684,
+    "proof_bytes_per_score": 5053.453125,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "256 / 256",
+    "verify_native_1_thread_proofs": 1,
+    "verify_native_1_thread_ms_min": 342.56533719599247,
+    "verify_native_1_thread_ms_median": 342.56533719599247,
+    "verify_native_1_thread_ms_per_score_median": 1.3381458484218456
+   },
+   {
+    "prover": "CPU, C helpers",
+    "what": "proof of 256, inside the any-token run",
+    "tag": "any",
+    "Q": 256,
+    "proofs_timed": 5,
+    "proof_ms_min": 35266.068637836725,
+    "proof_ms_median": 35325.484197586775,
+    "proof_ms_per_score_median": 137.99017264682334,
+    "ciphertext_ms_per_score": 1.0102958458408262,
+    "ciphertext_batch": 1421,
+    "bob_ms_per_score_median": 139.00046849266417,
+    "ciphertext_bytes": 25608,
+    "proof_bytes_per_proof": 1293684,
+    "proof_bytes_per_score": 5053.453125,
+    "bob_keeps_bytes_per_score": 484,
+    "tampered_refused": true,
+    "decisions_equal_plain_rule": "12 / 12",
+    "verify_numpy_proofs": 5,
+    "verify_numpy_ms_min": 4035.1515654474497,
+    "verify_numpy_ms_median": 4099.372911266983,
+    "verify_numpy_ms_per_score_median": 16.01317543463665,
+    "verify_native_1_thread_proofs": 5,
+    "verify_native_1_thread_ms_min": 390.5201884917915,
+    "verify_native_1_thread_ms_median": 392.90039939805865,
+    "verify_native_1_thread_ms_per_score_median": 1.5347671851486666
+   }
+  ],
+  "keys": {
+   "keygen_s": [
+    1.4721509483642876,
+    1.441521949134767,
+    1.439276013057679,
+    1.4265028317458928,
+    1.4460375169292092,
+    1.432656233664602,
+    1.3990135402418673,
+    1.406719759106636,
+    1.5175428087823093,
+    1.455186489969492
+   ],
+   "pk_bytes": 10072352,
+   "key_proof_bytes": 1783220,
+   "prove_gpu_s": [
+    5.124386067967862,
+    4.313289285637438,
+    4.363653850276023,
+    4.326579433865845,
+    4.313936839811504,
+    4.432906625792384
+   ],
+   "bob_session_key_check_s": {
+    "gpu": [
+     1.2722673113457859,
+     1.2560191196389496
+    ],
+    "native": [
+     1.2447968707419932,
+     1.25483557023108
+    ]
+   },
+   "prove_native_s": [
+    12.300182684790343,
+    12.551213929895312,
+    12.31624854914844,
+    12.434691214002669,
+    13.092045206110924,
+    12.858860651962459
+   ],
+   "bob_check_numpy_s": [
+    4.865496078971773,
+    4.8381273271515965,
+    4.832928517833352,
+    4.852269533555955,
+    4.820850424002856
+   ],
+   "bob_check_native_1_thread_s": [
+    1.3035865481942892,
+    1.3061477397568524,
+    1.3125395439565182,
+    1.2963876468129456,
+    1.3066697157919407
+   ]
+  },
+  "phase2": [
+   {
+    "config": "gpu",
+    "tag": "mean",
+    "Q": 1,
+    "decisions": 16,
+    "alice_decrypt_us": 190.29038958251476,
+    "alice_garble_us": 379.96648461557925,
+    "bob_us": 203.80032947286963,
+    "alice_bytes": 2065.0,
+    "bob_bytes_per_batch": 258
+   },
+   {
+    "config": "gpu",
+    "tag": "mean",
+    "Q": 1,
+    "decisions": 80,
+    "alice_decrypt_us": 71.12147868610919,
+    "alice_garble_us": 197.24417361430824,
+    "bob_us": 102.71045030094683,
+    "alice_bytes": 2064.2,
+    "bob_bytes_per_batch": 1290
+   },
+   {
+    "config": "gpu",
+    "tag": "mean",
+    "Q": 16,
+    "decisions": 80,
+    "alice_decrypt_us": 69.15400153957307,
+    "alice_garble_us": 202.06528715789318,
+    "bob_us": 103.88316004537046,
+    "alice_bytes": 2064.2,
+    "bob_bytes_per_batch": 1290
+   },
+   {
+    "config": "gpu",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 52.009230785188265,
+    "alice_garble_us": 163.3746323932428,
+    "bob_us": 83.52174336323515,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   },
+   {
+    "config": "gpu",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 46.89346496888902,
+    "alice_garble_us": 162.4669021111913,
+    "bob_us": 83.12149293487892,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   },
+   {
+    "config": "gpu",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 45.67823816614691,
+    "alice_garble_us": 163.2263829378644,
+    "bob_us": 83.31248136528302,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   },
+   {
+    "config": "gpu",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 46.22098458639812,
+    "alice_garble_us": 162.38216812780593,
+    "bob_us": 83.86990157305263,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   },
+   {
+    "config": "gpu",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 46.464567276416346,
+    "alice_garble_us": 162.473319505807,
+    "bob_us": 83.39118357980624,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   },
+   {
+    "config": "native",
+    "tag": "mean",
+    "Q": 1,
+    "decisions": 80,
+    "alice_decrypt_us": 77.1618913859129,
+    "alice_garble_us": 198.44178459607065,
+    "bob_us": 102.58856345899403,
+    "alice_bytes": 2064.2,
+    "bob_bytes_per_batch": 1290
+   },
+   {
+    "config": "native",
+    "tag": "mean",
+    "Q": 16,
+    "decisions": 80,
+    "alice_decrypt_us": 81.64273458532989,
+    "alice_garble_us": 198.48286174237728,
+    "bob_us": 103.54187688790262,
+    "alice_bytes": 2064.2,
+    "bob_bytes_per_batch": 1290
+   },
+   {
+    "config": "native",
+    "tag": "token",
+    "Q": 256,
+    "decisions": 256,
+    "alice_decrypt_us": 46.615867177024484,
+    "alice_garble_us": 164.2337392695481,
+    "bob_us": 83.25607450387906,
+    "alice_bytes": 2064.0625,
+    "bob_bytes_per_batch": 4128
+   }
+  ],
+  "any_token": [
+   {
+    "prover": "GPU",
+    "prompts": 80,
+    "tokens": 7994,
+    "proofs": 32,
+    "tokens_per_prompt": 99.925,
+    "bob_s_per_prompt": 1.21100731381448,
+    "bob_s_per_100_tokens": 1.211916251002732,
+    "bytes_per_prompt": 3069828.2,
+    "run_wall_s": 98.29479648685083,
+    "verify_native_1_thread_s_per_prompt": 0.16476720632635988,
+    "verify_native_1_thread_s_per_100_tokens": 0.16489087448222156,
+    "phase2_alice_ms_per_prompt": 20.289482088992372,
+    "phase2_bob_ms_per_prompt": 7.614871975965798,
+    "phase2_alice_bytes_per_prompt": 203079.8,
+    "phase2_bob_bytes": 1290,
+    "decisions_equal_plain_rule": "80 / 80",
+    "decisions_equal_labels": "74 / 80"
+   },
+   {
+    "prover": "CPU, C helpers",
+    "prompts": 12,
+    "tokens": 1421,
+    "proofs": 6,
+    "tokens_per_prompt": 118.41666666666667,
+    "bob_s_per_prompt": 17.753223335525643,
+    "bob_s_per_100_tokens": 14.992166082076546,
+    "bytes_per_prompt": 3679102.6666666665,
+    "run_wall_s": 213.31000629020855,
+    "verify_numpy_s_per_prompt": 2.0475698310959465,
+    "verify_numpy_s_per_100_tokens": 1.729123010073987,
+    "verify_native_1_thread_s_per_prompt": 0.20004490475791195,
+    "verify_native_1_thread_s_per_100_tokens": 0.16893306524243093,
+    "phase2_alice_ms_per_prompt": 23.30061172445615,
+    "phase2_bob_ms_per_prompt": 9.196159391043087,
+    "phase2_alice_bytes_per_prompt": 240656.0,
+    "phase2_bob_bytes": 194,
+    "decisions_equal_plain_rule": "12 / 12",
+    "decisions_equal_labels": "12 / 12"
+   }
+  ],
+  "phase2_256": {
+   "runs": 6,
+   "alice_us_min": 208.60315271420404,
+   "alice_us_median": 209.14912693115184,
+   "bob_us_min": 83.12149293487892,
+   "bob_us_median": 83.35183247254463,
+   "alice_bytes_per_decision": 2064.0625,
+   "bob_bytes_per_batch": 4128
+  }
+ },
+ "simple_probe": [
+  {
+   "mode": "score",
+   "T": 1,
+   "d": 4096,
+   "outputs": "1",
+   "prove_pod_gpu_ms_min": 2.691,
+   "prove_pod_gpu_ms_median": 2.714,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 17.809,
+   "prove_pod_cpu_ms_median": 18.003,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 7.3,
+   "prove_workstation_cpu_ms_median": 7.332,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 10.537,
+   "verify_pod_cpu_ms_median": 10.771,
+   "verify_workstation_cpu_ms_min": 4.062,
+   "verify_workstation_cpu_ms_median": 4.087,
+   "proof_bytes": 592
+  },
+  {
+   "mode": "score",
+   "T": 16,
+   "d": 4096,
+   "outputs": "1 pooled score",
+   "prove_pod_gpu_ms_min": 5.84,
+   "prove_pod_gpu_ms_median": 5.871,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 33.154,
+   "prove_pod_cpu_ms_median": 33.365,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 13.777,
+   "prove_workstation_cpu_ms_median": 13.985,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 13.033,
+   "verify_pod_cpu_ms_median": 13.217,
+   "verify_workstation_cpu_ms_min": 5.072,
+   "verify_workstation_cpu_ms_median": 5.107,
+   "proof_bytes": 800
+  },
+  {
+   "mode": "score",
+   "T": 64,
+   "d": 4096,
+   "outputs": "1 pooled score",
+   "prove_pod_gpu_ms_min": 6.075,
+   "prove_pod_gpu_ms_median": 6.219,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 83.266,
+   "prove_pod_cpu_ms_median": 83.723,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 38.648,
+   "prove_workstation_cpu_ms_median": 39.596,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 14.493,
+   "verify_pod_cpu_ms_median": 14.519,
+   "verify_workstation_cpu_ms_min": 5.467,
+   "verify_workstation_cpu_ms_median": 5.491,
+   "proof_bytes": 896
+  },
+  {
+   "mode": "score",
+   "T": 256,
+   "d": 4096,
+   "outputs": "1 pooled score",
+   "prove_pod_gpu_ms_min": 11.623,
+   "prove_pod_gpu_ms_median": 11.694,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 249.996,
+   "prove_pod_cpu_ms_median": 250.615,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 119.995,
+   "prove_workstation_cpu_ms_median": 121.252,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 15.547,
+   "verify_pod_cpu_ms_median": 15.679,
+   "verify_workstation_cpu_ms_min": 5.936,
+   "verify_workstation_cpu_ms_median": 5.972,
+   "proof_bytes": 992
+  },
+  {
+   "mode": "bit_transparent",
+   "T": 1,
+   "d": 4096,
+   "outputs": "1",
+   "prove_pod_gpu_ms_min": 23.074,
+   "prove_pod_gpu_ms_median": 23.299,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 38.341,
+   "prove_pod_cpu_ms_median": 38.806,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 15.597,
+   "prove_workstation_cpu_ms_median": 15.653,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 25.939,
+   "verify_pod_cpu_ms_median": 26.039,
+   "verify_workstation_cpu_ms_min": 10.31,
+   "verify_workstation_cpu_ms_median": 10.362,
+   "proof_bytes": 7368
+  },
+  {
+   "mode": "bit_transparent",
+   "T": 16,
+   "d": 4096,
+   "outputs": "1 pooled bit",
+   "prove_pod_gpu_ms_min": 26.193,
+   "prove_pod_gpu_ms_median": 26.359,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 53.814,
+   "prove_pod_cpu_ms_median": 54.181,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 22.02,
+   "prove_workstation_cpu_ms_median": 22.29,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 28.587,
+   "verify_pod_cpu_ms_median": 28.746,
+   "verify_workstation_cpu_ms_min": 11.329,
+   "verify_workstation_cpu_ms_median": 11.37,
+   "proof_bytes": 7576
+  },
+  {
+   "mode": "bit_transparent",
+   "T": 64,
+   "d": 4096,
+   "outputs": "1 pooled bit",
+   "prove_pod_gpu_ms_min": 26.299,
+   "prove_pod_gpu_ms_median": 26.489,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 104.038,
+   "prove_pod_cpu_ms_median": 104.318,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 46.97,
+   "prove_workstation_cpu_ms_median": 47.811,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 30.166,
+   "verify_pod_cpu_ms_median": 30.348,
+   "verify_workstation_cpu_ms_min": 11.694,
+   "verify_workstation_cpu_ms_median": 11.742,
+   "proof_bytes": 7672
+  },
+  {
+   "mode": "bit_transparent",
+   "T": 256,
+   "d": 4096,
+   "outputs": "1 pooled bit",
+   "prove_pod_gpu_ms_min": 32.045,
+   "prove_pod_gpu_ms_median": 32.278,
+   "prove_pod_gpu_reps": 21,
+   "prove_pod_cpu_ms_min": 270.027,
+   "prove_pod_cpu_ms_median": 271.33,
+   "prove_pod_cpu_reps": 15,
+   "prove_workstation_cpu_ms_min": 128.096,
+   "prove_workstation_cpu_ms_median": 128.793,
+   "prove_workstation_cpu_reps": 15,
+   "verify_pod_cpu_ms_min": 31.017,
+   "verify_pod_cpu_ms_median": 31.367,
+   "verify_workstation_cpu_ms_min": 12.155,
+   "verify_workstation_cpu_ms_median": 12.238,
+   "proof_bytes": 7768
+  },
+  {
+   "mode": "bit_zk",
+   "T": 1,
+   "d": 4096,
+   "outputs": "1",
+   "prove_pod_gpu_ms_min": 32.675,
+   "prove_pod_gpu_ms_median": 33.045,
+   "prove_pod_gpu_reps": 50,
+   "prove_pod_cpu_ms_min": 48.583,
+   "prove_pod_cpu_ms_median": 49.397,
+   "prove_pod_cpu_reps": 50,
+   "prove_workstation_cpu_ms_min": 20.751,
+   "prove_workstation_cpu_ms_median": 20.94,
+   "prove_workstation_cpu_reps": 50,
+   "verify_pod_cpu_ms_min": 30.277,
+   "verify_pod_cpu_ms_median": 30.457,
+   "verify_workstation_cpu_ms_min": 13.404,
+   "verify_workstation_cpu_ms_median": 13.452,
+   "proof_bytes": 230688
+  },
+  {
+   "mode": "bit_zk",
+   "T": 16,
+   "d": 4096,
+   "outputs": "T bits",
+   "prove_pod_gpu_ms_min": 57.903,
+   "prove_pod_gpu_ms_median": 59.1,
+   "prove_pod_gpu_reps": 16,
+   "prove_pod_cpu_ms_min": 144.285,
+   "prove_pod_cpu_ms_median": 145.064,
+   "prove_pod_cpu_reps": 16,
+   "prove_workstation_cpu_ms_min": 71.012,
+   "prove_workstation_cpu_ms_median": 73.047,
+   "prove_workstation_cpu_reps": 16,
+   "verify_pod_cpu_ms_min": 36.172,
+   "verify_pod_cpu_ms_median": 36.712,
+   "verify_workstation_cpu_ms_min": 15.931,
+   "verify_workstation_cpu_ms_median": 15.97,
+   "proof_bytes": 285696
+  },
+  {
+   "mode": "bit_zk",
+   "T": 256,
+   "d": 4096,
+   "outputs": "T bits",
+   "prove_pod_gpu_ms_min": 141.86,
+   "prove_pod_gpu_ms_median": 142.304,
+   "prove_pod_gpu_reps": 10,
+   "prove_pod_cpu_ms_min": 1271.81,
+   "prove_pod_cpu_ms_median": 1298.985,
+   "prove_pod_cpu_reps": 10,
+   "prove_workstation_cpu_ms_min": 693.449,
+   "prove_workstation_cpu_ms_median": 762.864,
+   "prove_workstation_cpu_reps": 10,
+   "verify_pod_cpu_ms_min": 44.041,
+   "verify_pod_cpu_ms_median": 44.478,
+   "verify_workstation_cpu_ms_min": 18.832,
+   "verify_workstation_cpu_ms_median": 18.985,
+   "proof_bytes": 474112
+  }
+ ],
+ "linear_step": {
+  "d": 4096,
+  "n": 2560,
+  "vectors": 1,
+  "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+  "loadavg_start": [
+   "6.42",
+   "7.85",
+   "8.83"
+  ],
+  "cupy": "14.2.0",
+  "numpy": "2.1.2",
+  "A_bytes": 83886080,
+  "time_utc": "2026-12-16 04:40:03",
+  "eval_numpy": {
+   "min_ms": 102.7409,
+   "median_ms": 272.3215,
+   "max_ms": 668.9487,
+   "reps": 5
+  },
+  "prove_numpy": {
+   "min_ms": 1295.283,
+   "median_ms": 1301.3352,
+   "max_ms": 1303.3232,
+   "reps": 5
+  },
+  "verify_numpy": {
+   "min_ms": 1283.4084,
+   "median_ms": 1295.2925,
+   "max_ms": 1302.866,
+   "reps": 5
+  },
+  "eval_gpu_kernels": {
+   "min_ms": 1.6742,
+   "median_ms": 1.6988,
+   "max_ms": 1.8414,
+   "reps": 15
+  },
+  "prove_gpu_kernels": {
+   "min_ms": 10.5884,
+   "median_ms": 10.8204,
+   "max_ms": 12.9967,
+   "reps": 15
+  },
+  "verify_gpu_kernels": {
+   "min_ms": 15.4844,
+   "median_ms": 16.2814,
+   "max_ms": 17.0105,
+   "reps": 15
+  },
+  "proof_bytes": 592,
+  "ciphertext_bytes": 20488,
+  "gpu_equals_numpy": true,
+  "numpy_verifier_accepts_gpu_proof": true,
+  "loadavg_end": [
+   "6.38",
+   "7.77",
+   "8.79"
+  ]
+ },
+ "sign_without_proof": [
+  {
+   "preset": "sec128_fast",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 0.0,
+    "count": 0,
+    "wrong_bits": 0,
+    "model_rate_one_sided": 0.5
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 1.0,
+    "count": 64,
+    "wrong_bits": 5,
+    "mean_dev_noiseless_units": -1.5000000000000853,
+    "std_dev_noiseless_units": 6.111627223932341,
+    "model_rate_one_sided": 0.15865525393145707
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 2.0,
+    "count": 64,
+    "wrong_bits": 3,
+    "mean_dev_noiseless_units": 0.4375000000000391,
+    "std_dev_noiseless_units": 6.416795129565871,
+    "model_rate_one_sided": 0.02275013194817922
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 4.0,
+    "count": 64,
+    "wrong_bits": 0,
+    "mean_dev_noiseless_units": -0.07812499999977263,
+    "std_dev_noiseless_units": 6.625419438716723,
+    "model_rate_one_sided": 3.1671241833119965e-05
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 8.0,
+    "count": 64,
+    "wrong_bits": 0,
+    "mean_dev_noiseless_units": -0.484375,
+    "std_dev_noiseless_units": 5.747917052216553,
+    "model_rate_one_sided": 6.220960574271819e-16
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "noise": {
+    "samples": 1024,
+    "sigma_total_units_measured": 6.36408091508565,
+    "mean_units": 0.32044190927407734,
+    "sigma_units_from_noiseless_centre": 6.364080915083971,
+    "mean_units_from_noiseless_centre": 0.3204419092658579,
+    "max_abs_units_from_noiseless_centre": 22.714480235757037,
+    "output_residual": "signed, centred, from the expected phase +-p/8 of the switched bit",
+    "max_abs_units": 22.714480236033523,
+    "sigma_total_units_model": 6.436083986689765,
+    "sigma_br_measured": 325387069633787.0,
+    "sigma_br_model": 325019307223756.25,
+    "max_abs_br": 1126785364916519.0,
+    "out_value": 2.305843008676823e+18,
+    "max_abs_br_over_out_value": 0.000488665256340721
+   },
+   "far": {
+    "count": 1024,
+    "excluded_band_sigmas": 8.0,
+    "excluded_band_fraction_of_score_max": 0.025142489455816312,
+    "wrong_bits": 0,
+    "bit_differs_from_switched_phase": 0,
+    "seconds": 8.719214661046863
+   }
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 1,
+   "reps": 5,
+   "total_s_min": 1.4788329247385263,
+   "total_s_median": 1.483396994881332,
+   "ms_per_bootstrap_median": 1483.396994881332,
+   "bootstraps_per_s_median": 0.6741283711984313,
+   "steps_1_3_s": 0.09557598363608122,
+   "pool_gib": 0.8777008056640625,
+   "bits_ok": true
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 64,
+   "reps": 5,
+   "total_s_min": 1.5677612209692597,
+   "total_s_median": 1.586024358868599,
+   "ms_per_bootstrap_median": 24.78163060732186,
+   "bootstraps_per_s_median": 40.35246977269304,
+   "steps_1_3_s": 0.14631538139656186,
+   "pool_gib": 1.0227208137512207,
+   "bits_ok": true
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 256,
+   "reps": 5,
+   "total_s_min": 2.1870668889023364,
+   "total_s_median": 2.1908851778134704,
+   "ms_per_bootstrap_median": 8.558145225833869,
+   "bootstraps_per_s_median": 116.84774838610714,
+   "steps_1_3_s": 0.3667370858602226,
+   "pool_gib": 1.4636402130126953,
+   "bits_ok": true
+  },
+  {
+   "preset": "sec128_fast",
+   "batch": 1024,
+   "reps": 5,
+   "total_s_min": 8.641850779298693,
+   "total_s_median": 8.67666697083041,
+   "ms_per_bootstrap_median": 8.473307588701573,
+   "bootstraps_per_s_median": 118.01766777986603,
+   "steps_1_3_s": 1.4009518441744149,
+   "pool_gib": 3.2273178100585938,
+   "bits_ok": true
+  },
+  {
+   "preset": "demo",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 0.0,
+    "count": 0,
+    "wrong_bits": 0,
+    "model_rate_one_sided": 0.5
+   }
+  },
+  {
+   "preset": "demo",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 1.0,
+    "count": 64,
+    "wrong_bits": 6,
+    "mean_dev_noiseless_units": -1.203125,
+    "std_dev_noiseless_units": 4.158891836535253,
+    "model_rate_one_sided": 0.15865525393145707
+   }
+  },
+  {
+   "preset": "demo",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 2.0,
+    "count": 64,
+    "wrong_bits": 2,
+    "mean_dev_noiseless_units": -0.640625,
+    "std_dev_noiseless_units": 4.833446143346538,
+    "model_rate_one_sided": 0.02275013194817922
+   }
+  },
+  {
+   "preset": "demo",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 4.0,
+    "count": 64,
+    "wrong_bits": 0,
+    "mean_dev_noiseless_units": -0.06249999999996092,
+    "std_dev_noiseless_units": 4.00215967411451,
+    "model_rate_one_sided": 3.1671241833119965e-05
+   }
+  },
+  {
+   "preset": "demo",
+   "near_wrap_chain": {
+    "offset_sigmas_nominal": 8.0,
+    "count": 64,
+    "wrong_bits": 0,
+    "mean_dev_noiseless_units": -0.23437499999996625,
+    "std_dev_noiseless_units": 3.3262344570640905,
+    "model_rate_one_sided": 6.220960574271819e-16
+   }
+  },
+  {
+   "preset": "demo",
+   "noise": {
+    "samples": 1024,
+    "sigma_total_units_measured": 4.47176829092436,
+    "mean_units": 0.0008848961388544518,
+    "sigma_units_from_noiseless_centre": 4.471768290945069,
+    "mean_units_from_noiseless_centre": 0.0008848961256068266,
+    "max_abs_units_from_noiseless_centre": 16.00933689286694,
+    "output_residual": "signed, centred, from the expected phase +-p/8 of the switched bit",
+    "max_abs_units": 16.00933689329395,
+    "sigma_total_units_model": 4.537172861978489,
+    "sigma_br_measured": 6.10144262532413e+16,
+    "sigma_br_model": 5.8835676902481864e+16,
+    "max_abs_br": 1.9780790688572854e+17,
+    "out_value": 2.305843008676823e+18,
+    "max_abs_br_over_out_value": 0.0857855049721004
+   },
+   "far": {
+    "count": 1024,
+    "excluded_band_sigmas": 8.0,
+    "excluded_band_fraction_of_score_max": 0.0354488252654789,
+    "wrong_bits": 0,
+    "bit_differs_from_switched_phase": 0,
+    "seconds": 3.6423064288683236
+   }
+  },
+  {
+   "preset": "demo",
+   "batch": 1,
+   "reps": 5,
+   "total_s_min": 0.7291133077815175,
+   "total_s_median": 0.7388780391775072,
+   "ms_per_bootstrap_median": 738.8780391775072,
+   "bootstraps_per_s_median": 1.3534033317774128,
+   "steps_1_3_s": 0.01951203914359212,
+   "pool_gib": 0.25012969970703125,
+   "bits_ok": true
+  },
+  {
+   "preset": "demo",
+   "batch": 64,
+   "reps": 5,
+   "total_s_min": 0.761128616053611,
+   "total_s_median": 0.7688193870708346,
+   "ms_per_bootstrap_median": 12.012802922981791,
+   "bootstraps_per_s_median": 83.24451890298573,
+   "steps_1_3_s": 0.04034935403615236,
+   "pool_gib": 0.32825469970703125,
+   "bits_ok": true
+  },
+  {
+   "preset": "demo",
+   "batch": 256,
+   "reps": 5,
+   "total_s_min": 0.9674435211345553,
+   "total_s_median": 0.968491846229881,
+   "ms_per_bootstrap_median": 3.783171274335473,
+   "bootstraps_per_s_median": 264.3285031221996,
+   "steps_1_3_s": 0.13423589803278446,
+   "pool_gib": 0.7423171997070312,
+   "bits_ok": true
+  },
+  {
+   "preset": "demo",
+   "batch": 1024,
+   "reps": 5,
+   "total_s_min": 3.5589731791988015,
+   "total_s_median": 3.5633413991890848,
+   "ms_per_bootstrap_median": 3.4798255851455906,
+   "bootstraps_per_s_median": 287.37072463307425,
+   "steps_1_3_s": 0.47837971709668636,
+   "pool_gib": 2.2501296997070312,
+   "bits_ok": true
+  }
+ ],
+ "differences_over_10_percent_against_previous_pass": [
+  {
+   "figure": "chain sec128_fast B=1 rate 1/8 verifier C median",
+   "idle": 0.7033,
+   "earlier": 0.6388,
+   "change_pct": 10.1
+  },
+  {
+   "figure": "chain sec128_fast B=1 rate 1/8 verifier numpy",
+   "idle": 8.9914,
+   "earlier": 7.5457,
+   "change_pct": 19.2
+  },
+  {
+   "figure": "chain sec128_fast B=4 rate 1/8 verifier numpy",
+   "idle": 8.6614,
+   "earlier": 7.4428,
+   "change_pct": 16.4
+  },
+  {
+   "figure": "chain sec128_fast B=8 rate 1/2 verifier numpy",
+   "idle": 9.4313,
+   "earlier": 7.5601,
+   "change_pct": 24.8
+  },
+  {
+   "figure": "chain sec128 B=1 rate 1/8 verifier numpy",
+   "idle": 11.9762,
+   "earlier": 10.2938,
+   "change_pct": 16.3
+  },
+  {
+   "figure": "chain demo B=1 rate 1/8 verifier numpy",
+   "idle": 2.8535,
+   "earlier": 2.3727,
+   "change_pct": 20.3
+  },
+  {
+   "figure": "chain demo B=8 rate 1/8 verifier numpy",
+   "idle": 2.89,
+   "earlier": 2.4196,
+   "change_pct": 19.4
+  },
+  {
+   "figure": "deferred gpu mean Q=1 verify numpy median",
+   "idle": 3762.2820790857077,
+   "earlier": 2860.1214895606972,
+   "change_pct": 31.5
+  },
+  {
+   "figure": "deferred gpu mean Q=16 verify numpy median",
+   "idle": 3827.6897887699306,
+   "earlier": 2907.207709737122,
+   "change_pct": 31.7
+  },
+  {
+   "figure": "deferred gpu token Q=256 proof median per proof",
+   "idle": 3029.7686867415905,
+   "earlier": 2648.484660196118,
+   "change_pct": 14.4
+  },
+  {
+   "figure": "deferred gpu token Q=256 verify numpy median",
+   "idle": 3342.754228040576,
+   "earlier": 2602.2107049357146,
+   "change_pct": 28.5
+  },
+  {
+   "figure": "deferred gpu any Q=256 proof median per proof",
+   "idle": 3037.509061396122,
+   "earlier": 2644.882696098648,
+   "change_pct": 14.8
+  },
+  {
+   "figure": "deferred gpu any Q=256 ciphertext per score",
+   "idle": 0.12380779349898245,
+   "earlier": 0.11223790805865137,
+   "change_pct": 10.3
+  },
+  {
+   "figure": "deferred native mean Q=1 ciphertext per score",
+   "idle": 24.25240953452885,
+   "earlier": 9.996836149366572,
+   "change_pct": 142.6
+  },
+  {
+   "figure": "deferred native mean Q=16 ciphertext per score",
+   "idle": 3.016088285949081,
+   "earlier": 1.4964859874453396,
+   "change_pct": 101.5
+  },
+  {
+   "figure": "deferred native token Q=256 ciphertext per score",
+   "idle": 1.0858984878723277,
+   "earlier": 0.9482130349169893,
+   "change_pct": 14.5
+  },
+  {
+   "figure": "deferred native any Q=256 ciphertext per score",
+   "idle": 1.0102958458408262,
+   "earlier": 0.8758129014579198,
+   "change_pct": 15.4
+  },
+  {
+   "figure": "deferred native any Q=256 verify numpy median",
+   "idle": 4099.372911266983,
+   "earlier": 3125.6896619452164,
+   "change_pct": 31.2
+  },
+  {
+   "figure": "deferred native any Q=256 verify C median",
+   "idle": 392.90039939805865,
+   "earlier": 354.4617472216487,
+   "change_pct": 10.8
+  },
+  {
+   "figure": "deferred any-token Bob gpu per 100 tokens",
+   "idle": 1.211916251002732,
+   "earlier": 1.0512349994797567,
+   "change_pct": 15.3
+  },
+  {
+   "figure": "deferred keygen",
+   "idle": 1.440398981096223,
+   "earlier": 1.250590410490986,
+   "change_pct": 15.2
+  },
+  {
+   "figure": "deferred key proof GPU",
+   "idle": 4.345116642070934,
+   "earlier": 3.7048795004957356,
+   "change_pct": 17.3
+  },
+  {
+   "figure": "deferred key proof CPU",
+   "idle": 12.49295257194899,
+   "earlier": 10.806988585973158,
+   "change_pct": 15.6
+  },
+  {
+   "figure": "deferred key check numpy",
+   "idle": 4.8381273271515965,
+   "earlier": 4.024898978997953,
+   "change_pct": 20.2
+  },
+  {
+   "figure": "plain zk-probe score T=64 prover pod CPU (best)",
+   "idle": 83.266,
+   "earlier": 72.542,
+   "change_pct": 14.8
+  },
+  {
+   "figure": "plain zk-probe score T=256 prover pod CPU (best)",
+   "idle": 249.996,
+   "earlier": 208.601,
+   "change_pct": 19.8
+  },
+  {
+   "figure": "plain zk-probe bit_transparent T=64 prover pod CPU (best)",
+   "idle": 104.038,
+   "earlier": 93.733,
+   "change_pct": 11.0
+  },
+  {
+   "figure": "plain zk-probe bit_transparent T=256 prover pod CPU (best)",
+   "idle": 270.027,
+   "earlier": 230.208,
+   "change_pct": 17.3
+  },
+  {
+   "figure": "linear step prove_gpu_kernels (min)",
+   "idle": 10.5884,
+   "earlier": 9.5852,
+   "change_pct": 10.5
+  },
+  {
+   "figure": "linear step eval_numpy (min)",
+   "idle": 102.7409,
+   "earlier": 90.6192,
+   "change_pct": 13.4
+  },
+  {
+   "figure": "linear step prove_numpy (min)",
+   "idle": 1295.283,
+   "earlier": 971.9448,
+   "change_pct": 33.3
+  },
+  {
+   "figure": "linear step verify_numpy (min)",
+   "idle": 1283.4084,
+   "earlier": 969.3659,
+   "change_pct": 32.4
+  }
+ ],
+ "pod_steps": {
+  "steps": [
+   {
+    "step": "sanity",
+    "start_utc": "04:13:21",
+    "loadavg_before": [
+     5.4,
+     7.19,
+     8.39
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 36,
+    "end_utc": "04:13:57",
+    "loadavg_after": [
+     20.92,
+     11.19,
+     9.7
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 26 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "chain_sec128_fast",
+    "start_utc": "04:13:57",
+    "loadavg_before": [
+     20.92,
+     11.19,
+     9.7
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 42 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 73,
+    "end_utc": "04:15:10",
+    "loadavg_after": [
+     10.67,
+     10.09,
+     9.42
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 36 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "chain_sec128_fast_r2",
+    "start_utc": "04:15:10",
+    "loadavg_before": [
+     11.02,
+     10.17,
+     9.45
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 44,
+    "end_utc": "04:15:55",
+    "loadavg_after": [
+     8.91,
+     9.73,
+     9.33
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 2 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "chain_sec128",
+    "start_utc": "04:15:55",
+    "loadavg_before": [
+     8.91,
+     9.73,
+     9.33
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 67,
+    "end_utc": "04:17:02",
+    "loadavg_after": [
+     8.57,
+     9.76,
+     9.39
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 18 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "chain_demo",
+    "start_utc": "04:17:02",
+    "loadavg_before": [
+     8.57,
+     9.76,
+     9.39
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 25 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 43,
+    "end_utc": "04:17:45",
+    "loadavg_after": [
+     7.51,
+     9.37,
+     9.28
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 1 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "deferred_gpu",
+    "start_utc": "04:17:45",
+    "loadavg_before": [
+     7.51,
+     9.37,
+     9.28
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 1 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 742,
+    "end_utc": "04:30:07",
+    "loadavg_after": [
+     13.68,
+     10.75,
+     9.98
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 4 MiB, 8 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "deferred_cpu",
+    "start_utc": "04:30:08",
+    "loadavg_before": [
+     13.68,
+     10.75,
+     9.98
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 4 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 489,
+    "end_utc": "04:38:17",
+    "loadavg_after": [
+     6.8,
+     8.41,
+     9.11
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "simple_gpu",
+    "start_utc": "04:38:18",
+    "loadavg_before": [
+     6.8,
+     8.41,
+     9.11
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 34,
+    "end_utc": "04:38:52",
+    "loadavg_after": [
+     6.82,
+     8.22,
+     9.02
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "simple_cpu",
+    "start_utc": "04:38:52",
+    "loadavg_before": [
+     6.82,
+     8.22,
+     9.02
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 12 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 70,
+    "end_utc": "04:40:02",
+    "loadavg_after": [
+     6.42,
+     7.85,
+     8.83
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "linear",
+    "start_utc": "04:40:02",
+    "loadavg_before": [
+     6.42,
+     7.85,
+     8.83
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 18,
+    "end_utc": "04:40:20",
+    "loadavg_after": [
+     6.38,
+     7.77,
+     8.79
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "linear_driver",
+    "start_utc": "04:40:20",
+    "loadavg_before": [
+     6.38,
+     7.77,
+     8.79
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 9 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 6,
+    "end_utc": "04:40:26",
+    "loadavg_after": [
+     6.25,
+     7.7,
+     8.76
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "sign_sec128_fast",
+    "start_utc": "04:40:26",
+    "loadavg_before": [
+     6.25,
+     7.7,
+     8.76
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 9 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 253,
+    "end_utc": "04:44:39",
+    "loadavg_after": [
+     5.63,
+     6.69,
+     8.09
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 50 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "sign_demo",
+    "start_utc": "04:44:39",
+    "loadavg_before": [
+     5.63,
+     6.69,
+     8.09
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 67,
+    "end_utc": "04:45:46",
+    "loadavg_after": [
+     4.62,
+     6.19,
+     7.82
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 4 %",
+    "gpu_processes_after": ""
+   },
+   {
+    "step": "deferred_gpu_rerun",
+    "start_utc": "04:49:34",
+    "loadavg_before": [
+     6.59,
+     6.64,
+     7.66
+    ],
+    "gpu_before": "NVIDIA A100-SXM4-80GB, 0 MiB, 0 %",
+    "gpu_processes_before": "",
+    "rc": 0,
+    "seconds": 459,
+    "end_utc": "04:57:13",
+    "loadavg_after": [
+     5.59,
+     6.95,
+     7.59
+    ],
+    "gpu_after": "NVIDIA A100-SXM4-80GB, 0 MiB, 8 %",
+    "gpu_processes_after": ""
+   }
+  ],
+  "loadavg_min": 4.62,
+  "loadavg_max": 20.92
+ },
+ "tests": {
+  "workstation_full_suite": [
+   {
+    "file": "tests/test_any_token.py",
+    "result": "PASS",
+    "last_line": "ALL ANY-TOKEN TESTS PASSED  (210s, mode default)"
+   },
+   {
+    "file": "tests/test_basefold.py",
+    "result": "PASS",
+    "last_line": "ALL BASEFOLD TESTS PASSED (825 checks) in 21.7s"
+   },
+   {
+    "file": "tests/test_chain_c.py",
+    "result": "PASS",
+    "last_line": "total 121.7s"
+   },
+   {
+    "file": "tests/test_committed.py",
+    "result": "PASS",
+    "last_line": "[range cheat fake_S] rejected: sumcheck: round 0 sum check failed"
+   },
+   {
+    "file": "tests/test_composition.py",
+    "result": "PASS",
+    "last_line": "tampering: 21 single-element modifications + Merkle path + swap, all rejected"
+   },
+   {
+    "file": "tests/test_core_crosscheck.py",
+    "result": "PASS",
+    "last_line": "SUMMARY ./tests/..: 6/6 checks passed"
+   },
+   {
+    "file": "tests/test_core.py",
+    "result": "PASS",
+    "last_line": "[standard preset d=4096 n=2560] prover 1.645s  verifier(+stub) 1.627s  proof 592 bytes  score 310103"
+   },
+   {
+    "file": "tests/test_deferred_e2e.py",
+    "result": "PASS",
+    "last_line": "OK (skipped=1)"
+   },
+   {
+    "file": "tests/test_deferred_keyproof.py",
+    "result": "PASS",
+    "last_line": "OK (skipped=1)"
+   },
+   {
+    "file": "tests/test_deferred_proof.py",
+    "result": "PASS",
+    "last_line": "OK (skipped=1)"
+   },
+   {
+    "file": "tests/test_deferred.py",
+    "result": "PASS",
+    "last_line": "OK"
+   },
+   {
+    "file": "tests/test_delegate.py",
+    "result": "PASS",
+    "last_line": "d=4096 n=1024 m1=8 (R=256 rows, K=32768 cols) t=241: setup Bob 41.56s, Alice's own check 26.06s | prover overh"
+   },
+   {
+    "file": "tests/test_end_to_end.py",
+    "result": "PASS",
+    "last_line": "test_end_to_end PASSED"
+   },
+   {
+    "file": "tests/test_gpu.py",
+    "result": "PASS",
+    "last_line": "OK (skipped=5)"
+   },
+   {
+    "file": "tests/test_hardening.py",
+    "result": "PASS",
+    "last_line": "test_hardening PASSED (16 tests, 1 skipped, 9.6 s)"
+   },
+   {
+    "file": "tests/test_lwe_boot.py",
+    "result": "PASS",
+    "last_line": "OK (skipped=1)"
+   },
+   {
+    "file": "tests/test_meanpool.py",
+    "result": "PASS",
+    "last_line": "test_meanpool PASSED (T = 204, d = [3584, 4096])"
+   },
+   {
+    "file": "tests/test_native.py",
+    "result": "PASS",
+    "last_line": "OK"
+   },
+   {
+    "file": "tests/test_params_128.py",
+    "result": "PASS",
+    "last_line": "ALL TESTS PASSED"
+   },
+   {
+    "file": "tests/test_pbsproof_c.py",
+    "result": "PASS",
+    "last_line": "OK: 53 tests, 0 failures, 0 errors, 3 skipped, 100.1s"
+   },
+   {
+    "file": "tests/test_pcs_policy.py",
+    "result": "PASS",
+    "last_line": "test_pcs_policy PASSED"
+   },
+   {
+    "file": "tests/test_pcs.py",
+    "result": "PASS",
+    "last_line": "ALL PCS TESTS PASSED in 36.2s"
+   },
+   {
+    "file": "tests/test_review_fixes_deferred.py",
+    "result": "PASS",
+    "last_line": "OK"
+   },
+   {
+    "file": "tests/test_review_fixes_linear.py",
+    "result": "PASS",
+    "last_line": "OK"
+   },
+   {
+    "file": "tests/test_simple_probe.py",
+    "result": "PASS",
+    "last_line": "ok test_review_b6_masked_activations_bind_once"
+   },
+   {
+    "file": "tests/test_tfhe_gpu.py",
+    "result": "PASS",
+    "last_line": "SKIP: no CuPy / CUDA device"
+   },
+   {
+    "file": "tests/test_threshold.py",
+    "result": "PASS",
+    "last_line": "ALL TESTS PASSED"
+   },
+   {
+    "file": "tests/test_zkproof.py",
+    "result": "PASS",
+    "last_line": "OK"
+   },
+   {
+    "file": "tests/cuda/test_reference.py",
+    "result": "PASS",
+    "last_line": "OK"
+   }
+  ],
+  "pod": [
+   {
+    "rc": 0,
+    "seconds": 5.6,
+    "command": "g++ -std=c++14 -O2 tests/cuda/host_test.cpp -o final_logs/tests/host_test && python3 -B tests/cuda/gen_vectors.py | final_logs/tests/host_test",
+    "last_line": "PASS: 56 cases, 226796 field elements"
+   },
+   {
+    "rc": 0,
+    "seconds": 1.2,
+    "command": "g++ -std=c++14 -O2 tests/cuda/pcs_host_test.cpp -o final_logs/tests/pcs_host_test && python3 -B tests/cuda/gen_pcs_vectors.py | final_logs/tests/pcs_host_test",
+    "last_line": "PASS: 4 known SHA-256 vectors and 34 hashlib/Ligero vector cases"
+   },
+   {
+    "rc": 0,
+    "seconds": 1.9,
+    "command": "python3 -B tests/cuda/fri_host.py",
+    "last_line": "FRI serial kernels OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 2.2,
+    "command": "python3 -B tests/cuda/sc_host.py",
+    "last_line": "Blind-rotation serial kernels OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 0.8,
+    "command": "python3 -B tests/cuda/lwe_boot_host.py",
+    "last_line": "Plain LWE serial kernels OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 4.3,
+    "command": "python3 -B -W ignore tests/cuda/test_reference.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 4.2,
+    "command": "python3 -B -W ignore tests/cuda/test_kernels_gpu.py",
+    "last_line": "entries=2^24  base_ext=0.342  ext_ext=0.662"
+   },
+   {
+    "rc": 0,
+    "seconds": 12.4,
+    "command": "python3 -B -W ignore tests/cuda/test_pcs_gpu.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 15.2,
+    "command": "python3 -B -W ignore tests/cuda/test_fri_kernels_gpu.py",
+    "last_line": "Installed BaseFold proofs byte-identical and verified, paired folds OK"
+   },
+   {
+    "rc": 1,
+    "seconds": 5.3,
+    "command": "python3 -B -W ignore tests/cuda/test_sc_kernels_gpu.py",
+    "last_line": "TypeError: prove_blind_rotation_batch() missing 1 required keyword-only argument: 'context'"
+   },
+   {
+    "rc": 0,
+    "seconds": 10.8,
+    "command": "python3 -B -W ignore tests/test_gpu.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 35.9,
+    "command": "python3 -B -W ignore tests/test_tfhe_gpu.py",
+    "last_line": "all GPU bootstrap tests passed"
+   },
+   {
+    "rc": 0,
+    "seconds": 45.0,
+    "command": "python3 -B -W ignore tests/test_basefold.py",
+    "last_line": "ALL BASEFOLD TESTS PASSED (981 checks) in 44.2s"
+   },
+   {
+    "rc": 0,
+    "seconds": 115.6,
+    "command": "python3 -B -W ignore tests/test_pbsproof_c.py --gpu TestGpu",
+    "last_line": "OK: 3 tests, 0 failures, 0 errors, 0 skipped, 114.8s"
+   },
+   {
+    "rc": 1,
+    "seconds": 5.9,
+    "command": "python3 -B -W ignore tests/test_chain_c.py --gpu TestGpu",
+    "last_line": "total 5.1s"
+   },
+   {
+    "rc": 0,
+    "seconds": 15.7,
+    "command": "python3 -B -W ignore tests/test_deferred.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 28.5,
+    "command": "python3 -B -W ignore tests/test_deferred_proof.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 25.5,
+    "command": "python3 -B -W ignore tests/test_deferred_e2e.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 112.1,
+    "command": "python3 -B -W ignore tests/test_deferred_keyproof.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 44.1,
+    "command": "python3 -B -W ignore tests/test_simple_probe.py",
+    "last_line": "ok test_review_b6_masked_activations_bind_once"
+   },
+   {
+    "rc": 0,
+    "seconds": 15.7,
+    "command": "python3 -B -W ignore tests/test_hardening.py",
+    "last_line": "test_hardening PASSED (16 tests, 1 skipped, 15.1 s)"
+   },
+   {
+    "rc": 0,
+    "seconds": 19.7,
+    "command": "python3 -B -W ignore tests/test_native.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 8.4,
+    "command": "python3 -B -W ignore tests/test_lwe_boot.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 3.1,
+    "command": "python3 -B -W ignore tests/test_review_fixes_deferred.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 0.7,
+    "command": "python3 -B -W ignore tests/test_review_fixes_linear.py",
+    "last_line": "OK"
+   },
+   {
+    "rc": 0,
+    "seconds": 455.4,
+    "command": "TMPDIR=final_logs/tests/fast TEST_TIMEOUT=900 scripts/run_all_tests.sh --fast",
+    "last_line": "logs: final_logs/tests/fast/zkprobe-tests-uPlfsc"
+   }
+  ],
+  "workstation_passed": "29 / 29",
+  "pod_passed": "24 / 26",
+  "workstation_core_crosscheck": "tests/test_core_crosscheck.py: 6/6 checks passed (in the full suite)"
+ }
+}

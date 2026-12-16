@@ -1,0 +1,4001 @@
+{
+ "note": "simple zk-probe, three modes (score, bit transparent, bit zero-knowledge), re-measured 2026-12-15 after the review fixes; times in ms; *_best = minimum, *_med = median over the repetitions; see bench/simple_probe.md. Sections per run: modes (d = 4096, 3584, one vector), score and bit (token pooling grids), tokens (zero-knowledge mode, T vectors in one proof).",
+ "workstation_cpu": {
+  "environment": {
+   "backend": "numpy",
+   "python": "3.14.4",
+   "numpy": "2.3.5",
+   "loadavg_start": [
+    2.93,
+    3.65,
+    3.02
+   ],
+   "cpu_threads": 32,
+   "utc": "2026-12-15 21:13:21",
+   "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+   "loadavg_end": [
+    3.74,
+    3.76,
+    3.09
+   ]
+  },
+  "modes": [
+   {
+    "d": 4096,
+    "T": 1,
+    "c": -12345,
+    "reps": 15,
+    "backend": "numpy",
+    "score": {
+     "prove_best": 7.399,
+     "prove_med": 7.464,
+     "verify_best": 4.199,
+     "verify_med": 4.275,
+     "proof_bytes": 592,
+     "parts": {
+      "sumcheck rounds": 576,
+      "y": 16
+     },
+     "digest": "0c4ad771048d9e36"
+    },
+    "bit_transparent": {
+     "prove_best": 15.758,
+     "prove_med": 16.09,
+     "verify_best": 10.423,
+     "verify_med": 10.492,
+     "proof_bytes": 7368,
+     "k": 30,
+     "parts": {
+      "commitment": 40,
+      "inner-product rounds": 576,
+      "bit-check rounds": 320,
+      "y, yb": 32,
+      "opening of the bit table": 6400
+     },
+     "digest": "a68b9a7f8beceec1"
+    },
+    "bit_zk": {
+     "prove_best": 22.647,
+     "prove_med": 24.052,
+     "verify_best": 13.896,
+     "verify_med": 14.073,
+     "proof_bytes": 230688,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.112,
+      "commit_bits": 2.908,
+      "commit_q": 4.101,
+      "sumcheck": 12.373,
+      "open_bits": 2.213,
+      "open_q": 1.586
+     },
+     "prover_phases_min": {
+      "setup": 0.102,
+      "commit_bits": 2.658,
+      "commit_q": 3.733,
+      "sumcheck": 12.158,
+      "open_bits": 2.122,
+      "open_q": 1.516
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.117,
+      "commit_bits": 2.658,
+      "commit_q": 3.733,
+      "sumcheck": 12.158,
+      "open_bits": 2.145,
+      "open_q": 1.55
+     },
+     "K": 27,
+     "bit_cells": 32,
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "q_coefficients": 33
+    },
+    "standin_masked_activations": {
+     "commit_best": 22.909,
+     "commit_med": 25.487,
+     "open_ms_last": 5.19,
+     "opening_bytes": 235472,
+     "root_bytes": 32,
+     "selfcontained_prove_best": 48.211,
+     "selfcontained_prove_med": 51.676,
+     "selfcontained_verify_best": 22.905,
+     "selfcontained_verify_med": 23.155,
+     "selfcontained_proof_bytes": 466192,
+     "note": "host CPU in every backend"
+    }
+   },
+   {
+    "d": 3584,
+    "T": 1,
+    "c": -12345,
+    "reps": 15,
+    "backend": "numpy",
+    "score": {
+     "prove_best": 7.536,
+     "prove_med": 7.603,
+     "verify_best": 4.18,
+     "verify_med": 4.241,
+     "proof_bytes": 592,
+     "parts": {
+      "sumcheck rounds": 576,
+      "y": 16
+     },
+     "digest": "cf41c6a15e4043a2"
+    },
+    "bit_transparent": {
+     "prove_best": 15.919,
+     "prove_med": 16.02,
+     "verify_best": 10.608,
+     "verify_med": 10.721,
+     "proof_bytes": 7368,
+     "k": 30,
+     "parts": {
+      "commitment": 40,
+      "inner-product rounds": 576,
+      "bit-check rounds": 320,
+      "y, yb": 32,
+      "opening of the bit table": 6400
+     },
+     "digest": "4e1532006042dafc"
+    },
+    "bit_zk": {
+     "prove_best": 23.53,
+     "prove_med": 23.839,
+     "verify_best": 14.1,
+     "verify_med": 14.359,
+     "proof_bytes": 230688,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.108,
+      "commit_bits": 2.945,
+      "commit_q": 4.196,
+      "sumcheck": 12.392,
+      "open_bits": 2.199,
+      "open_q": 1.569
+     },
+     "prover_phases_min": {
+      "setup": 0.102,
+      "commit_bits": 2.873,
+      "commit_q": 4.054,
+      "sumcheck": 12.264,
+      "open_bits": 2.139,
+      "open_q": 1.531
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.108,
+      "commit_bits": 2.873,
+      "commit_q": 4.054,
+      "sumcheck": 12.318,
+      "open_bits": 2.227,
+      "open_q": 1.601
+     },
+     "K": 26,
+     "bit_cells": 32,
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "q_coefficients": 33
+    },
+    "standin_masked_activations": {
+     "commit_best": 22.119,
+     "commit_med": 23.533,
+     "open_ms_last": 5.277,
+     "opening_bytes": 235472,
+     "root_bytes": 32,
+     "selfcontained_prove_best": 51.466,
+     "selfcontained_prove_med": 55.395,
+     "selfcontained_verify_best": 23.422,
+     "selfcontained_verify_med": 24.321,
+     "selfcontained_proof_bytes": 466192,
+     "note": "host CPU in every backend"
+    }
+   }
+  ],
+  "score": [
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 1,
+    "prove_best": 7.49,
+    "prove_med": 7.569,
+    "verify_best": 4.144,
+    "verify_med": 4.167,
+    "proof_bytes": 592,
+    "digest": "cf41c6a15e4043a2"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 64,
+    "prove_best": 47.58,
+    "prove_med": 48.499,
+    "verify_best": 5.52,
+    "verify_med": 5.582,
+    "proof_bytes": 896,
+    "digest": "d7f81f8db1f29db5"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 512,
+    "prove_best": 259.778,
+    "prove_med": 268.216,
+    "verify_best": 6.179,
+    "verify_med": 6.229,
+    "proof_bytes": 1040,
+    "digest": "dca3e927daaa00a8"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 1,
+    "prove_best": 7.548,
+    "prove_med": 7.645,
+    "verify_best": 4.14,
+    "verify_med": 4.191,
+    "proof_bytes": 592,
+    "digest": "0c4ad771048d9e36"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 64,
+    "prove_best": 43.181,
+    "prove_med": 44.572,
+    "verify_best": 5.533,
+    "verify_med": 5.545,
+    "proof_bytes": 896,
+    "digest": "8ea719d4684cca92"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 512,
+    "prove_best": 270.197,
+    "prove_med": 281.513,
+    "verify_best": 6.294,
+    "verify_med": 6.464,
+    "proof_bytes": 1040,
+    "digest": "2270c33123a2e612"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 1,
+    "prove_best": 13.539,
+    "prove_med": 13.804,
+    "verify_best": 5.727,
+    "verify_med": 5.838,
+    "proof_bytes": 688,
+    "digest": "cbfe44d6ada800ca"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 64,
+    "prove_best": 134.688,
+    "prove_med": 137.525,
+    "verify_best": 7.126,
+    "verify_med": 7.278,
+    "proof_bytes": 992,
+    "digest": "5af0f5f918ac055a"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 512,
+    "prove_best": 959.952,
+    "prove_med": 977.511,
+    "verify_best": 7.692,
+    "verify_med": 7.845,
+    "proof_bytes": 1136,
+    "digest": "9c3b86de30bb1b98"
+   }
+  ],
+  "bit": [
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 3584,
+    "T": 1,
+    "z": 1,
+    "prove_best": 15.927,
+    "prove_med": 16.038,
+    "verify_best": 10.534,
+    "verify_med": 10.599,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "digest": "4e1532006042dafc"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 3584,
+    "T": 64,
+    "z": 1,
+    "prove_best": 51.161,
+    "prove_med": 53.44,
+    "verify_best": 11.914,
+    "verify_med": 12.244,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "digest": "3d32b73aff117151"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 4096,
+    "T": 1,
+    "z": 0,
+    "prove_best": 15.914,
+    "prove_med": 16.072,
+    "verify_best": 10.601,
+    "verify_med": 10.646,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "digest": "a68b9a7f8beceec1"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 4096,
+    "T": 64,
+    "z": 1,
+    "prove_best": 52.14,
+    "prove_med": 54.277,
+    "verify_best": 12.083,
+    "verify_med": 12.135,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "digest": "f0f47691d159b066"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 16384,
+    "T": 1,
+    "z": 0,
+    "prove_best": 22.078,
+    "prove_med": 22.317,
+    "verify_best": 12.031,
+    "verify_med": 12.162,
+    "proof_bytes": 7464,
+    "opening_bytes": 6400,
+    "digest": "b9ad4ba1177aa241"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 16384,
+    "T": 64,
+    "z": 1,
+    "prove_best": 142.76,
+    "prove_med": 156.213,
+    "verify_best": 13.372,
+    "verify_med": 13.564,
+    "proof_bytes": 7768,
+    "opening_bytes": 6400,
+    "digest": "23022c974e851683"
+   }
+  ],
+  "tokens": [
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 1,
+    "reps": 15,
+    "ones": 1,
+    "prove_best": 23.071,
+    "prove_med": 24.064,
+    "verify_best": 14.157,
+    "verify_med": 14.303,
+    "prove_best_per_token": 23.071,
+    "verify_best_per_token": 14.157,
+    "proof_bytes": 230688,
+    "proof_bytes_per_token": 230688.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 720,
+     "opening of the bit table": 115952,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.123,
+     "commit_bits": 2.983,
+     "commit_q": 4.122,
+     "sumcheck": 12.597,
+     "open_bits": 2.223,
+     "open_q": 1.649
+    },
+    "prover_phases_min": {
+     "setup": 0.101,
+     "commit_bits": 2.756,
+     "commit_q": 3.792,
+     "sumcheck": 12.26,
+     "open_bits": 2.162,
+     "open_q": 1.542
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.12,
+     "commit_bits": 2.836,
+     "commit_q": 3.792,
+     "sumcheck": 12.275,
+     "open_bits": 2.243,
+     "open_q": 1.571
+    },
+    "rounds": 13,
+    "rounds_deg3": 6,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 16,
+    "reps": 5,
+    "ones": 8,
+    "prove_best": 75.906,
+    "prove_med": 79.905,
+    "verify_best": 17.699,
+    "verify_med": 17.704,
+    "prove_best_per_token": 4.744,
+    "verify_best_per_token": 1.106,
+    "proof_bytes": 285696,
+    "proof_bytes_per_token": 17856.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 976,
+     "opening of the bit table": 170704,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.392,
+     "commit_bits": 10.559,
+     "commit_q": 4.174,
+     "sumcheck": 57.996,
+     "open_bits": 3.145,
+     "open_q": 1.672
+    },
+    "prover_phases_min": {
+     "setup": 0.268,
+     "commit_bits": 10.257,
+     "commit_q": 3.917,
+     "sumcheck": 56.287,
+     "open_bits": 3.051,
+     "open_q": 1.615
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.276,
+     "commit_bits": 10.448,
+     "commit_q": 3.917,
+     "sumcheck": 56.287,
+     "open_bits": 3.059,
+     "open_q": 1.615
+    },
+    "rounds": 17,
+    "rounds_deg3": 10,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 256,
+    "reps": 3,
+    "ones": 128,
+    "prove_best": 1084.278,
+    "prove_med": 1089.917,
+    "verify_best": 20.282,
+    "verify_med": 20.326,
+    "prove_best_per_token": 4.235,
+    "verify_best_per_token": 0.079,
+    "proof_bytes": 474112,
+    "proof_bytes_per_token": 1852.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 1232,
+     "opening of the bit table": 358864,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 3.59,
+     "commit_bits": 60.442,
+     "commit_q": 4.755,
+     "sumcheck": 1010.253,
+     "open_bits": 7.379,
+     "open_q": 1.669
+    },
+    "prover_phases_min": {
+     "setup": 2.36,
+     "commit_bits": 60.334,
+     "commit_q": 3.915,
+     "sumcheck": 1008.031,
+     "open_bits": 5.717,
+     "open_q": 1.586
+    },
+    "prover_phases_fastest_run": {
+     "setup": 3.59,
+     "commit_bits": 61.142,
+     "commit_q": 3.915,
+     "sumcheck": 1008.031,
+     "open_bits": 5.717,
+     "open_q": 1.586
+    },
+    "rounds": 21,
+    "rounds_deg3": 14,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 1,
+    "reps": 15,
+    "ones": 1,
+    "prove_best": 23.261,
+    "prove_med": 23.722,
+    "verify_best": 14.309,
+    "verify_med": 15.084,
+    "prove_best_per_token": 23.261,
+    "verify_best_per_token": 14.309,
+    "proof_bytes": 230688,
+    "proof_bytes_per_token": 230688.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 720,
+     "opening of the bit table": 115952,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.117,
+     "commit_bits": 2.901,
+     "commit_q": 4.143,
+     "sumcheck": 12.364,
+     "open_bits": 2.196,
+     "open_q": 1.601
+    },
+    "prover_phases_min": {
+     "setup": 0.1,
+     "commit_bits": 2.782,
+     "commit_q": 3.931,
+     "sumcheck": 12.174,
+     "open_bits": 2.133,
+     "open_q": 1.546
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.119,
+     "commit_bits": 2.791,
+     "commit_q": 3.952,
+     "sumcheck": 12.234,
+     "open_bits": 2.174,
+     "open_q": 1.64
+    },
+    "rounds": 13,
+    "rounds_deg3": 6,
+    "K": 26
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 16,
+    "reps": 5,
+    "ones": 8,
+    "prove_best": 73.922,
+    "prove_med": 76.744,
+    "verify_best": 16.842,
+    "verify_med": 17.254,
+    "prove_best_per_token": 4.62,
+    "verify_best_per_token": 1.053,
+    "proof_bytes": 285696,
+    "proof_bytes_per_token": 17856.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 976,
+     "opening of the bit table": 170704,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.303,
+     "commit_bits": 11.039,
+     "commit_q": 4.076,
+     "sumcheck": 56.466,
+     "open_bits": 3.197,
+     "open_q": 1.634
+    },
+    "prover_phases_min": {
+     "setup": 0.267,
+     "commit_bits": 10.347,
+     "commit_q": 3.939,
+     "sumcheck": 52.89,
+     "open_bits": 2.948,
+     "open_q": 1.584
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.267,
+     "commit_bits": 11.232,
+     "commit_q": 4.011,
+     "sumcheck": 52.89,
+     "open_bits": 3.361,
+     "open_q": 1.679
+    },
+    "rounds": 17,
+    "rounds_deg3": 10,
+    "K": 26
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 256,
+    "reps": 3,
+    "ones": 128,
+    "prove_best": 1062.383,
+    "prove_med": 1210.351,
+    "verify_best": 20.347,
+    "verify_med": 20.936,
+    "prove_best_per_token": 4.15,
+    "verify_best_per_token": 0.079,
+    "proof_bytes": 474112,
+    "proof_bytes_per_token": 1852.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 1232,
+     "opening of the bit table": 358864,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 2.843,
+     "commit_bits": 51.291,
+     "commit_q": 4.114,
+     "sumcheck": 1143.159,
+     "open_bits": 6.467,
+     "open_q": 1.92
+    },
+    "prover_phases_min": {
+     "setup": 2.266,
+     "commit_bits": 46.963,
+     "commit_q": 3.879,
+     "sumcheck": 999.896,
+     "open_bits": 6.027,
+     "open_q": 1.543
+    },
+    "prover_phases_fastest_run": {
+     "setup": 2.266,
+     "commit_bits": 46.963,
+     "commit_q": 3.879,
+     "sumcheck": 999.896,
+     "open_bits": 6.897,
+     "open_q": 1.947
+    },
+    "rounds": 21,
+    "rounds_deg3": 14,
+    "K": 26
+   }
+  ]
+ },
+ "pod_cpu": {
+  "environment": {
+   "backend": "numpy",
+   "python": "3.12.3",
+   "numpy": "2.1.2",
+   "loadavg_start": [
+    20.27,
+    20.68,
+    20.75
+   ],
+   "cpu_threads": 128,
+   "utc": "2026-12-15 21:12:37",
+   "cpu": "AMD EPYC 7742 64-Core Processor",
+   "loadavg_end": [
+    20.97,
+    20.8,
+    20.79
+   ]
+  },
+  "modes": [
+   {
+    "d": 4096,
+    "T": 1,
+    "c": -12345,
+    "reps": 9,
+    "backend": "numpy",
+    "score": {
+     "prove_best": 17.98,
+     "prove_med": 18.066,
+     "verify_best": 10.651,
+     "verify_med": 10.7,
+     "proof_bytes": 592,
+     "parts": {
+      "sumcheck rounds": 576,
+      "y": 16
+     },
+     "digest": "0c4ad771048d9e36"
+    },
+    "bit_transparent": {
+     "prove_best": 38.631,
+     "prove_med": 39.12,
+     "verify_best": 26.361,
+     "verify_med": 26.615,
+     "proof_bytes": 7368,
+     "k": 30,
+     "parts": {
+      "commitment": 40,
+      "inner-product rounds": 576,
+      "bit-check rounds": 320,
+      "y, yb": 32,
+      "opening of the bit table": 6400
+     },
+     "digest": "a68b9a7f8beceec1"
+    },
+    "bit_zk": {
+     "prove_best": 48.783,
+     "prove_med": 54.728,
+     "verify_best": 29.503,
+     "verify_med": 29.624,
+     "proof_bytes": 230688,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.115,
+      "commit_bits": 5.259,
+      "commit_q": 7.489,
+      "sumcheck": 28.524,
+      "open_bits": 4.454,
+      "open_q": 3.008
+     },
+     "prover_phases_min": {
+      "setup": 0.113,
+      "commit_bits": 5.232,
+      "commit_q": 7.459,
+      "sumcheck": 28.354,
+      "open_bits": 4.441,
+      "open_q": 2.998
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.113,
+      "commit_bits": 5.232,
+      "commit_q": 7.459,
+      "sumcheck": 28.354,
+      "open_bits": 4.441,
+      "open_q": 2.998
+     },
+     "K": 27,
+     "bit_cells": 32,
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "q_coefficients": 33
+    },
+    "standin_masked_activations": {
+     "commit_best": 35.252,
+     "commit_med": 42.913,
+     "open_ms_last": 9.054,
+     "opening_bytes": 235472,
+     "root_bytes": 32,
+     "selfcontained_prove_best": 97.368,
+     "selfcontained_prove_med": 100.084,
+     "selfcontained_verify_best": 48.802,
+     "selfcontained_verify_med": 51.543,
+     "selfcontained_proof_bytes": 466192,
+     "note": "host CPU in every backend"
+    }
+   },
+   {
+    "d": 3584,
+    "T": 1,
+    "c": -12345,
+    "reps": 9,
+    "backend": "numpy",
+    "score": {
+     "prove_best": 18.022,
+     "prove_med": 18.047,
+     "verify_best": 10.725,
+     "verify_med": 10.751,
+     "proof_bytes": 592,
+     "parts": {
+      "sumcheck rounds": 576,
+      "y": 16
+     },
+     "digest": "cf41c6a15e4043a2"
+    },
+    "bit_transparent": {
+     "prove_best": 38.895,
+     "prove_med": 39.535,
+     "verify_best": 26.436,
+     "verify_med": 26.551,
+     "proof_bytes": 7368,
+     "k": 30,
+     "parts": {
+      "commitment": 40,
+      "inner-product rounds": 576,
+      "bit-check rounds": 320,
+      "y, yb": 32,
+      "opening of the bit table": 6400
+     },
+     "digest": "4e1532006042dafc"
+    },
+    "bit_zk": {
+     "prove_best": 48.962,
+     "prove_med": 49.184,
+     "verify_best": 29.495,
+     "verify_med": 29.615,
+     "proof_bytes": 230688,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.11,
+      "commit_bits": 5.233,
+      "commit_q": 7.475,
+      "sumcheck": 28.777,
+      "open_bits": 4.454,
+      "open_q": 3.008
+     },
+     "prover_phases_min": {
+      "setup": 0.109,
+      "commit_bits": 5.209,
+      "commit_q": 7.43,
+      "sumcheck": 28.512,
+      "open_bits": 4.431,
+      "open_q": 2.986
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.11,
+      "commit_bits": 5.225,
+      "commit_q": 7.462,
+      "sumcheck": 28.592,
+      "open_bits": 4.459,
+      "open_q": 2.986
+     },
+     "K": 26,
+     "bit_cells": 32,
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "q_coefficients": 33
+    },
+    "standin_masked_activations": {
+     "commit_best": 35.976,
+     "commit_med": 38.46,
+     "open_ms_last": 8.93,
+     "opening_bytes": 235472,
+     "root_bytes": 32,
+     "selfcontained_prove_best": 100.192,
+     "selfcontained_prove_med": 102.116,
+     "selfcontained_verify_best": 48.776,
+     "selfcontained_verify_med": 55.055,
+     "selfcontained_proof_bytes": 466192,
+     "note": "host CPU in every backend"
+    }
+   }
+  ],
+  "score": [
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 1,
+    "prove_best": 17.932,
+    "prove_med": 18.011,
+    "verify_best": 10.697,
+    "verify_med": 10.74,
+    "proof_bytes": 592,
+    "digest": "cf41c6a15e4043a2"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 64,
+    "prove_best": 75.246,
+    "prove_med": 83.96,
+    "verify_best": 14.54,
+    "verify_med": 14.632,
+    "proof_bytes": 896,
+    "digest": "d7f81f8db1f29db5"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 3584,
+    "T": 512,
+    "prove_best": 399.626,
+    "prove_med": 406.504,
+    "verify_best": 16.367,
+    "verify_med": 16.588,
+    "proof_bytes": 1040,
+    "digest": "dca3e927daaa00a8"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 1,
+    "prove_best": 17.957,
+    "prove_med": 18.048,
+    "verify_best": 10.723,
+    "verify_med": 10.735,
+    "proof_bytes": 592,
+    "digest": "0c4ad771048d9e36"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 64,
+    "prove_best": 72.821,
+    "prove_med": 83.738,
+    "verify_best": 14.569,
+    "verify_med": 14.891,
+    "proof_bytes": 896,
+    "digest": "8ea719d4684cca92"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 4096,
+    "T": 512,
+    "prove_best": 413.936,
+    "prove_med": 422.976,
+    "verify_best": 16.467,
+    "verify_med": 16.899,
+    "proof_bytes": 1040,
+    "digest": "2270c33123a2e612"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 1,
+    "prove_best": 28.687,
+    "prove_med": 28.813,
+    "verify_best": 13.892,
+    "verify_med": 14.214,
+    "proof_bytes": 688,
+    "digest": "cbfe44d6ada800ca"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 64,
+    "prove_best": 212.633,
+    "prove_med": 222.363,
+    "verify_best": 17.62,
+    "verify_med": 17.848,
+    "proof_bytes": 992,
+    "digest": "5af0f5f918ac055a"
+   },
+   {
+    "backend": "numpy",
+    "mode": "score",
+    "d": 16384,
+    "T": 512,
+    "prove_best": 1385.056,
+    "prove_med": 1434.186,
+    "verify_best": 19.582,
+    "verify_med": 19.702,
+    "proof_bytes": 1136,
+    "digest": "9c3b86de30bb1b98"
+   }
+  ],
+  "bit": [
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 3584,
+    "T": 1,
+    "z": 1,
+    "prove_best": 38.701,
+    "prove_med": 41.677,
+    "verify_best": 26.198,
+    "verify_med": 26.381,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "digest": "4e1532006042dafc"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 3584,
+    "T": 64,
+    "z": 1,
+    "prove_best": 98.372,
+    "prove_med": 99.351,
+    "verify_best": 30.204,
+    "verify_med": 34.806,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "digest": "3d32b73aff117151"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 4096,
+    "T": 1,
+    "z": 0,
+    "prove_best": 39.066,
+    "prove_med": 42.931,
+    "verify_best": 26.462,
+    "verify_med": 26.481,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "digest": "a68b9a7f8beceec1"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 4096,
+    "T": 64,
+    "z": 1,
+    "prove_best": 98.347,
+    "prove_med": 99.338,
+    "verify_best": 30.282,
+    "verify_med": 30.641,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "digest": "f0f47691d159b066"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 16384,
+    "T": 1,
+    "z": 0,
+    "prove_best": 49.767,
+    "prove_med": 52.801,
+    "verify_best": 29.861,
+    "verify_med": 30.226,
+    "proof_bytes": 7464,
+    "opening_bytes": 6400,
+    "digest": "b9ad4ba1177aa241"
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_transparent",
+    "k": 30,
+    "d": 16384,
+    "T": 64,
+    "z": 1,
+    "prove_best": 232.771,
+    "prove_med": 244.865,
+    "verify_best": 33.638,
+    "verify_med": 34.266,
+    "proof_bytes": 7768,
+    "opening_bytes": 6400,
+    "digest": "23022c974e851683"
+   }
+  ],
+  "tokens": [
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 1,
+    "reps": 9,
+    "ones": 1,
+    "prove_best": 48.893,
+    "prove_med": 54.849,
+    "verify_best": 29.473,
+    "verify_med": 29.644,
+    "prove_best_per_token": 48.893,
+    "verify_best_per_token": 29.473,
+    "proof_bytes": 230688,
+    "proof_bytes_per_token": 230688.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 720,
+     "opening of the bit table": 115952,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.114,
+     "commit_bits": 5.266,
+     "commit_q": 7.501,
+     "sumcheck": 28.658,
+     "open_bits": 4.477,
+     "open_q": 3.024
+    },
+    "prover_phases_min": {
+     "setup": 0.112,
+     "commit_bits": 5.199,
+     "commit_q": 7.494,
+     "sumcheck": 28.416,
+     "open_bits": 4.421,
+     "open_q": 3.004
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.114,
+     "commit_bits": 5.237,
+     "commit_q": 7.496,
+     "sumcheck": 28.416,
+     "open_bits": 4.437,
+     "open_q": 3.023
+    },
+    "rounds": 13,
+    "rounds_deg3": 6,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 16,
+    "reps": 3,
+    "ones": 8,
+    "prove_best": 141.907,
+    "prove_med": 142.903,
+    "verify_best": 35.746,
+    "verify_med": 36.095,
+    "prove_best_per_token": 8.869,
+    "verify_best_per_token": 2.234,
+    "proof_bytes": 285696,
+    "proof_bytes_per_token": 17856.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 976,
+     "opening of the bit table": 170704,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.329,
+     "commit_bits": 19.187,
+     "commit_q": 7.581,
+     "sumcheck": 105.413,
+     "open_bits": 6.329,
+     "open_q": 3.161
+    },
+    "prover_phases_min": {
+     "setup": 0.328,
+     "commit_bits": 19.097,
+     "commit_q": 7.543,
+     "sumcheck": 105.203,
+     "open_bits": 6.28,
+     "open_q": 3.088
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.329,
+     "commit_bits": 19.097,
+     "commit_q": 7.543,
+     "sumcheck": 105.203,
+     "open_bits": 6.28,
+     "open_q": 3.161
+    },
+    "rounds": 17,
+    "rounds_deg3": 10,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 4096,
+    "T": 256,
+    "reps": 3,
+    "ones": 128,
+    "prove_best": 1315.285,
+    "prove_med": 1321.988,
+    "verify_best": 43.367,
+    "verify_med": 51.734,
+    "prove_best_per_token": 5.138,
+    "verify_best_per_token": 0.169,
+    "proof_bytes": 474112,
+    "proof_bytes_per_token": 1852.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 1232,
+     "opening of the bit table": 358864,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 4.816,
+     "commit_bits": 76.865,
+     "commit_q": 7.876,
+     "sumcheck": 1219.748,
+     "open_bits": 11.759,
+     "open_q": 3.202
+    },
+    "prover_phases_min": {
+     "setup": 4.248,
+     "commit_bits": 74.836,
+     "commit_q": 7.833,
+     "sumcheck": 1210.321,
+     "open_bits": 11.675,
+     "open_q": 3.197
+    },
+    "prover_phases_fastest_run": {
+     "setup": 5.07,
+     "commit_bits": 76.865,
+     "commit_q": 7.833,
+     "sumcheck": 1210.321,
+     "open_bits": 11.759,
+     "open_q": 3.22
+    },
+    "rounds": 21,
+    "rounds_deg3": 14,
+    "K": 27
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 1,
+    "reps": 9,
+    "ones": 1,
+    "prove_best": 48.732,
+    "prove_med": 54.715,
+    "verify_best": 29.61,
+    "verify_med": 29.674,
+    "prove_best_per_token": 48.732,
+    "verify_best_per_token": 29.61,
+    "proof_bytes": 230688,
+    "proof_bytes_per_token": 230688.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 720,
+     "opening of the bit table": 115952,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.109,
+     "commit_bits": 5.235,
+     "commit_q": 7.477,
+     "sumcheck": 28.483,
+     "open_bits": 4.463,
+     "open_q": 3.005
+    },
+    "prover_phases_min": {
+     "setup": 0.108,
+     "commit_bits": 5.208,
+     "commit_q": 7.432,
+     "sumcheck": 28.346,
+     "open_bits": 4.445,
+     "open_q": 2.993
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.109,
+     "commit_bits": 5.227,
+     "commit_q": 7.432,
+     "sumcheck": 28.346,
+     "open_bits": 4.445,
+     "open_q": 3.002
+    },
+    "rounds": 13,
+    "rounds_deg3": 6,
+    "K": 26
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 16,
+    "reps": 3,
+    "ones": 8,
+    "prove_best": 132.98,
+    "prove_med": 134.111,
+    "verify_best": 35.668,
+    "verify_med": 35.924,
+    "prove_best_per_token": 8.311,
+    "verify_best_per_token": 2.229,
+    "proof_bytes": 285696,
+    "proof_bytes_per_token": 17856.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 976,
+     "opening of the bit table": 170704,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 0.309,
+     "commit_bits": 19.01,
+     "commit_q": 7.534,
+     "sumcheck": 96.562,
+     "open_bits": 6.293,
+     "open_q": 3.167
+    },
+    "prover_phases_min": {
+     "setup": 0.305,
+     "commit_bits": 18.929,
+     "commit_q": 7.505,
+     "sumcheck": 96.436,
+     "open_bits": 6.276,
+     "open_q": 3.085
+    },
+    "prover_phases_fastest_run": {
+     "setup": 0.309,
+     "commit_bits": 18.929,
+     "commit_q": 7.534,
+     "sumcheck": 96.436,
+     "open_bits": 6.293,
+     "open_q": 3.177
+    },
+    "rounds": 17,
+    "rounds_deg3": 10,
+    "K": 26
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit_zk",
+    "d": 3584,
+    "T": 256,
+    "reps": 3,
+    "ones": 128,
+    "prove_best": 1235.576,
+    "prove_med": 1252.915,
+    "verify_best": 42.912,
+    "verify_med": 43.374,
+    "prove_best_per_token": 4.826,
+    "verify_best_per_token": 0.168,
+    "proof_bytes": 474112,
+    "proof_bytes_per_token": 1852.0,
+    "parts": {
+     "commitment roots": 64,
+     "Q, y, yb, q(r)": 64,
+     "sumcheck rounds": 1232,
+     "opening of the bit table": 358864,
+     "opening of q": 113888
+    },
+    "prover_phases_med": {
+     "setup": 3.505,
+     "commit_bits": 67.863,
+     "commit_q": 7.829,
+     "sumcheck": 1160.264,
+     "open_bits": 11.343,
+     "open_q": 3.36
+    },
+    "prover_phases_min": {
+     "setup": 3.446,
+     "commit_bits": 66.351,
+     "commit_q": 7.796,
+     "sumcheck": 1140.918,
+     "open_bits": 11.154,
+     "open_q": 3.094
+    },
+    "prover_phases_fastest_run": {
+     "setup": 3.79,
+     "commit_bits": 68.235,
+     "commit_q": 7.796,
+     "sumcheck": 1140.918,
+     "open_bits": 11.154,
+     "open_q": 3.36
+    },
+    "rounds": 21,
+    "rounds_deg3": 14,
+    "K": 26
+   }
+  ]
+ },
+ "pod_gpu_runs": {
+  "gpu_modes2": {
+   "environment": {
+    "backend": "gpu",
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "loadavg_start": [
+     19.89,
+     20.44,
+     20.67
+    ],
+    "cpu_threads": 128,
+    "utc": "2026-12-15 21:09:06",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "cupy": "14.2.0",
+    "nvidia_smi_start": "NVIDIA A100-SXM4-80GB, 20302 MiB, 81920 MiB, 100 %",
+    "loadavg_end": [
+     22.06,
+     21.08,
+     20.88
+    ]
+   },
+   "gpu_util_before_section": {
+    "modes": "100 %, 20302 MiB"
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 2.92,
+      "prove_med": 90.138,
+      "verify_best": 10.631,
+      "verify_med": 10.709,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 23.453,
+      "prove_med": 110.917,
+      "verify_best": 26.44,
+      "verify_med": 27.171,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 32.218,
+      "prove_med": 164.44,
+      "verify_best": 28.792,
+      "verify_med": 29.305,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 8.292,
+       "commit_bits": 5.293,
+       "commit_q": 7.555,
+       "sumcheck": 133.34,
+       "open_bits": 4.509,
+       "open_q": 3.02
+      },
+      "prover_phases_min": {
+       "setup": 0.388,
+       "commit_bits": 5.207,
+       "commit_q": 7.433,
+       "sumcheck": 11.449,
+       "open_bits": 4.38,
+       "open_q": 2.96
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.401,
+       "commit_bits": 5.252,
+       "commit_q": 7.508,
+       "sumcheck": 11.475,
+       "open_bits": 4.429,
+       "open_q": 2.967
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.0,
+      "commit_med": 35.076,
+      "open_ms_last": 8.334,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 102.821,
+      "selfcontained_prove_med": 109.35,
+      "selfcontained_verify_best": 47.085,
+      "selfcontained_verify_med": 53.006,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 40.147,
+      "prove_med": 76.165,
+      "verify_best": 10.611,
+      "verify_med": 10.683,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 23.558,
+      "prove_med": 93.9,
+      "verify_best": 26.331,
+      "verify_med": 26.518,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 32.489,
+      "prove_med": 129.554,
+      "verify_best": 28.709,
+      "verify_med": 28.878,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 6.35,
+       "commit_bits": 5.242,
+       "commit_q": 7.5,
+       "sumcheck": 101.546,
+       "open_bits": 4.43,
+       "open_q": 2.988
+      },
+      "prover_phases_min": {
+       "setup": 0.479,
+       "commit_bits": 5.199,
+       "commit_q": 7.419,
+       "sumcheck": 11.572,
+       "open_bits": 4.389,
+       "open_q": 2.966
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.479,
+       "commit_bits": 5.37,
+       "commit_q": 7.439,
+       "sumcheck": 11.626,
+       "open_bits": 4.403,
+       "open_q": 2.987
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 35.025,
+      "commit_med": 35.683,
+      "open_ms_last": 8.379,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 92.079,
+      "selfcontained_prove_med": 95.79,
+      "selfcontained_verify_best": 47.333,
+      "selfcontained_verify_med": 47.604,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ]
+  },
+  "gpu_all2": {
+   "environment": {
+    "backend": "gpu",
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "loadavg_start": [
+     20.97,
+     20.8,
+     20.79
+    ],
+    "cpu_threads": 128,
+    "utc": "2026-12-15 21:13:35",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "cupy": "14.2.0",
+    "nvidia_smi_start": "NVIDIA A100-SXM4-80GB, 1741 MiB, 81920 MiB, 0 %",
+    "loadavg_end": [
+     20.88,
+     20.96,
+     20.85
+    ]
+   },
+   "gpu_util_before_section": {
+    "modes": "0 %, 1741 MiB",
+    "score": "0 %, 2878 MiB",
+    "bit": "0 %, 4108 MiB",
+    "tokens": "0 %, 4108 MiB"
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 2.506,
+      "prove_med": 2.571,
+      "verify_best": 10.61,
+      "verify_med": 10.683,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 23.331,
+      "prove_med": 24.871,
+      "verify_best": 26.238,
+      "verify_med": 26.421,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 34.516,
+      "prove_med": 40.538,
+      "verify_best": 29.331,
+      "verify_med": 29.529,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 1.03,
+       "commit_bits": 5.275,
+       "commit_q": 7.526,
+       "sumcheck": 18.771,
+       "open_bits": 4.449,
+       "open_q": 2.99
+      },
+      "prover_phases_min": {
+       "setup": 0.386,
+       "commit_bits": 5.225,
+       "commit_q": 7.467,
+       "sumcheck": 11.765,
+       "open_bits": 4.41,
+       "open_q": 2.966
+      },
+      "prover_phases_fastest_run": {
+       "setup": 1.008,
+       "commit_bits": 5.25,
+       "commit_q": 7.522,
+       "sumcheck": 13.041,
+       "open_bits": 4.528,
+       "open_q": 2.988
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.289,
+      "commit_med": 34.91,
+      "open_ms_last": 8.336,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 92.421,
+      "selfcontained_prove_med": 96.654,
+      "selfcontained_verify_best": 48.702,
+      "selfcontained_verify_med": 48.972,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 2.609,
+      "prove_med": 2.794,
+      "verify_best": 10.577,
+      "verify_med": 10.644,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 23.354,
+      "prove_med": 23.615,
+      "verify_best": 26.244,
+      "verify_med": 26.409,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 32.211,
+      "prove_med": 32.468,
+      "verify_best": 29.368,
+      "verify_med": 29.554,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 0.39,
+       "commit_bits": 5.274,
+       "commit_q": 7.554,
+       "sumcheck": 11.522,
+       "open_bits": 4.448,
+       "open_q": 2.994
+      },
+      "prover_phases_min": {
+       "setup": 0.384,
+       "commit_bits": 5.218,
+       "commit_q": 7.491,
+       "sumcheck": 11.436,
+       "open_bits": 4.407,
+       "open_q": 2.964
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.399,
+       "commit_bits": 5.218,
+       "commit_q": 7.502,
+       "sumcheck": 11.488,
+       "open_bits": 4.439,
+       "open_q": 2.974
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.79,
+      "commit_med": 35.421,
+      "open_ms_last": 8.773,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 93.067,
+      "selfcontained_prove_med": 99.473,
+      "selfcontained_verify_best": 48.58,
+      "selfcontained_verify_med": 52.938,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ],
+   "score": [
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 1,
+     "prove_best": 2.611,
+     "prove_med": 2.648,
+     "verify_best": 10.64,
+     "verify_med": 10.748,
+     "proof_bytes": 592,
+     "digest": "cf41c6a15e4043a2"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 64,
+     "prove_best": 5.872,
+     "prove_med": 5.94,
+     "verify_best": 14.341,
+     "verify_med": 14.498,
+     "proof_bytes": 896,
+     "digest": "d7f81f8db1f29db5"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 512,
+     "prove_best": 18.221,
+     "prove_med": 20.671,
+     "verify_best": 16.281,
+     "verify_med": 16.441,
+     "proof_bytes": 1040,
+     "digest": "dca3e927daaa00a8"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 1,
+     "prove_best": 2.525,
+     "prove_med": 2.579,
+     "verify_best": 10.694,
+     "verify_med": 10.776,
+     "proof_bytes": 592,
+     "digest": "0c4ad771048d9e36"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 64,
+     "prove_best": 5.756,
+     "prove_med": 5.873,
+     "verify_best": 14.554,
+     "verify_med": 14.649,
+     "proof_bytes": 896,
+     "digest": "8ea719d4684cca92"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 512,
+     "prove_best": 18.199,
+     "prove_med": 18.719,
+     "verify_best": 16.412,
+     "verify_med": 16.702,
+     "proof_bytes": 1040,
+     "digest": "2270c33123a2e612"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 1,
+     "prove_best": 2.981,
+     "prove_med": 3.033,
+     "verify_best": 13.876,
+     "verify_med": 14.162,
+     "proof_bytes": 688,
+     "digest": "cbfe44d6ada800ca"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 64,
+     "prove_best": 6.829,
+     "prove_med": 6.97,
+     "verify_best": 17.426,
+     "verify_med": 17.581,
+     "proof_bytes": 992,
+     "digest": "5af0f5f918ac055a"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 512,
+     "prove_best": 22.749,
+     "prove_med": 22.966,
+     "verify_best": 19.231,
+     "verify_med": 19.376,
+     "proof_bytes": 1136,
+     "digest": "9c3b86de30bb1b98"
+    }
+   ],
+   "bit": [
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 3584,
+     "T": 1,
+     "z": 1,
+     "prove_best": 23.355,
+     "prove_med": 23.571,
+     "verify_best": 26.275,
+     "verify_med": 26.435,
+     "proof_bytes": 7368,
+     "opening_bytes": 6400,
+     "digest": "4e1532006042dafc"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 3584,
+     "T": 64,
+     "z": 1,
+     "prove_best": 26.716,
+     "prove_med": 26.867,
+     "verify_best": 29.948,
+     "verify_med": 30.22,
+     "proof_bytes": 7672,
+     "opening_bytes": 6400,
+     "digest": "3d32b73aff117151"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 4096,
+     "T": 1,
+     "z": 0,
+     "prove_best": 23.304,
+     "prove_med": 23.436,
+     "verify_best": 26.22,
+     "verify_med": 26.439,
+     "proof_bytes": 7368,
+     "opening_bytes": 6400,
+     "digest": "a68b9a7f8beceec1"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 4096,
+     "T": 64,
+     "z": 1,
+     "prove_best": 26.533,
+     "prove_med": 26.786,
+     "verify_best": 30.045,
+     "verify_med": 30.203,
+     "proof_bytes": 7672,
+     "opening_bytes": 6400,
+     "digest": "f0f47691d159b066"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 16384,
+     "T": 1,
+     "z": 0,
+     "prove_best": 23.759,
+     "prove_med": 23.945,
+     "verify_best": 29.471,
+     "verify_med": 29.632,
+     "proof_bytes": 7464,
+     "opening_bytes": 6400,
+     "digest": "b9ad4ba1177aa241"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 16384,
+     "T": 64,
+     "z": 1,
+     "prove_best": 27.712,
+     "prove_med": 28.036,
+     "verify_best": 33.36,
+     "verify_med": 33.513,
+     "proof_bytes": 7768,
+     "opening_bytes": 6400,
+     "digest": "23022c974e851683"
+    }
+   ],
+   "tokens": [
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 1,
+     "reps": 80,
+     "ones": 1,
+     "prove_best": 32.165,
+     "prove_med": 32.391,
+     "verify_best": 29.396,
+     "verify_med": 29.504,
+     "prove_best_per_token": 32.165,
+     "verify_best_per_token": 29.396,
+     "proof_bytes": 230688,
+     "proof_bytes_per_token": 230688.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.392,
+      "commit_bits": 5.273,
+      "commit_q": 7.526,
+      "sumcheck": 11.503,
+      "open_bits": 4.456,
+      "open_q": 3.004
+     },
+     "prover_phases_min": {
+      "setup": 0.379,
+      "commit_bits": 5.234,
+      "commit_q": 7.456,
+      "sumcheck": 11.415,
+      "open_bits": 4.416,
+      "open_q": 2.982
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.379,
+      "commit_bits": 5.268,
+      "commit_q": 7.484,
+      "sumcheck": 11.415,
+      "open_bits": 4.434,
+      "open_q": 3.002
+     },
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 16,
+     "reps": 26,
+     "ones": 8,
+     "prove_best": 57.233,
+     "prove_med": 57.711,
+     "verify_best": 35.553,
+     "verify_med": 35.642,
+     "prove_best_per_token": 3.577,
+     "verify_best_per_token": 2.222,
+     "proof_bytes": 285696,
+     "proof_bytes_per_token": 17856.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 976,
+      "opening of the bit table": 170704,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.461,
+      "commit_bits": 19.103,
+      "commit_q": 7.605,
+      "sumcheck": 20.952,
+      "open_bits": 6.134,
+      "open_q": 3.04
+     },
+     "prover_phases_min": {
+      "setup": 0.448,
+      "commit_bits": 19.027,
+      "commit_q": 7.528,
+      "sumcheck": 20.746,
+      "open_bits": 6.102,
+      "open_q": 3.015
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.461,
+      "commit_bits": 19.032,
+      "commit_q": 7.607,
+      "sumcheck": 20.756,
+      "open_bits": 6.107,
+      "open_q": 3.019
+     },
+     "rounds": 17,
+     "rounds_deg3": 10,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 256,
+     "reps": 16,
+     "ones": 128,
+     "prove_best": 137.156,
+     "prove_med": 148.201,
+     "verify_best": 42.68,
+     "verify_med": 42.97,
+     "prove_best_per_token": 0.536,
+     "verify_best_per_token": 0.167,
+     "proof_bytes": 474112,
+     "proof_bytes_per_token": 1852.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 1232,
+      "opening of the bit table": 358864,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 1.997,
+      "commit_bits": 64.349,
+      "commit_q": 7.991,
+      "sumcheck": 58.261,
+      "open_bits": 11.226,
+      "open_q": 3.204
+     },
+     "prover_phases_min": {
+      "setup": 1.383,
+      "commit_bits": 63.742,
+      "commit_q": 7.872,
+      "sumcheck": 48.113,
+      "open_bits": 11.192,
+      "open_q": 3.069
+     },
+     "prover_phases_fastest_run": {
+      "setup": 1.998,
+      "commit_bits": 64.256,
+      "commit_q": 7.939,
+      "sumcheck": 48.113,
+      "open_bits": 11.195,
+      "open_q": 3.196
+     },
+     "rounds": 21,
+     "rounds_deg3": 14,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 1,
+     "reps": 80,
+     "ones": 1,
+     "prove_best": 32.293,
+     "prove_med": 32.551,
+     "verify_best": 29.417,
+     "verify_med": 29.51,
+     "prove_best_per_token": 32.293,
+     "verify_best_per_token": 29.417,
+     "proof_bytes": 230688,
+     "proof_bytes_per_token": 230688.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.389,
+      "commit_bits": 5.31,
+      "commit_q": 7.562,
+      "sumcheck": 11.539,
+      "open_bits": 4.46,
+      "open_q": 3.006
+     },
+     "prover_phases_min": {
+      "setup": 0.377,
+      "commit_bits": 5.245,
+      "commit_q": 7.465,
+      "sumcheck": 11.472,
+      "open_bits": 4.423,
+      "open_q": 2.985
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.379,
+      "commit_bits": 5.316,
+      "commit_q": 7.491,
+      "sumcheck": 11.514,
+      "open_bits": 4.428,
+      "open_q": 2.985
+     },
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "K": 26
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 16,
+     "reps": 26,
+     "ones": 8,
+     "prove_best": 57.603,
+     "prove_med": 57.831,
+     "verify_best": 35.584,
+     "verify_med": 35.711,
+     "prove_best_per_token": 3.6,
+     "verify_best_per_token": 2.224,
+     "proof_bytes": 285696,
+     "proof_bytes_per_token": 17856.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 976,
+      "opening of the bit table": 170704,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.46,
+      "commit_bits": 19.103,
+      "commit_q": 7.654,
+      "sumcheck": 21.046,
+      "open_bits": 6.173,
+      "open_q": 3.058
+     },
+     "prover_phases_min": {
+      "setup": 0.452,
+      "commit_bits": 18.957,
+      "commit_q": 7.556,
+      "sumcheck": 20.959,
+      "open_bits": 6.135,
+      "open_q": 3.039
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.46,
+      "commit_bits": 19.058,
+      "commit_q": 7.601,
+      "sumcheck": 20.985,
+      "open_bits": 6.166,
+      "open_q": 3.044
+     },
+     "rounds": 17,
+     "rounds_deg3": 10,
+     "K": 26
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 256,
+     "reps": 16,
+     "ones": 128,
+     "prove_best": 136.141,
+     "prove_med": 137.394,
+     "verify_best": 42.679,
+     "verify_med": 42.891,
+     "prove_best_per_token": 0.532,
+     "verify_best_per_token": 0.167,
+     "proof_bytes": 474112,
+     "proof_bytes_per_token": 1852.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 1232,
+      "opening of the bit table": 358864,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 1.407,
+      "commit_bits": 63.499,
+      "commit_q": 7.936,
+      "sumcheck": 48.92,
+      "open_bits": 11.284,
+      "open_q": 3.231
+     },
+     "prover_phases_min": {
+      "setup": 1.352,
+      "commit_bits": 62.586,
+      "commit_q": 7.865,
+      "sumcheck": 48.198,
+      "open_bits": 11.161,
+      "open_q": 3.085
+     },
+     "prover_phases_fastest_run": {
+      "setup": 1.357,
+      "commit_bits": 63.384,
+      "commit_q": 8.15,
+      "sumcheck": 48.363,
+      "open_bits": 11.208,
+      "open_q": 3.207
+     },
+     "rounds": 21,
+     "rounds_deg3": 14,
+     "K": 26
+    }
+   ]
+  },
+  "gpu_all3": {
+   "environment": {
+    "backend": "gpu",
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "loadavg_start": [
+     20.88,
+     20.96,
+     20.85
+    ],
+    "cpu_threads": 128,
+    "utc": "2026-12-15 21:15:24",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "cupy": "14.2.0",
+    "nvidia_smi_start": "NVIDIA A100-SXM4-80GB, 8854 MiB, 81920 MiB, 12 %",
+    "loadavg_end": [
+     16.42,
+     18.58,
+     19.93
+    ]
+   },
+   "gpu_util_before_section": {
+    "modes": "12 %, 9176 MiB",
+    "score": "86 %, 4454 MiB",
+    "bit": "100 %, 8364 MiB",
+    "tokens": "100 %, 8364 MiB"
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 2.496,
+      "prove_med": 2.525,
+      "verify_best": 10.579,
+      "verify_med": 10.631,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 34.673,
+      "prove_med": 63.297,
+      "verify_best": 26.09,
+      "verify_med": 26.271,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 145.308,
+      "prove_med": 149.829,
+      "verify_best": 29.37,
+      "verify_med": 29.474,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 7.953,
+       "commit_bits": 5.25,
+       "commit_q": 7.525,
+       "sumcheck": 121.574,
+       "open_bits": 4.453,
+       "open_q": 2.997
+      },
+      "prover_phases_min": {
+       "setup": 6.463,
+       "commit_bits": 5.208,
+       "commit_q": 7.46,
+       "sumcheck": 117.179,
+       "open_bits": 4.419,
+       "open_q": 2.97
+      },
+      "prover_phases_fastest_run": {
+       "setup": 7.001,
+       "commit_bits": 5.371,
+       "commit_q": 7.47,
+       "sumcheck": 117.841,
+       "open_bits": 4.456,
+       "open_q": 2.983
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.239,
+      "commit_med": 35.146,
+      "open_ms_last": 8.591,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 91.855,
+      "selfcontained_prove_med": 92.689,
+      "selfcontained_verify_best": 48.643,
+      "selfcontained_verify_med": 48.783,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 80,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 5.881,
+      "prove_med": 5.964,
+      "verify_best": 10.572,
+      "verify_med": 10.622,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 26.663,
+      "prove_med": 26.799,
+      "verify_best": 26.159,
+      "verify_med": 26.295,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 32.7,
+      "prove_med": 53.734,
+      "verify_best": 29.244,
+      "verify_med": 29.338,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 1.737,
+       "commit_bits": 5.274,
+       "commit_q": 7.546,
+       "sumcheck": 31.383,
+       "open_bits": 4.456,
+       "open_q": 2.994
+      },
+      "prover_phases_min": {
+       "setup": 0.384,
+       "commit_bits": 5.22,
+       "commit_q": 7.445,
+       "sumcheck": 11.643,
+       "open_bits": 4.419,
+       "open_q": 2.967
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.386,
+       "commit_bits": 5.278,
+       "commit_q": 7.715,
+       "sumcheck": 11.661,
+       "open_bits": 4.492,
+       "open_q": 2.986
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.513,
+      "commit_med": 35.594,
+      "open_ms_last": 8.368,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 92.559,
+      "selfcontained_prove_med": 93.246,
+      "selfcontained_verify_best": 48.646,
+      "selfcontained_verify_med": 48.801,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ],
+   "score": [
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 1,
+     "prove_best": 11.057,
+     "prove_med": 11.501,
+     "verify_best": 10.526,
+     "verify_med": 10.585,
+     "proof_bytes": 592,
+     "digest": "cf41c6a15e4043a2"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 64,
+     "prove_best": 19.452,
+     "prove_med": 20.563,
+     "verify_best": 14.318,
+     "verify_med": 14.371,
+     "proof_bytes": 896,
+     "digest": "d7f81f8db1f29db5"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 3584,
+     "T": 512,
+     "prove_best": 18.023,
+     "prove_med": 18.294,
+     "verify_best": 16.11,
+     "verify_med": 16.189,
+     "proof_bytes": 1040,
+     "digest": "dca3e927daaa00a8"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 1,
+     "prove_best": 41.385,
+     "prove_med": 43.9,
+     "verify_best": 10.526,
+     "verify_med": 10.586,
+     "proof_bytes": 592,
+     "digest": "0c4ad771048d9e36"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 64,
+     "prove_best": 69.512,
+     "prove_med": 72.395,
+     "verify_best": 14.298,
+     "verify_med": 14.388,
+     "proof_bytes": 896,
+     "digest": "8ea719d4684cca92"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 4096,
+     "T": 512,
+     "prove_best": 89.066,
+     "prove_med": 92.456,
+     "verify_best": 16.042,
+     "verify_med": 16.108,
+     "proof_bytes": 1040,
+     "digest": "2270c33123a2e612"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 1,
+     "prove_best": 2.887,
+     "prove_med": 49.232,
+     "verify_best": 13.685,
+     "verify_med": 13.791,
+     "proof_bytes": 688,
+     "digest": "cbfe44d6ada800ca"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 64,
+     "prove_best": 6.621,
+     "prove_med": 6.737,
+     "verify_best": 17.481,
+     "verify_med": 17.549,
+     "proof_bytes": 992,
+     "digest": "5af0f5f918ac055a"
+    },
+    {
+     "backend": "gpu",
+     "mode": "score",
+     "d": 16384,
+     "T": 512,
+     "prove_best": 126.4,
+     "prove_med": 130.495,
+     "verify_best": 19.299,
+     "verify_med": 19.373,
+     "proof_bytes": 1136,
+     "digest": "9c3b86de30bb1b98"
+    }
+   ],
+   "bit": [
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 3584,
+     "T": 1,
+     "z": 1,
+     "prove_best": 60.145,
+     "prove_med": 63.135,
+     "verify_best": 26.024,
+     "verify_med": 26.152,
+     "proof_bytes": 7368,
+     "opening_bytes": 6400,
+     "digest": "4e1532006042dafc"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 3584,
+     "T": 64,
+     "z": 1,
+     "prove_best": 26.582,
+     "prove_med": 71.879,
+     "verify_best": 29.931,
+     "verify_med": 30.052,
+     "proof_bytes": 7672,
+     "opening_bytes": 6400,
+     "digest": "3d32b73aff117151"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 4096,
+     "T": 1,
+     "z": 0,
+     "prove_best": 60.84,
+     "prove_med": 63.302,
+     "verify_best": 26.096,
+     "verify_med": 26.191,
+     "proof_bytes": 7368,
+     "opening_bytes": 6400,
+     "digest": "a68b9a7f8beceec1"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 4096,
+     "T": 64,
+     "z": 1,
+     "prove_best": 88.306,
+     "prove_med": 90.698,
+     "verify_best": 29.915,
+     "verify_med": 29.993,
+     "proof_bytes": 7672,
+     "opening_bytes": 6400,
+     "digest": "f0f47691d159b066"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 16384,
+     "T": 1,
+     "z": 0,
+     "prove_best": 23.682,
+     "prove_med": 23.979,
+     "verify_best": 29.289,
+     "verify_med": 29.394,
+     "proof_bytes": 7464,
+     "opening_bytes": 6400,
+     "digest": "b9ad4ba1177aa241"
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_transparent",
+     "k": 30,
+     "d": 16384,
+     "T": 64,
+     "z": 1,
+     "prove_best": 98.332,
+     "prove_med": 102.65,
+     "verify_best": 33.106,
+     "verify_med": 33.329,
+     "proof_bytes": 7768,
+     "opening_bytes": 6400,
+     "digest": "23022c974e851683"
+    }
+   ],
+   "tokens": [
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 1,
+     "reps": 80,
+     "ones": 1,
+     "prove_best": 32.13,
+     "prove_med": 145.989,
+     "verify_best": 29.372,
+     "verify_med": 29.473,
+     "prove_best_per_token": 32.13,
+     "verify_best_per_token": 29.372,
+     "proof_bytes": 230688,
+     "proof_bytes_per_token": 230688.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 7.279,
+      "commit_bits": 5.296,
+      "commit_q": 7.548,
+      "sumcheck": 117.678,
+      "open_bits": 4.461,
+      "open_q": 2.999
+     },
+     "prover_phases_min": {
+      "setup": 0.376,
+      "commit_bits": 5.246,
+      "commit_q": 7.487,
+      "sumcheck": 11.354,
+      "open_bits": 4.425,
+      "open_q": 2.971
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.384,
+      "commit_bits": 5.262,
+      "commit_q": 7.487,
+      "sumcheck": 11.39,
+      "open_bits": 4.449,
+      "open_q": 2.973
+     },
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 16,
+     "reps": 26,
+     "ones": 8,
+     "prove_best": 57.323,
+     "prove_med": 151.135,
+     "verify_best": 35.579,
+     "verify_med": 35.631,
+     "prove_best_per_token": 3.583,
+     "verify_best_per_token": 2.224,
+     "proof_bytes": 285696,
+     "proof_bytes_per_token": 17856.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 976,
+      "opening of the bit table": 170704,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 4.428,
+      "commit_bits": 19.059,
+      "commit_q": 7.669,
+      "sumcheck": 108.215,
+      "open_bits": 6.196,
+      "open_q": 3.061
+     },
+     "prover_phases_min": {
+      "setup": 0.464,
+      "commit_bits": 18.868,
+      "commit_q": 7.587,
+      "sumcheck": 20.867,
+      "open_bits": 6.137,
+      "open_q": 3.038
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.464,
+      "commit_bits": 18.905,
+      "commit_q": 7.587,
+      "sumcheck": 20.878,
+      "open_bits": 6.181,
+      "open_q": 3.059
+     },
+     "rounds": 17,
+     "rounds_deg3": 10,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 4096,
+     "T": 256,
+     "reps": 16,
+     "ones": 128,
+     "prove_best": 241.509,
+     "prove_med": 250.721,
+     "verify_best": 42.3,
+     "verify_med": 42.419,
+     "prove_best_per_token": 0.943,
+     "verify_best_per_token": 0.165,
+     "proof_bytes": 474112,
+     "proof_bytes_per_token": 1852.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 1232,
+      "opening of the bit table": 358864,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 7.026,
+      "commit_bits": 64.204,
+      "commit_q": 7.982,
+      "sumcheck": 156.38,
+      "open_bits": 11.292,
+      "open_q": 3.242
+     },
+     "prover_phases_min": {
+      "setup": 4.997,
+      "commit_bits": 63.325,
+      "commit_q": 7.834,
+      "sumcheck": 148.376,
+      "open_bits": 11.244,
+      "open_q": 3.111
+     },
+     "prover_phases_fastest_run": {
+      "setup": 6.023,
+      "commit_bits": 63.764,
+      "commit_q": 8.014,
+      "sumcheck": 148.376,
+      "open_bits": 11.664,
+      "open_q": 3.225
+     },
+     "rounds": 21,
+     "rounds_deg3": 14,
+     "K": 27
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 1,
+     "reps": 80,
+     "ones": 1,
+     "prove_best": 103.754,
+     "prove_med": 110.112,
+     "verify_best": 29.436,
+     "verify_med": 29.525,
+     "prove_best_per_token": 103.754,
+     "verify_best_per_token": 29.436,
+     "proof_bytes": 230688,
+     "proof_bytes_per_token": 230688.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 720,
+      "opening of the bit table": 115952,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 5.459,
+      "commit_bits": 5.278,
+      "commit_q": 7.548,
+      "sumcheck": 84.069,
+      "open_bits": 4.466,
+      "open_q": 3.002
+     },
+     "prover_phases_min": {
+      "setup": 2.574,
+      "commit_bits": 5.238,
+      "commit_q": 7.46,
+      "sumcheck": 78.034,
+      "open_bits": 4.43,
+      "open_q": 2.975
+     },
+     "prover_phases_fastest_run": {
+      "setup": 5.359,
+      "commit_bits": 5.274,
+      "commit_q": 7.475,
+      "sumcheck": 78.034,
+      "open_bits": 4.441,
+      "open_q": 2.978
+     },
+     "rounds": 13,
+     "rounds_deg3": 6,
+     "K": 26
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 16,
+     "reps": 26,
+     "ones": 8,
+     "prove_best": 57.441,
+     "prove_med": 57.691,
+     "verify_best": 35.531,
+     "verify_med": 35.583,
+     "prove_best_per_token": 3.59,
+     "verify_best_per_token": 2.221,
+     "proof_bytes": 285696,
+     "proof_bytes_per_token": 17856.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 976,
+      "opening of the bit table": 170704,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 0.457,
+      "commit_bits": 19.128,
+      "commit_q": 7.605,
+      "sumcheck": 20.932,
+      "open_bits": 6.191,
+      "open_q": 3.059
+     },
+     "prover_phases_min": {
+      "setup": 0.446,
+      "commit_bits": 19.001,
+      "commit_q": 7.57,
+      "sumcheck": 20.851,
+      "open_bits": 6.149,
+      "open_q": 3.037
+     },
+     "prover_phases_fastest_run": {
+      "setup": 0.462,
+      "commit_bits": 19.001,
+      "commit_q": 7.579,
+      "sumcheck": 20.928,
+      "open_bits": 6.149,
+      "open_q": 3.061
+     },
+     "rounds": 17,
+     "rounds_deg3": 10,
+     "K": 26
+    },
+    {
+     "backend": "gpu",
+     "mode": "bit_zk",
+     "d": 3584,
+     "T": 256,
+     "reps": 16,
+     "ones": 128,
+     "prove_best": 133.538,
+     "prove_med": 304.283,
+     "verify_best": 42.412,
+     "verify_med": 42.484,
+     "prove_best_per_token": 0.522,
+     "verify_best_per_token": 0.166,
+     "proof_bytes": 474112,
+     "proof_bytes_per_token": 1852.0,
+     "parts": {
+      "commitment roots": 64,
+      "Q, y, yb, q(r)": 64,
+      "sumcheck rounds": 1232,
+      "opening of the bit table": 358864,
+      "opening of q": 113888
+     },
+     "prover_phases_med": {
+      "setup": 5.816,
+      "commit_bits": 66.162,
+      "commit_q": 7.919,
+      "sumcheck": 209.282,
+      "open_bits": 11.247,
+      "open_q": 3.208
+     },
+     "prover_phases_min": {
+      "setup": 1.331,
+      "commit_bits": 61.316,
+      "commit_q": 7.863,
+      "sumcheck": 47.993,
+      "open_bits": 11.188,
+      "open_q": 3.078
+     },
+     "prover_phases_fastest_run": {
+      "setup": 1.331,
+      "commit_bits": 61.316,
+      "commit_q": 7.966,
+      "sumcheck": 48.094,
+      "open_bits": 11.188,
+      "open_q": 3.192
+     },
+     "rounds": 21,
+     "rounds_deg3": 14,
+     "K": 26
+    }
+   ]
+  }
+ },
+ "confirmation_runs_final_code": {
+  "W_final_check2": {
+   "environment": {
+    "backend": "numpy",
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "loadavg_start": [
+     8.14,
+     3.36,
+     3.0
+    ],
+    "cpu_threads": 32,
+    "utc": "2026-12-15 21:37:59",
+    "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+    "loadavg_end": [
+     8.27,
+     3.55,
+     3.06
+    ]
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 15,
+     "backend": "numpy",
+     "score": {
+      "prove_best": 7.286,
+      "prove_med": 7.348,
+      "verify_best": 4.008,
+      "verify_med": 4.025,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 15.492,
+      "prove_med": 15.584,
+      "verify_best": 10.239,
+      "verify_med": 10.268,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 21.129,
+      "prove_med": 21.217,
+      "verify_best": 13.457,
+      "verify_med": 13.553,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 0.067,
+       "commit_bits": 2.463,
+       "commit_q": 3.511,
+       "sumcheck": 11.775,
+       "open_bits": 1.924,
+       "open_q": 1.336
+      },
+      "prover_phases_min": {
+       "setup": 0.067,
+       "commit_bits": 2.436,
+       "commit_q": 3.492,
+       "sumcheck": 11.719,
+       "open_bits": 1.911,
+       "open_q": 1.329
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.067,
+       "commit_bits": 2.449,
+       "commit_q": 3.514,
+       "sumcheck": 11.724,
+       "open_bits": 1.921,
+       "open_q": 1.337
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 17.686,
+      "commit_med": 30.616,
+      "open_ms_last": 13.048,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 103.793,
+      "selfcontained_prove_med": 122.227,
+      "selfcontained_verify_best": 38.99,
+      "selfcontained_verify_med": 42.849,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 15,
+     "backend": "numpy",
+     "score": {
+      "prove_best": 8.322,
+      "prove_med": 8.974,
+      "verify_best": 4.758,
+      "verify_med": 5.137,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 17.837,
+      "prove_med": 18.678,
+      "verify_best": 12.573,
+      "verify_med": 13.091,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 37.346,
+      "prove_med": 44.692,
+      "verify_best": 18.783,
+      "verify_med": 21.924,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 0.462,
+       "commit_bits": 7.029,
+       "commit_q": 10.87,
+       "sumcheck": 17.153,
+       "open_bits": 3.556,
+       "open_q": 3.247
+      },
+      "prover_phases_min": {
+       "setup": 0.236,
+       "commit_bits": 5.69,
+       "commit_q": 8.805,
+       "sumcheck": 15.35,
+       "open_bits": 3.147,
+       "open_q": 2.517
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.326,
+       "commit_bits": 5.69,
+       "commit_q": 8.805,
+       "sumcheck": 15.744,
+       "open_bits": 3.147,
+       "open_q": 2.517
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 76.083,
+      "commit_med": 94.999,
+      "open_ms_last": 7.139,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 74.408,
+      "selfcontained_prove_med": 105.97,
+      "selfcontained_verify_best": 27.618,
+      "selfcontained_verify_med": 30.13,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ]
+  },
+  "podcpu_final_check": {
+   "environment": {
+    "backend": "numpy",
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "loadavg_start": [
+     17.35,
+     14.98,
+     16.06
+    ],
+    "cpu_threads": 128,
+    "utc": "2026-12-15 21:37:14",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "loadavg_end": [
+     16.92,
+     14.97,
+     16.04
+    ]
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 9,
+     "backend": "numpy",
+     "score": {
+      "prove_best": 17.981,
+      "prove_med": 18.061,
+      "verify_best": 10.618,
+      "verify_med": 10.648,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 39.156,
+      "prove_med": 39.238,
+      "verify_best": 26.457,
+      "verify_med": 26.622,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 48.795,
+      "prove_med": 48.929,
+      "verify_best": 30.234,
+      "verify_med": 30.327,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 0.115,
+       "commit_bits": 5.228,
+       "commit_q": 7.466,
+       "sumcheck": 28.514,
+       "open_bits": 4.438,
+       "open_q": 2.998
+      },
+      "prover_phases_min": {
+       "setup": 0.113,
+       "commit_bits": 5.201,
+       "commit_q": 7.441,
+       "sumcheck": 28.426,
+       "open_bits": 4.407,
+       "open_q": 2.984
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.113,
+       "commit_bits": 5.221,
+       "commit_q": 7.454,
+       "sumcheck": 28.426,
+       "open_bits": 4.418,
+       "open_q": 2.988
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.972,
+      "commit_med": 35.854,
+      "open_ms_last": 8.842,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 93.768,
+      "selfcontained_prove_med": 94.283,
+      "selfcontained_verify_best": 49.414,
+      "selfcontained_verify_med": 49.565,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 9,
+     "backend": "numpy",
+     "score": {
+      "prove_best": 17.954,
+      "prove_med": 17.962,
+      "verify_best": 10.565,
+      "verify_med": 10.631,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 38.794,
+      "prove_med": 38.937,
+      "verify_best": 26.449,
+      "verify_med": 26.504,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 48.772,
+      "prove_med": 48.848,
+      "verify_best": 30.203,
+      "verify_med": 30.297,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 0.109,
+       "commit_bits": 5.239,
+       "commit_q": 7.494,
+       "sumcheck": 28.486,
+       "open_bits": 4.409,
+       "open_q": 2.982
+      },
+      "prover_phases_min": {
+       "setup": 0.108,
+       "commit_bits": 5.214,
+       "commit_q": 7.431,
+       "sumcheck": 28.43,
+       "open_bits": 4.395,
+       "open_q": 2.972
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.109,
+       "commit_bits": 5.22,
+       "commit_q": 7.437,
+       "sumcheck": 28.43,
+       "open_bits": 4.409,
+       "open_q": 2.993
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 35.621,
+      "commit_med": 35.74,
+      "open_ms_last": 11.0,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 94.345,
+      "selfcontained_prove_med": 95.777,
+      "selfcontained_verify_best": 49.409,
+      "selfcontained_verify_med": 49.554,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ]
+  },
+  "gpu_final_check": {
+   "environment": {
+    "backend": "gpu",
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "loadavg_start": [
+     18.06,
+     14.75,
+     16.04
+    ],
+    "cpu_threads": 128,
+    "utc": "2026-12-15 21:36:32",
+    "cpu": "AMD EPYC 7742 64-Core Processor",
+    "cupy": "14.2.0",
+    "nvidia_smi_start": "NVIDIA A100-SXM4-80GB, 4161 MiB, 81920 MiB, 100 %",
+    "loadavg_end": [
+     17.35,
+     14.98,
+     16.06
+    ]
+   },
+   "gpu_util_before_section": {
+    "modes": "100 %, 4161 MiB"
+   },
+   "modes": [
+    {
+     "d": 4096,
+     "T": 1,
+     "c": -12345,
+     "reps": 40,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 41.364,
+      "prove_med": 44.787,
+      "verify_best": 10.582,
+      "verify_med": 10.648,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "0c4ad771048d9e36"
+     },
+     "bit_transparent": {
+      "prove_best": 59.691,
+      "prove_med": 64.688,
+      "verify_best": 26.245,
+      "verify_med": 26.338,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "a68b9a7f8beceec1"
+     },
+     "bit_zk": {
+      "prove_best": 32.353,
+      "prove_med": 147.923,
+      "verify_best": 30.329,
+      "verify_med": 30.452,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 7.255,
+       "commit_bits": 5.263,
+       "commit_q": 7.536,
+       "sumcheck": 119.601,
+       "open_bits": 4.445,
+       "open_q": 3.009
+      },
+      "prover_phases_min": {
+       "setup": 0.389,
+       "commit_bits": 5.225,
+       "commit_q": 7.465,
+       "sumcheck": 11.521,
+       "open_bits": 4.411,
+       "open_q": 2.972
+      },
+      "prover_phases_fastest_run": {
+       "setup": 0.394,
+       "commit_bits": 5.293,
+       "commit_q": 7.551,
+       "sumcheck": 11.521,
+       "open_bits": 4.434,
+       "open_q": 2.983
+      },
+      "K": 27,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.499,
+      "commit_med": 35.041,
+      "open_ms_last": 8.582,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 92.953,
+      "selfcontained_prove_med": 93.981,
+      "selfcontained_verify_best": 49.587,
+      "selfcontained_verify_med": 49.841,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    },
+    {
+     "d": 3584,
+     "T": 1,
+     "c": -12345,
+     "reps": 40,
+     "backend": "gpu",
+     "score": {
+      "prove_best": 2.63,
+      "prove_med": 2.69,
+      "verify_best": 10.558,
+      "verify_med": 10.676,
+      "proof_bytes": 592,
+      "parts": {
+       "sumcheck rounds": 576,
+       "y": 16
+      },
+      "digest": "cf41c6a15e4043a2"
+     },
+     "bit_transparent": {
+      "prove_best": 59.094,
+      "prove_med": 65.012,
+      "verify_best": 26.322,
+      "verify_med": 26.448,
+      "proof_bytes": 7368,
+      "k": 30,
+      "parts": {
+       "commitment": 40,
+       "inner-product rounds": 576,
+       "bit-check rounds": 320,
+       "y, yb": 32,
+       "opening of the bit table": 6400
+      },
+      "digest": "4e1532006042dafc"
+     },
+     "bit_zk": {
+      "prove_best": 147.174,
+      "prove_med": 157.914,
+      "verify_best": 30.256,
+      "verify_med": 30.37,
+      "proof_bytes": 230688,
+      "parts": {
+       "commitment roots": 64,
+       "Q, y, yb, q(r)": 64,
+       "sumcheck rounds": 720,
+       "opening of the bit table": 115952,
+       "opening of q": 113888
+      },
+      "prover_phases_med": {
+       "setup": 7.881,
+       "commit_bits": 5.253,
+       "commit_q": 7.514,
+       "sumcheck": 128.953,
+       "open_bits": 4.461,
+       "open_q": 3.024
+      },
+      "prover_phases_min": {
+       "setup": 6.723,
+       "commit_bits": 5.222,
+       "commit_q": 7.442,
+       "sumcheck": 119.527,
+       "open_bits": 4.426,
+       "open_q": 2.994
+      },
+      "prover_phases_fastest_run": {
+       "setup": 7.19,
+       "commit_bits": 5.236,
+       "commit_q": 7.519,
+       "sumcheck": 119.527,
+       "open_bits": 4.5,
+       "open_q": 3.02
+      },
+      "K": 26,
+      "bit_cells": 32,
+      "rounds": 13,
+      "rounds_deg3": 6,
+      "q_coefficients": 33
+     },
+     "standin_masked_activations": {
+      "commit_best": 34.127,
+      "commit_med": 34.451,
+      "open_ms_last": 8.506,
+      "opening_bytes": 235472,
+      "root_bytes": 32,
+      "selfcontained_prove_best": 91.376,
+      "selfcontained_prove_med": 91.949,
+      "selfcontained_verify_best": 49.644,
+      "selfcontained_verify_med": 49.801,
+      "selfcontained_proof_bytes": 466192,
+      "note": "host CPU in every backend"
+     }
+    }
+   ]
+  }
+ },
+ "previous_before_review_fixes": {
+  "note": "simple zk-probe, score mode in cpu_numpy_local / gpu rows; decision-bit mode in bit_cpu_numpy_local (added later the same day, local CPU only). ms. cpu = local machine numpy (busy, best of 3); gpu = A100, kernel sumcheck of zkprobe/gpu.py, best of 7 after warm-up; verify_cpu_ms in the gpu rows = numpy verifier on the pod CPU. Proof bytes identical between cpu and gpu (digest).",
+  "cpu_numpy_local": [
+   {
+    "backend": "numpy",
+    "d": 3584,
+    "T": 1,
+    "prove_ms": 11.21,
+    "verify_cpu_ms": 5.83,
+    "proof_bytes": 592,
+    "digest": "b220e7f20c62bd97"
+   },
+   {
+    "backend": "numpy",
+    "d": 3584,
+    "T": 64,
+    "prove_ms": 55.41,
+    "verify_cpu_ms": 7.47,
+    "proof_bytes": 896,
+    "digest": "6bba91625886bd6d"
+   },
+   {
+    "backend": "numpy",
+    "d": 3584,
+    "T": 512,
+    "prove_ms": 210.8,
+    "verify_cpu_ms": 6.06,
+    "proof_bytes": 1040,
+    "digest": "63d417a8632205f8"
+   },
+   {
+    "backend": "numpy",
+    "d": 4096,
+    "T": 1,
+    "prove_ms": 7.41,
+    "verify_cpu_ms": 4.01,
+    "proof_bytes": 592,
+    "digest": "621a061953b86204"
+   },
+   {
+    "backend": "numpy",
+    "d": 4096,
+    "T": 64,
+    "prove_ms": 38.2,
+    "verify_cpu_ms": 5.39,
+    "proof_bytes": 896,
+    "digest": "d6f5c68a89bace26"
+   },
+   {
+    "backend": "numpy",
+    "d": 4096,
+    "T": 512,
+    "prove_ms": 220.38,
+    "verify_cpu_ms": 6.08,
+    "proof_bytes": 1040,
+    "digest": "1c7563d3d572a254"
+   },
+   {
+    "backend": "numpy",
+    "d": 16384,
+    "T": 1,
+    "prove_ms": 13.06,
+    "verify_cpu_ms": 5.6,
+    "proof_bytes": 688,
+    "digest": "8ee7e94a06927fb3"
+   },
+   {
+    "backend": "numpy",
+    "d": 16384,
+    "T": 64,
+    "prove_ms": 101.35,
+    "verify_cpu_ms": 7.1,
+    "proof_bytes": 992,
+    "digest": "7f1e8f4edb3aad83"
+   },
+   {
+    "backend": "numpy",
+    "d": 16384,
+    "T": 512,
+    "prove_ms": 680.37,
+    "verify_cpu_ms": 7.71,
+    "proof_bytes": 1136,
+    "digest": "91655555d8b9f9b6"
+   }
+  ],
+  "gpu_a100": [
+   {
+    "backend": "gpu",
+    "d": 3584,
+    "T": 1,
+    "prove_ms": 2.68,
+    "verify_cpu_ms": 10.76,
+    "proof_bytes": 592,
+    "digest": "b220e7f20c62bd97"
+   },
+   {
+    "backend": "gpu",
+    "d": 3584,
+    "T": 64,
+    "prove_ms": 5.98,
+    "verify_cpu_ms": 14.53,
+    "proof_bytes": 896,
+    "digest": "6bba91625886bd6d"
+   },
+   {
+    "backend": "gpu",
+    "d": 3584,
+    "T": 512,
+    "prove_ms": 18.72,
+    "verify_cpu_ms": 16.52,
+    "proof_bytes": 1040,
+    "digest": "63d417a8632205f8"
+   },
+   {
+    "backend": "gpu",
+    "d": 4096,
+    "T": 1,
+    "prove_ms": 2.57,
+    "verify_cpu_ms": 10.77,
+    "proof_bytes": 592,
+    "digest": "621a061953b86204"
+   },
+   {
+    "backend": "gpu",
+    "d": 4096,
+    "T": 64,
+    "prove_ms": 5.89,
+    "verify_cpu_ms": 14.84,
+    "proof_bytes": 896,
+    "digest": "d6f5c68a89bace26"
+   },
+   {
+    "backend": "gpu",
+    "d": 4096,
+    "T": 512,
+    "prove_ms": 18.47,
+    "verify_cpu_ms": 16.52,
+    "proof_bytes": 1040,
+    "digest": "1c7563d3d572a254"
+   },
+   {
+    "backend": "gpu",
+    "d": 16384,
+    "T": 1,
+    "prove_ms": 3.0,
+    "verify_cpu_ms": 13.98,
+    "proof_bytes": 688,
+    "digest": "8ee7e94a06927fb3"
+   },
+   {
+    "backend": "gpu",
+    "d": 16384,
+    "T": 64,
+    "prove_ms": 7.07,
+    "verify_cpu_ms": 17.72,
+    "proof_bytes": 992,
+    "digest": "7f1e8f4edb3aad83"
+   },
+   {
+    "backend": "gpu",
+    "d": 16384,
+    "T": 512,
+    "prove_ms": 23.36,
+    "verify_cpu_ms": 19.59,
+    "proof_bytes": 1136,
+    "digest": "91655555d8b9f9b6"
+   }
+  ],
+  "bit_note": "decision-bit mode (zkprobe/simple_probe.py prove_bit/verify_bit), k=30 bits, Ligero default parameters, local CPU numpy, busy machine, best of 3; score_same_run_* = score mode on the same instance in the same process. TRANSPARENT (not zero-knowledge: the verifier can read the score off the first round message). T=512 not measured in bit mode.",
+  "bit_cpu_numpy_local": [
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 3584,
+    "T": 1,
+    "z": 1,
+    "prove_ms": 19.84,
+    "verify_cpu_ms": 12.09,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 10.06,
+    "score_same_run_verify_ms": 4.65,
+    "score_proof_bytes": 592
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 3584,
+    "T": 64,
+    "z": 1,
+    "prove_ms": 86.63,
+    "verify_cpu_ms": 12.18,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 48.59,
+    "score_same_run_verify_ms": 5.64,
+    "score_proof_bytes": 896
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 4096,
+    "T": 1,
+    "z": 0,
+    "prove_ms": 17.33,
+    "verify_cpu_ms": 10.39,
+    "proof_bytes": 7368,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 7.67,
+    "score_same_run_verify_ms": 4.25,
+    "score_proof_bytes": 592
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 4096,
+    "T": 64,
+    "z": 1,
+    "prove_ms": 64.21,
+    "verify_cpu_ms": 13.04,
+    "proof_bytes": 7672,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 60.1,
+    "score_same_run_verify_ms": 5.59,
+    "score_proof_bytes": 896
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 16384,
+    "T": 1,
+    "z": 0,
+    "prove_ms": 23.62,
+    "verify_cpu_ms": 13.11,
+    "proof_bytes": 7464,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 13.84,
+    "score_same_run_verify_ms": 6.18,
+    "score_proof_bytes": 688
+   },
+   {
+    "backend": "numpy",
+    "mode": "bit",
+    "k": 30,
+    "d": 16384,
+    "T": 64,
+    "z": 1,
+    "prove_ms": 224.41,
+    "verify_cpu_ms": 14.0,
+    "proof_bytes": 7768,
+    "opening_bytes": 6400,
+    "score_same_run_prove_ms": 242.24,
+    "score_same_run_verify_ms": 8.68,
+    "score_proof_bytes": 992
+   }
+  ],
+  "zkproof_transparent_vs_zk_note": "zkprobe/zkproof.py prove_zk_probe/verify_zk_probe timed here via the helpers of tests/test_zkproof.py (that test prints no timings), default PCSParams, d=4096, T=1, n=64 (toy LWE dimension, INSECURE), local CPU busy, best of 3; used only to ESTIMATE the cost of masking the simple bit proof",
+  "zkproof_transparent_vs_zk": [
+   {
+    "d": 4096,
+    "n": 64,
+    "T": 1,
+    "mode": "transparent",
+    "prove_ms": 47.6,
+    "verify_ms": 15.6,
+    "proof_bytes": 234058
+   },
+   {
+    "d": 4096,
+    "n": 64,
+    "T": 1,
+    "mode": "masked-eval",
+    "prove_ms": 50.2,
+    "verify_ms": 16.5,
+    "proof_bytes": 236154
+   },
+   {
+    "d": 4096,
+    "n": 64,
+    "T": 1,
+    "mode": "zk",
+    "prove_ms": 60.7,
+    "verify_ms": 22.9,
+    "proof_bytes": 349092
+   }
+  ],
+  "fhe_decision_bit_measured_here": {
+   "note": "local CPU, one run each, busy machine, INSECURE toy/demo parameters",
+   "pbsproof_b_big_N512_n64_Bg8_L8": {
+    "prove_s": 7.4,
+    "verify_s": 0.4,
+    "proof_MB": 7.3,
+    "cmd": "tests/test_pbsproof_b.py --big 512 64 8 8"
+   },
+   "pbsproof_b_full_N1024_512steps_REPORTED_NOT_REMEASURED": {
+    "prove_s": 129,
+    "verify_s": 3.4,
+    "proof_MB": 46
+   },
+   "glueproof_n64_ns16_N64_queries60": {
+    "prove_s": 0.36,
+    "verify_s": 0.19,
+    "proof_bytes": 133648,
+    "cmd": "tests/test_glueproof.py (19 tests OK)"
+   },
+   "decision_bit_chain_d64_n64_ns16_N64_queries40": {
+    "prove_s": 0.74,
+    "prefix_s": 0.39,
+    "blind_rotation_s": 0.33,
+    "verify_s": 0.42,
+    "proof_bytes": 450544,
+    "cmd": "tests/test_decision_bit.py (10 tests OK)"
+   }
+  }
+ }
+}

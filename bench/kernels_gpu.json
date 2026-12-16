@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "cuda_runtime": 12090,
+    "python": "3.12.3",
+    "numpy": "2.1.2",
+    "cupy": "14.2.0",
+    "gpu_runs": 5,
+    "gpu_warmups": 1,
+    "numpy_runs": 1,
+    "numpy_case_limit_seconds": 20.0,
+    "numpy_total_limit_seconds": 140.0,
+    "command": "PYTHONPATH=\"$PWD\" python3 -B tests/cuda/benchmark_kernels_gpu.py",
+    "numpy_wall_seconds": 55.6207790824119,
+    "benchmark_wall_seconds": 62.18357343412936
+  },
+  "results": [
+    {
+      "kernel": "matvec_t",
+      "size": "(4096, 1024)",
+      "numpy_seconds": 0.12365796114318073,
+      "gpu_milliseconds": 0.10473600029945374,
+      "speedup": 1180.6633897573581,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "row_combine",
+      "size": "(4096, 1024)",
+      "numpy_seconds": 0.5506158901844174,
+      "gpu_milliseconds": 0.060416001826524734,
+      "speedup": 9113.74261020162,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "matvec_t",
+      "size": "(4096, 2560)",
+      "numpy_seconds": 0.2573795239441097,
+      "gpu_milliseconds": 0.1302720010280609,
+      "speedup": 1975.7086857725437,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "row_combine",
+      "size": "(4096, 2560)",
+      "numpy_seconds": 1.2656533161643893,
+      "gpu_milliseconds": 0.1327359974384308,
+      "speedup": 9535.117380283062,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "matvec_t",
+      "size": "(16384, 2560)",
+      "numpy_seconds": 1.0184245801065117,
+      "gpu_milliseconds": 0.3335680067539215,
+      "speedup": 3053.1242789654584,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "row_combine",
+      "size": "(16384, 2560)",
+      "numpy_seconds": 5.164702566107735,
+      "gpu_milliseconds": 0.49027198553085327,
+      "speedup": 10534.361983819113,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_base_ext",
+      "size": "2^20 entries",
+      "numpy_seconds": 0.19291546591557562,
+      "gpu_milliseconds": 0.04927999898791313,
+      "speedup": 3914.6808010871073,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_ext_ext",
+      "size": "2^20 entries",
+      "numpy_seconds": 0.27847549598664045,
+      "gpu_milliseconds": 0.06982400268316269,
+      "speedup": 3988.248815386114,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_base",
+      "size": "2^20 entries",
+      "numpy_seconds": 0.07328112702816725,
+      "gpu_milliseconds": 0.021183999255299568,
+      "speedup": 3459.2678249757123,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_ext",
+      "size": "2^20 entries",
+      "numpy_seconds": 0.12600528192706406,
+      "gpu_milliseconds": 0.02393599972128868,
+      "speedup": 5264.25816319654,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "eq_table",
+      "size": "20 variables",
+      "numpy_seconds": 0.3095641362015158,
+      "gpu_milliseconds": 0.2207999974489212,
+      "speedup": 1402.0115026184674,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_base_ext",
+      "size": "2^22 entries",
+      "numpy_seconds": 0.7540720941033214,
+      "gpu_milliseconds": 0.12720000743865967,
+      "speedup": 5928.239386833067,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_ext_ext",
+      "size": "2^22 entries",
+      "numpy_seconds": 1.0448732019867748,
+      "gpu_milliseconds": 0.20211200416088104,
+      "speedup": 5169.773098460081,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_base",
+      "size": "2^22 entries",
+      "numpy_seconds": 0.41526141995564103,
+      "gpu_milliseconds": 0.045343998819589615,
+      "speedup": 9158.023790708085,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_ext",
+      "size": "2^22 entries",
+      "numpy_seconds": 0.6503254391718656,
+      "gpu_milliseconds": 0.07036799937486649,
+      "speedup": 9241.778151279144,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "eq_table",
+      "size": "22 variables",
+      "numpy_seconds": 1.7586693949997425,
+      "gpu_milliseconds": 0.23257599771022797,
+      "speedup": 7561.697734565503,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_base_ext",
+      "size": "2^24 entries",
+      "numpy_seconds": 2.8956185111310333,
+      "gpu_milliseconds": 0.3458560109138489,
+      "speedup": 8372.323798797062,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "sumcheck_round_ext_ext",
+      "size": "2^24 entries",
+      "numpy_seconds": 4.135878675850108,
+      "gpu_milliseconds": 0.6676160097122192,
+      "speedup": 6194.996248866035,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_base",
+      "size": "2^24 entries",
+      "numpy_seconds": 2.6824830130208284,
+      "gpu_milliseconds": 0.16627199947834015,
+      "speedup": 16133.101312528986,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "fold_ext",
+      "size": "2^24 entries",
+      "numpy_seconds": 6.944957870990038,
+      "gpu_milliseconds": 0.25971201062202454,
+      "speedup": 26740.99613012306,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "eq_table",
+      "size": "24 variables",
+      "numpy_seconds": 13.599631004035473,
+      "gpu_milliseconds": 0.605567991733551,
+      "speedup": 22457.6450368587,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=1024, batch=16",
+      "numpy_seconds": 0.005930355051532388,
+      "gpu_milliseconds": 0.12694400548934937,
+      "speedup": 46.716306364146874,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=1024, batch=16",
+      "numpy_seconds": 0.0059167188592255116,
+      "gpu_milliseconds": 0.14236800372600555,
+      "speedup": 41.559330076809516,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=2048, batch=16",
+      "numpy_seconds": 0.011900715995579958,
+      "gpu_milliseconds": 0.1324159950017929,
+      "speedup": 89.87370442233072,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=2048, batch=16",
+      "numpy_seconds": 0.01192384003661573,
+      "gpu_milliseconds": 0.14633600413799286,
+      "speedup": 81.48261329707834,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=1024, batch=256",
+      "numpy_seconds": 0.05084612499922514,
+      "gpu_milliseconds": 0.12319999933242798,
+      "speedup": 412.7120558014623,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=1024, batch=256",
+      "numpy_seconds": 0.052596793975681067,
+      "gpu_milliseconds": 0.14047999680042267,
+      "speedup": 374.4077105184189,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=2048, batch=256",
+      "numpy_seconds": 0.12186456006020308,
+      "gpu_milliseconds": 0.13836799561977386,
+      "speedup": 880.7279422842754,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=2048, batch=256",
+      "numpy_seconds": 0.1244981640484184,
+      "gpu_milliseconds": 0.14243200421333313,
+      "speedup": 874.0884096663162,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=1024, batch=4096",
+      "numpy_seconds": 1.5180402430705726,
+      "gpu_milliseconds": 0.5614719986915588,
+      "speedup": 2703.6793403912893,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=1024, batch=4096",
+      "numpy_seconds": 1.5010662770364434,
+      "gpu_milliseconds": 0.6141759753227234,
+      "speedup": 2444.032878765238,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "ntt",
+      "size": "N=2048, batch=4096",
+      "numpy_seconds": 3.9137861740309745,
+      "gpu_milliseconds": 1.1763839721679688,
+      "speedup": 3326.963191123917,
+      "numpy_skip_reason": null
+    },
+    {
+      "kernel": "intt",
+      "size": "N=2048, batch=4096",
+      "numpy_seconds": 4.058206774992868,
+      "gpu_milliseconds": 1.2750400304794312,
+      "speedup": 3182.8073456383413,
+      "numpy_skip_reason": null
+    }
+  ]
+}

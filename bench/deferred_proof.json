@@ -1,0 +1,2865 @@
+{
+ "description": "Measurements for zkprobe/deferred/proof.py (see bench/deferred_proof.md). Times in seconds, sizes in bytes. prover_s.ciphertext is the homomorphic evaluation of the relation (not part of the proof); the discharge of the activation claims (proof of inference) is not included anywhere.",
+ "commands": {
+  "local_cpu": "python3 tests/test_deferred_proof.py --bench --out <prefix>",
+  "local_cpu_single_query_best_of_10": "python3 tests/test_deferred_proof.py --bench --qs 1 --reps 10 --out <prefix>",
+  "pod_cpu_native_16_threads": "python tests/test_deferred_proof.py --bench --gpu --backends native,gpu --threads 16 --out <prefix>  (native rows kept; its gpu rows were superseded)",
+  "pod_gpu": "python tests/test_deferred_proof.py --bench --gpu --backends gpu --threads 16 --out <prefix>"
+ },
+ "local_cpu": {
+  "date": "2026-12-15 21:21:12 UTC",
+  "machine": "ms-a2",
+  "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+  "threads": 32,
+  "numpy": "2.3.5",
+  "python": "3.14.4",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "mask_x": true
+  },
+  "d": 4096,
+  "prover_native_threads": 32,
+  "runs": [
+   {
+    "Q": 1,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.2014668600168079,
+     "commit": 0.04969094501575455,
+     "batch_coeffs": 0.5633595260442235,
+     "sumcheck": 0.0547857359633781,
+     "openings": 0.007813380972947925,
+     "total": 0.8775854710256681
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00013235601363703609,
+      "batch_coeffs": 0.6170667799888179,
+      "sumcheck_checks": 0.004276054038200527,
+      "openings": 0.01528704701922834,
+      "total": 0.6377416549948975
+     },
+     "native_1_thread": {
+      "transcript": 9.94250294752419e-05,
+      "batch_coeffs": 0.010795140988193452,
+      "sumcheck_checks": 0.004139919998124242,
+      "openings": 0.015173725958447903,
+      "total": 0.0311042940011248
+     },
+     "native_8_threads": {
+      "transcript": 0.0001365139614790678,
+      "batch_coeffs": 0.004564121016301215,
+      "sumcheck_checks": 0.0042163829784840345,
+      "openings": 0.016452129988465458,
+      "total": 0.026484478963539004
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.8775854710256681,
+    "prover_proof_only_s_per_query": 0.6761186110088602,
+    "verifier_s_per_query": {
+     "numpy": 0.6377416549948975,
+     "native_1_thread": 0.0311042940011248,
+     "native_8_threads": 0.026484478963539004
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 16,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 3.746480751025956,
+     "commit": 0.939492616977077,
+     "batch_coeffs": 0.651940142037347,
+     "sumcheck": 0.33745650597848,
+     "openings": 0.04204774199752137,
+     "total": 5.722007927950472
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.000268290052190423,
+      "batch_coeffs": 0.6796030280529521,
+      "sumcheck_checks": 0.005016163981053978,
+      "openings": 0.033214879978913814,
+      "total": 0.7195060410303995
+     },
+     "native_1_thread": {
+      "transcript": 0.0002556270337663591,
+      "batch_coeffs": 0.012458363024052233,
+      "sumcheck_checks": 0.0048643010086379945,
+      "openings": 0.03175125003326684,
+      "total": 0.05056816100841388
+     },
+     "native_8_threads": {
+      "transcript": 0.0002812750171869993,
+      "batch_coeffs": 0.007265168009325862,
+      "sumcheck_checks": 0.005131929996423423,
+      "openings": 0.030929298023693264,
+      "total": 0.04500997602008283
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.3576254954969045,
+    "prover_proof_only_s_per_query": 0.12347044855778222,
+    "verifier_s_per_query": {
+     "numpy": 0.04496912756439997,
+     "native_1_thread": 0.0031605100630258676,
+     "native_8_threads": 0.002813123501255177
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 64,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 15.145185539964586,
+     "commit": 4.901455562969204,
+     "batch_coeffs": 0.6568274070159532,
+     "sumcheck": 1.7428319120081142,
+     "openings": 0.2652186460327357,
+     "total": 22.71420475601917
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0007053759763948619,
+      "batch_coeffs": 0.5253094190265983,
+      "sumcheck_checks": 0.005045309022534639,
+      "openings": 0.046411940013058484,
+      "total": 0.5791279810364358
+     },
+     "native_1_thread": {
+      "transcript": 0.0005379730137065053,
+      "batch_coeffs": 0.012501333025284111,
+      "sumcheck_checks": 0.005071107007097453,
+      "openings": 0.046110418043099344,
+      "total": 0.06549217103747651
+     },
+     "native_8_threads": {
+      "transcript": 0.0005329539999365807,
+      "batch_coeffs": 0.006458012969233096,
+      "sumcheck_checks": 0.004956062010023743,
+      "openings": 0.04633543698582798,
+      "total": 0.05956317501841113
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.35490944931279955,
+    "prover_proof_only_s_per_query": 0.11826592525085289,
+    "verifier_s_per_query": {
+     "numpy": 0.00904887470369431,
+     "native_1_thread": 0.0010233151724605705,
+     "native_8_threads": 0.0009306746096626739
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 256,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 53.399255724973045,
+     "commit": 16.418745057017077,
+     "batch_coeffs": 0.5721300320001319,
+     "sumcheck": 6.682695267954841,
+     "openings": 0.7057279919972643,
+     "total": 77.78304406401003
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0020775530138053,
+      "batch_coeffs": 0.4895703900256194,
+      "sumcheck_checks": 0.005688955949153751,
+      "openings": 0.09477736800909042,
+      "total": 0.5942468930152245
+     },
+     "native_1_thread": {
+      "transcript": 0.0020896950154565275,
+      "batch_coeffs": 0.020875687012448907,
+      "sumcheck_checks": 0.0056648910394869745,
+      "openings": 0.09285968402400613,
+      "total": 0.12366199697135016
+     },
+     "native_8_threads": {
+      "transcript": 0.0019315609824843705,
+      "batch_coeffs": 0.014310357975773513,
+      "sumcheck_checks": 0.005806834960822016,
+      "openings": 0.09760972898220643,
+      "total": 0.1217847170191817
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.30384001587503917,
+    "prover_proof_only_s_per_query": 0.09524917319936321,
+    "verifier_s_per_query": {
+     "numpy": 0.0023212769258407207,
+     "native_1_thread": 0.0004830546756693366,
+     "native_8_threads": 0.0004757215508561785
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.017188202997203916,
+     "commit": 0.03307881695218384,
+     "batch_coeffs": 0.012470178015064448,
+     "sumcheck": 0.05490311305038631,
+     "openings": 0.00762590701924637,
+     "total": 0.1258059840183705
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00010730000212788582,
+      "batch_coeffs": 0.4155280170380138,
+      "sumcheck_checks": 0.004230135993566364,
+      "openings": 0.015594922006130219,
+      "total": 0.4363851399975829
+     },
+     "native_1_thread": {
+      "transcript": 0.00013351900270208716,
+      "batch_coeffs": 0.010865926975384355,
+      "sumcheck_checks": 0.004245134012307972,
+      "openings": 0.015553796023596078,
+      "total": 0.03176570899086073
+     },
+     "native_8_threads": {
+      "transcript": 0.0001065980177372694,
+      "batch_coeffs": 0.005113913037348539,
+      "sumcheck_checks": 0.004898832994513214,
+      "openings": 0.015836382983252406,
+      "total": 0.02689863496925682
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.1258059840183705,
+    "prover_proof_only_s_per_query": 0.10861778102116659,
+    "verifier_s_per_query": {
+     "numpy": 0.4363851399975829,
+     "native_1_thread": 0.03176570899086073,
+     "native_8_threads": 0.02689863496925682
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 16,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.28260051703546196,
+     "commit": 0.6518793550203554,
+     "batch_coeffs": 0.014890249003656209,
+     "sumcheck": 0.28101387899369,
+     "openings": 0.02816848299698904,
+     "total": 1.2596310539520346
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00021362799452617764,
+      "batch_coeffs": 0.32397559098899364,
+      "sumcheck_checks": 0.004732702975161374,
+      "openings": 0.029278662987053394,
+      "total": 0.35916370002087206
+     },
+     "native_1_thread": {
+      "transcript": 0.0002184470067732036,
+      "batch_coeffs": 0.011176164960488677,
+      "sumcheck_checks": 0.004610183998011053,
+      "openings": 0.0287877669907175,
+      "total": 0.04581568198045716
+     },
+     "native_8_threads": {
+      "transcript": 0.00020764698274433613,
+      "batch_coeffs": 0.005492419004440308,
+      "sumcheck_checks": 0.004613741999492049,
+      "openings": 0.02887458895565942,
+      "total": 0.04013469099299982
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.07872694087200216,
+    "prover_proof_only_s_per_query": 0.06106440855728579,
+    "verifier_s_per_query": {
+     "numpy": 0.022447731251304504,
+     "native_1_thread": 0.0028634801237785723,
+     "native_8_threads": 0.002508418187062489
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 64,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 1.1347565770265646,
+     "commit": 3.6342286720173433,
+     "batch_coeffs": 0.01945055101532489,
+     "sumcheck": 1.5892038889578544,
+     "openings": 0.23166285699699074,
+     "total": 6.612569475953933
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0007365029887296259,
+      "batch_coeffs": 0.5603370769531466,
+      "sumcheck_checks": 0.005304068035911769,
+      "openings": 0.048830683052074164,
+      "total": 0.6173039770219475
+     },
+     "native_1_thread": {
+      "transcript": 0.0006814909866079688,
+      "batch_coeffs": 0.013420289033092558,
+      "sumcheck_checks": 0.005326078971847892,
+      "openings": 0.04868114402052015,
+      "total": 0.06988736696075648
+     },
+     "native_8_threads": {
+      "transcript": 0.0006459539872594178,
+      "batch_coeffs": 0.008064563968218863,
+      "sumcheck_checks": 0.005159117979928851,
+      "openings": 0.050044675008393824,
+      "total": 0.06563721399288625
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.1033213980617802,
+    "prover_proof_only_s_per_query": 0.08559082654574013,
+    "verifier_s_per_query": {
+     "numpy": 0.00964537464096793,
+     "native_1_thread": 0.00109199010876182,
+     "native_8_threads": 0.0010255814686388476
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 256,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 4.499368466029409,
+     "commit": 17.99141346703982,
+     "batch_coeffs": 0.03795494802761823,
+     "sumcheck": 8.60391697101295,
+     "openings": 0.9893185940454714,
+     "total": 32.130605951009784
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0023097359808161855,
+      "batch_coeffs": 0.6062787129776552,
+      "sumcheck_checks": 0.006131079979240894,
+      "openings": 0.14060904004145414,
+      "total": 0.7581229979987256
+     },
+     "native_1_thread": {
+      "transcript": 0.0026505509740673006,
+      "batch_coeffs": 0.029757014010101557,
+      "sumcheck_checks": 0.006263066024985164,
+      "openings": 0.14817089698044583,
+      "total": 0.1904767759842798
+     },
+     "native_8_threads": {
+      "transcript": 0.002189410966821015,
+      "batch_coeffs": 0.01762226299615577,
+      "sumcheck_checks": 0.005806475004646927,
+      "openings": 0.11262471997179091,
+      "total": 0.14073008601553738
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.12551017949613197,
+    "prover_proof_only_s_per_query": 0.10793452142570459,
+    "verifier_s_per_query": {
+     "numpy": 0.002961417960932522,
+     "native_1_thread": 0.000744049906188593,
+     "native_8_threads": 0.0005497268984981929
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08220474695554003
+   },
+   {
+    "Q": 1,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.2782732699997723,
+     "commit": 0.02918537799268961,
+     "batch_coeffs": 1.2492335709976032,
+     "sumcheck": 0.05319548898842186,
+     "openings": 0.007315548020415008,
+     "total": 1.6175903489929624
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00010339298751205206,
+      "batch_coeffs": 1.2764337889966555,
+      "sumcheck_checks": 0.0042806100100278854,
+      "openings": 0.01532737398520112,
+      "total": 1.2970338519662619
+     },
+     "native_1_thread": {
+      "transcript": 0.00010330299846827984,
+      "batch_coeffs": 0.03156717895762995,
+      "sumcheck_checks": 0.00425424100831151,
+      "openings": 0.015187181998044252,
+      "total": 0.0520227340166457
+     },
+     "native_8_threads": {
+      "transcript": 0.00010354298865422606,
+      "batch_coeffs": 0.009131814003922045,
+      "sumcheck_checks": 0.0042750099673867226,
+      "openings": 0.015744821983389556,
+      "total": 0.030184269999153912
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 1.6175903489929624,
+    "prover_proof_only_s_per_query": 1.33931707899319,
+    "verifier_s_per_query": {
+     "numpy": 1.2970338519662619,
+     "native_1_thread": 0.0520227340166457,
+     "native_8_threads": 0.030184269999153912
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 16,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 5.508798805007245,
+     "commit": 0.7212868679780513,
+     "batch_coeffs": 1.5929112909943797,
+     "sumcheck": 0.27060295100091025,
+     "openings": 0.022645136050414294,
+     "total": 8.117387510021217
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0003073230036534369,
+      "batch_coeffs": 1.268372590013314,
+      "sumcheck_checks": 0.004675837000831962,
+      "openings": 0.029660705011337996,
+      "total": 1.304033881984651
+     },
+     "native_1_thread": {
+      "transcript": 0.0003337920061312616,
+      "batch_coeffs": 0.0336938239634037,
+      "sumcheck_checks": 0.005134422041010112,
+      "openings": 0.03302450600313023,
+      "total": 0.07347396301338449
+     },
+     "native_8_threads": {
+      "transcript": 0.000424580997787416,
+      "batch_coeffs": 0.012276787019800395,
+      "sumcheck_checks": 0.004822660994250327,
+      "openings": 0.030937344999983907,
+      "total": 0.049914533039554954
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.5073367193763261,
+    "prover_proof_only_s_per_query": 0.16303679406337324,
+    "verifier_s_per_query": {
+     "numpy": 0.08150211762404069,
+     "native_1_thread": 0.004592122688336531,
+     "native_8_threads": 0.0031196583149721846
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 64,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 24.831298078992404,
+     "commit": 4.416095705993939,
+     "batch_coeffs": 2.008160176977981,
+     "sumcheck": 1.6773987349588424,
+     "openings": 0.23718576499959454,
+     "total": 33.17505724995863
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0012443099985830486,
+      "batch_coeffs": 1.790422396035865,
+      "sumcheck_checks": 0.005236790981143713,
+      "openings": 0.05460044200299308,
+      "total": 1.8538879440166056
+     },
+     "native_1_thread": {
+      "transcript": 0.001239740988239646,
+      "batch_coeffs": 0.0429620070499368,
+      "sumcheck_checks": 0.005297315015923232,
+      "openings": 0.05495718802558258,
+      "total": 0.10654862003866583
+     },
+     "native_8_threads": {
+      "transcript": 0.001023808028548956,
+      "batch_coeffs": 0.01511556701734662,
+      "sumcheck_checks": 0.005052998953033239,
+      "openings": 0.054332463012542576,
+      "total": 0.07723048696061596
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.5183602695306035,
+    "prover_proof_only_s_per_query": 0.13037123704634723,
+    "verifier_s_per_query": {
+     "numpy": 0.028966999125259463,
+     "native_1_thread": 0.0016648221881041536,
+     "native_8_threads": 0.0012067263587596244
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 256,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 122.48506158299278,
+     "commit": 14.975649502011947,
+     "batch_coeffs": 1.609379951027222,
+     "sumcheck": 7.203890152974054,
+     "openings": 0.9365462620044127,
+     "total": 147.21862685098313
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.004324652953073382,
+      "batch_coeffs": 2.079297708987724,
+      "sumcheck_checks": 0.00614034803584218,
+      "openings": 0.13785021501826122,
+      "total": 2.2305538080399856
+     },
+     "native_1_thread": {
+      "transcript": 0.004598953993991017,
+      "batch_coeffs": 0.07460306899156421,
+      "sumcheck_checks": 0.006115270953159779,
+      "openings": 0.13304765202337876,
+      "total": 0.2215616549947299
+     },
+     "native_8_threads": {
+      "transcript": 0.0048524970188736916,
+      "batch_coeffs": 0.04516543500358239,
+      "sumcheck_checks": 0.006077671016100794,
+      "openings": 0.13787142501678318,
+      "total": 0.19831164897186682
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.5750727611366528,
+    "prover_proof_only_s_per_query": 0.09661548932808728,
+    "verifier_s_per_query": {
+     "numpy": 0.008713100812656194,
+     "native_1_thread": 0.0008654752148231637,
+     "native_8_threads": 0.0007746548787963548
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.02194228896405548,
+     "commit": 0.037534457980655134,
+     "batch_coeffs": 0.01662098802626133,
+     "sumcheck": 0.056454893958289176,
+     "openings": 0.00848718301858753,
+     "total": 0.14276232296833768
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00015666201943531632,
+      "batch_coeffs": 2.088846952014137,
+      "sumcheck_checks": 0.004517572000622749,
+      "openings": 0.01717161398846656,
+      "total": 2.111975060950499
+     },
+     "native_1_thread": {
+      "transcript": 0.00013728602789342403,
+      "batch_coeffs": 0.03534885396948084,
+      "sumcheck_checks": 0.004641283012460917,
+      "openings": 0.016385839961003512,
+      "total": 0.05777811101870611
+     },
+     "native_8_threads": {
+      "transcript": 0.00011846097186207771,
+      "batch_coeffs": 0.01264288101810962,
+      "sumcheck_checks": 0.004622659005690366,
+      "openings": 0.01683985604904592,
+      "total": 0.03538959001889452
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.14276232296833768,
+    "prover_proof_only_s_per_query": 0.1208200340042822,
+    "verifier_s_per_query": {
+     "numpy": 2.111975060950499,
+     "native_1_thread": 0.05777811101870611,
+     "native_8_threads": 0.03538959001889452
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 16,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.3602694100118242,
+     "commit": 0.9718845750321634,
+     "batch_coeffs": 0.020588084997143596,
+     "sumcheck": 0.316154002037365,
+     "openings": 0.03629348397953436,
+     "total": 1.707639133965131
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00046344398288056254,
+      "batch_coeffs": 2.034125741047319,
+      "sumcheck_checks": 0.005099798028822988,
+      "openings": 0.03108672797679901,
+      "total": 2.072113553993404
+     },
+     "native_1_thread": {
+      "transcript": 0.000380830024369061,
+      "batch_coeffs": 0.036629311041906476,
+      "sumcheck_checks": 0.005129252967890352,
+      "openings": 0.03090628096833825,
+      "total": 0.07439594203606248
+     },
+     "native_8_threads": {
+      "transcript": 0.0003884740290232003,
+      "batch_coeffs": 0.015461496950592846,
+      "sumcheck_checks": 0.004739094991236925,
+      "openings": 0.028632191009819508,
+      "total": 0.05064181599300355
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.10672744587282068,
+    "prover_proof_only_s_per_query": 0.08421060774708167,
+    "verifier_s_per_query": {
+     "numpy": 0.12950709712458774,
+     "native_1_thread": 0.004649746377253905,
+     "native_8_threads": 0.0031651134995627217
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 64,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 1.522173986013513,
+     "commit": 3.9759440339985304,
+     "batch_coeffs": 0.028641129028983414,
+     "sumcheck": 1.2592549840337597,
+     "openings": 0.15803251398028806,
+     "total": 6.946639299974777
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0009155070292763412,
+      "batch_coeffs": 1.2761183840339072,
+      "sumcheck_checks": 0.005024357989896089,
+      "openings": 0.052007291989866644,
+      "total": 1.3353283539763652
+     },
+     "native_1_thread": {
+      "transcript": 0.0009179320186376572,
+      "batch_coeffs": 0.035412022029049695,
+      "sumcheck_checks": 0.005017885996494442,
+      "openings": 0.05223577801370993,
+      "total": 0.09485115902498364
+     },
+     "native_8_threads": {
+      "transcript": 0.0009167889948002994,
+      "batch_coeffs": 0.014255938993301243,
+      "sumcheck_checks": 0.005018876981921494,
+      "openings": 0.05335305002517998,
+      "total": 0.07502136897528544
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.10854123906210589,
+    "prover_proof_only_s_per_query": 0.08475727053064475,
+    "verifier_s_per_query": {
+     "numpy": 0.020864505530880706,
+     "native_1_thread": 0.0014820493597653694,
+     "native_8_threads": 0.001172208890238835
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   },
+   {
+    "Q": 256,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 5.707955527002923,
+     "commit": 12.505769187991973,
+     "batch_coeffs": 0.06519693200243637,
+     "sumcheck": 5.6539483980159275,
+     "openings": 0.5662601559888572,
+     "total": 24.503936421999242
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.003355555993039161,
+      "batch_coeffs": 1.2216063720406964,
+      "sumcheck_checks": 0.005589540989603847,
+      "openings": 0.09558823297265917,
+      "total": 1.3283368190168403
+     },
+     "native_1_thread": {
+      "transcript": 0.0033612159895710647,
+      "batch_coeffs": 0.05211596400476992,
+      "sumcheck_checks": 0.005640686023980379,
+      "openings": 0.09501148801064119,
+      "total": 0.15828063595108688
+     },
+     "native_8_threads": {
+      "transcript": 0.0033425719593651593,
+      "batch_coeffs": 0.02967397397151217,
+      "sumcheck_checks": 0.005531722970772535,
+      "openings": 0.09518540202407166,
+      "total": 0.13592227100161836
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.09571850164843454,
+    "prover_proof_only_s_per_query": 0.07342180037107937,
+    "verifier_s_per_query": {
+     "numpy": 0.0051888156992845325,
+     "native_1_thread": 0.0006182837341839331,
+     "native_8_threads": 0.0005309463711000717
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2822531589772552
+   }
+  ]
+ },
+ "local_cpu_single_query_best_of_10": {
+  "date": "2026-12-15 21:29:38 UTC",
+  "machine": "ms-a2",
+  "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+  "threads": 32,
+  "numpy": "2.3.5",
+  "python": "3.14.4",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "mask_x": true
+  },
+  "d": 4096,
+  "prover_native_threads": 32,
+  "runs": [
+   {
+    "Q": 1,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.14733219798654318,
+     "commit": 0.02954966702964157,
+     "batch_coeffs": 0.490292711998336,
+     "sumcheck": 0.05446723895147443,
+     "openings": 0.007621164957527071,
+     "total": 0.7295754019869491
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00010677904356271029,
+      "batch_coeffs": 0.43976100703002885,
+      "sumcheck_checks": 0.004369514004793018,
+      "openings": 0.015291321033146232,
+      "total": 0.460405616031494
+     },
+     "native_1_thread": {
+      "transcript": 0.00010075699537992477,
+      "batch_coeffs": 0.010500109987333417,
+      "sumcheck_checks": 0.004286659997887909,
+      "openings": 0.015158103022258729,
+      "total": 0.030919109005481005
+     },
+     "native_8_threads": {
+      "transcript": 9.655003668740392e-05,
+      "batch_coeffs": 0.004316084960009903,
+      "sumcheck_checks": 0.004191473009996116,
+      "openings": 0.015030495007522404,
+      "total": 0.024462234985549003
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.7295754019869491,
+    "prover_proof_only_s_per_query": 0.582243204000406,
+    "verifier_s_per_query": {
+     "numpy": 0.460405616031494,
+     "native_1_thread": 0.030919109005481005,
+     "native_8_threads": 0.024462234985549003
+    },
+    "prover_reps": 10,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07538036903133616
+   },
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.015303683991078287,
+     "commit": 0.029836661997251213,
+     "batch_coeffs": 0.013814838952384889,
+     "sumcheck": 0.05437430599704385,
+     "openings": 0.007327657018322498,
+     "total": 0.12111590401036665
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 9.785301517695189e-05,
+      "batch_coeffs": 0.4367923439713195,
+      "sumcheck_checks": 0.004299123014789075,
+      "openings": 0.015202835958916694,
+      "total": 0.4572304780012928
+     },
+     "native_1_thread": {
+      "transcript": 9.504705667495728e-05,
+      "batch_coeffs": 0.010490944026969373,
+      "sumcheck_checks": 0.004119688994251192,
+      "openings": 0.01496043399674818,
+      "total": 0.03053323004860431
+     },
+     "native_8_threads": {
+      "transcript": 9.755196515470743e-05,
+      "batch_coeffs": 0.005249033973086625,
+      "sumcheck_checks": 0.004793724976480007,
+      "openings": 0.014673599041998386,
+      "total": 0.02569189597852528
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.12111590401036665,
+    "prover_proof_only_s_per_query": 0.10581222001928836,
+    "verifier_s_per_query": {
+     "numpy": 0.4572304780012928,
+     "native_1_thread": 0.03053323004860431,
+     "native_8_threads": 0.02569189597852528
+    },
+    "prover_reps": 10,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07538036903133616
+   },
+   {
+    "Q": 1,
+    "backend_prover": "numpy",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.35364702105289325,
+     "commit": 0.031199502001982182,
+     "batch_coeffs": 1.461772071023006,
+     "sumcheck": 0.05409644899191335,
+     "openings": 0.007712294987868518,
+     "total": 1.9089872119948268
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00010406400542706251,
+      "batch_coeffs": 1.4819012799998745,
+      "sumcheck_checks": 0.004209936014376581,
+      "openings": 0.015416694048326463,
+      "total": 1.5025272140046582
+     },
+     "native_1_thread": {
+      "transcript": 0.00010429503163322806,
+      "batch_coeffs": 0.03128097398439422,
+      "sumcheck_checks": 0.004181694006547332,
+      "openings": 0.015206441981717944,
+      "total": 0.05166714102961123
+     },
+     "native_8_threads": {
+      "transcript": 0.00010406400542706251,
+      "batch_coeffs": 0.009015624003950506,
+      "sumcheck_checks": 0.004316074016969651,
+      "openings": 0.015541136031970382,
+      "total": 0.02985472499858588
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 1.9089872119948268,
+    "prover_proof_only_s_per_query": 1.5553401909419335,
+    "verifier_s_per_query": {
+     "numpy": 1.5025272140046582,
+     "native_1_thread": 0.05166714102961123,
+     "native_8_threads": 0.02985472499858588
+    },
+    "prover_reps": 10,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2753737510065548
+   },
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.017012919997796416,
+     "commit": 0.02999562700279057,
+     "batch_coeffs": 0.014403145003598183,
+     "sumcheck": 0.054265113023575395,
+     "openings": 0.007410682970657945,
+     "total": 0.1236820169724524
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.000110375985968858,
+      "batch_coeffs": 1.4560259219724685,
+      "sumcheck_checks": 0.004279966989997774,
+      "openings": 0.015475914988201112,
+      "total": 1.4768569879815914
+     },
+     "native_1_thread": {
+      "transcript": 0.0001101749949157238,
+      "batch_coeffs": 0.031630885030608624,
+      "sumcheck_checks": 0.004206961020827293,
+      "openings": 0.015533643017988652,
+      "total": 0.052372675971128047
+     },
+     "native_8_threads": {
+      "transcript": 0.00010898301843553782,
+      "batch_coeffs": 0.010924290982075036,
+      "sumcheck_checks": 0.00425630301469937,
+      "openings": 0.015536347986198962,
+      "total": 0.031729789974633604
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.1236820169724524,
+    "prover_proof_only_s_per_query": 0.10666909697465599,
+    "verifier_s_per_query": {
+     "numpy": 1.4768569879815914,
+     "native_1_thread": 0.052372675971128047,
+     "native_8_threads": 0.031729789974633604
+    },
+    "prover_reps": 10,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2753737510065548
+   }
+  ]
+ },
+ "pod_cpu_native_16_threads": {
+  "date": "2026-12-15 21:21:47 UTC",
+  "machine": "4688beb785b8",
+  "cpu": "AMD EPYC 7742 64-Core Processor",
+  "threads": 128,
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "mask_x": true
+  },
+  "d": 4096,
+  "prover_native_threads": 16,
+  "runs": [
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.002423516009002924,
+     "commit": 0.06153102300595492,
+     "batch_coeffs": 0.008811468025669456,
+     "sumcheck": 0.125548072042875,
+     "openings": 0.016748855006881058,
+     "total": 0.21549006702844054
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00018452107906341553,
+      "batch_coeffs": 0.6805199679220095,
+      "sumcheck_checks": 0.009542427957057953,
+      "openings": 0.03425242402590811,
+      "total": 0.7261675809277222
+     },
+     "native_1_thread": {
+      "transcript": 0.0001821359619498253,
+      "batch_coeffs": 0.019417426898144186,
+      "sumcheck_checks": 0.009597933036275208,
+      "openings": 0.03390323102939874,
+      "total": 0.06478993792552501
+     },
+     "native_8_threads": {
+      "transcript": 0.00019579194486141205,
+      "batch_coeffs": 0.010440603946335614,
+      "sumcheck_checks": 0.00953229796141386,
+      "openings": 0.03368797106668353,
+      "total": 0.05551992799155414
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.21549006702844054,
+    "prover_proof_only_s_per_query": 0.2130665510194376,
+    "verifier_s_per_query": {
+     "numpy": 0.7261675809277222,
+     "native_1_thread": 0.06478993792552501,
+     "native_8_threads": 0.05551992799155414
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08331546001136303
+   },
+   {
+    "Q": 16,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.03650733001995832,
+     "commit": 1.0304894220316783,
+     "batch_coeffs": 0.011088005034253001,
+     "sumcheck": 0.5374528979882598,
+     "openings": 0.061307497904635966,
+     "total": 1.683747202041559
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0003904529148712754,
+      "batch_coeffs": 0.6730578650021926,
+      "sumcheck_checks": 0.010662095970474184,
+      "openings": 0.06241026392672211,
+      "total": 0.7484337330097333
+     },
+     "native_1_thread": {
+      "transcript": 0.0003727079601958394,
+      "batch_coeffs": 0.021016697050072253,
+      "sumcheck_checks": 0.0106894870987162,
+      "openings": 0.06228700990322977,
+      "total": 0.09621717303525656
+     },
+     "native_8_threads": {
+      "transcript": 0.00037165707908570766,
+      "batch_coeffs": 0.012559292023070157,
+      "sumcheck_checks": 0.010821869014762342,
+      "openings": 0.06174204498529434,
+      "total": 0.08734451700001955
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.10523420012759743,
+    "prover_proof_only_s_per_query": 0.10295249200135004,
+    "verifier_s_per_query": {
+     "numpy": 0.04677710831310833,
+     "native_1_thread": 0.006013573314703535,
+     "native_8_threads": 0.005459032312501222
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08331546001136303
+   },
+   {
+    "Q": 64,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.1680288059869781,
+     "commit": 5.73385367100127,
+     "batch_coeffs": 0.01528450206387788,
+     "sumcheck": 2.1498900890583172,
+     "openings": 0.26572221308015287,
+     "total": 8.335695532965474
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.000990592991001904,
+      "batch_coeffs": 0.6503111100755632,
+      "sumcheck_checks": 0.011758349020965397,
+      "openings": 0.10432050400413573,
+      "total": 0.7698547380277887
+     },
+     "native_1_thread": {
+      "transcript": 0.0008849709993228316,
+      "batch_coeffs": 0.025158489937894046,
+      "sumcheck_checks": 0.011377977090887725,
+      "openings": 0.10350095690228045,
+      "total": 0.14321794698480517
+     },
+     "native_8_threads": {
+      "transcript": 0.0008848219877108932,
+      "batch_coeffs": 0.0147896510316059,
+      "sumcheck_checks": 0.0113786879228428,
+      "openings": 0.10397658101283014,
+      "total": 0.13316707394551486
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.13024524270258553,
+    "prover_proof_only_s_per_query": 0.127619792609039,
+    "verifier_s_per_query": {
+     "numpy": 0.012028980281684198,
+     "native_1_thread": 0.0022377804216375807,
+     "native_8_threads": 0.0020807355303986697
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08331546001136303
+   },
+   {
+    "Q": 256,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 1.1167612610151991,
+     "commit": 24.06110023497604,
+     "batch_coeffs": 0.03360105701722205,
+     "sumcheck": 9.059839107911102,
+     "openings": 0.8924661290366203,
+     "total": 35.174222249072045
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0029457189375534654,
+      "batch_coeffs": 0.6413677199743688,
+      "sumcheck_checks": 0.012728943955153227,
+      "openings": 0.19331563904415816,
+      "total": 0.8535881519783288
+     },
+     "native_1_thread": {
+      "transcript": 0.003092288039624691,
+      "batch_coeffs": 0.03682592592667788,
+      "sumcheck_checks": 0.01260745304170996,
+      "openings": 0.18659613688942045,
+      "total": 0.24255485902540386
+     },
+     "native_8_threads": {
+      "transcript": 0.0029940109234303236,
+      "batch_coeffs": 0.026766424998641014,
+      "sumcheck_checks": 0.01261199195869267,
+      "openings": 0.18657472694758326,
+      "total": 0.23206036200281233
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.13739930566043768,
+    "prover_proof_only_s_per_query": 0.13303695698459705,
+    "verifier_s_per_query": {
+     "numpy": 0.003334328718665347,
+     "native_1_thread": 0.0009474799180679838,
+     "native_8_threads": 0.0009064857890734856
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.08331546001136303
+   },
+   {
+    "Q": 1,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.006768624996766448,
+     "commit": 0.06116961594671011,
+     "batch_coeffs": 0.017281137057580054,
+     "sumcheck": 0.12550648301839828,
+     "openings": 0.01721350906882435,
+     "total": 0.228298110072501
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00019565096590667963,
+      "batch_coeffs": 1.8846638679970056,
+      "sumcheck_checks": 0.009620434953831136,
+      "openings": 0.033827496925368905,
+      "total": 1.9300181940197945
+     },
+     "native_1_thread": {
+      "transcript": 0.00019620300736278296,
+      "batch_coeffs": 0.061079474980942905,
+      "sumcheck_checks": 0.00968277407810092,
+      "openings": 0.03429049695841968,
+      "total": 0.10696599306538701
+     },
+     "native_8_threads": {
+      "transcript": 0.00019443000201135874,
+      "batch_coeffs": 0.023969891015440226,
+      "sumcheck_checks": 0.009641094948165119,
+      "openings": 0.034398091956973076,
+      "total": 0.06994554691482335
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.228298110072501,
+    "prover_proof_only_s_per_query": 0.22152948507573456,
+    "verifier_s_per_query": {
+     "numpy": 1.9300181940197945,
+     "native_1_thread": 0.10696599306538701,
+     "native_8_threads": 0.06994554691482335
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2530472519574687
+   },
+   {
+    "Q": 16,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.09759853803552687,
+     "commit": 1.035471381037496,
+     "batch_coeffs": 0.016695011989213526,
+     "sumcheck": 0.5378635879606009,
+     "openings": 0.051186060067266226,
+     "total": 1.739847733057104
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0005285750376060605,
+      "batch_coeffs": 1.873143139993772,
+      "sumcheck_checks": 0.010835255030542612,
+      "openings": 0.0625376160023734,
+      "total": 1.9489777309354395
+     },
+     "native_1_thread": {
+      "transcript": 0.0005313999718055129,
+      "batch_coeffs": 0.05570235394407064,
+      "sumcheck_checks": 0.010761825018562376,
+      "openings": 0.0626112261088565,
+      "total": 0.131504452903755
+     },
+     "native_8_threads": {
+      "transcript": 0.0005257689626887441,
+      "batch_coeffs": 0.02411984500940889,
+      "sumcheck_checks": 0.010910457000136375,
+      "openings": 0.062422076938673854,
+      "total": 0.09989951096940786
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.108740483316069,
+    "prover_proof_only_s_per_query": 0.10264057468884857,
+    "verifier_s_per_query": {
+     "numpy": 0.12181110818346497,
+     "native_1_thread": 0.008219028306484688,
+     "native_8_threads": 0.006243719435587991
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2530472519574687
+   },
+   {
+    "Q": 64,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.5973812449956313,
+     "commit": 5.779562941053882,
+     "batch_coeffs": 0.023540985072031617,
+     "sumcheck": 2.16039252106566,
+     "openings": 0.25183943600859493,
+     "total": 8.815887384000234
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.001472148927859962,
+      "batch_coeffs": 2.0569208610104397,
+      "sumcheck_checks": 0.01140519801992923,
+      "openings": 0.10338498593773693,
+      "total": 2.175793385016732
+     },
+     "native_1_thread": {
+      "transcript": 0.0014691230608150363,
+      "batch_coeffs": 0.07146301108878106,
+      "sumcheck_checks": 0.011442790040746331,
+      "openings": 0.10341504297684878,
+      "total": 0.19020111893769354
+     },
+     "native_8_threads": {
+      "transcript": 0.001470023998990655,
+      "batch_coeffs": 0.0280583209823817,
+      "sumcheck_checks": 0.011451947037130594,
+      "openings": 0.10337722103577107,
+      "total": 0.14682394091505557
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.13774824037500366,
+    "prover_proof_only_s_per_query": 0.12841415842194692,
+    "verifier_s_per_query": {
+     "numpy": 0.033996771640886436,
+     "native_1_thread": 0.0029718924834014615,
+     "native_8_threads": 0.0022941240767977433
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2530472519574687
+   },
+   {
+    "Q": 256,
+    "backend_prover": "native",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 2.242768905009143,
+     "commit": 24.244841956999153,
+     "batch_coeffs": 0.09088522708043456,
+     "sumcheck": 9.206301031983458,
+     "openings": 0.8847478070529178,
+     "total": 36.68433487100992
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.005553696071729064,
+      "batch_coeffs": 2.3704562940401956,
+      "sumcheck_checks": 0.012567918049171567,
+      "openings": 0.18526225199457258,
+      "total": 2.577780288993381
+     },
+     "native_1_thread": {
+      "transcript": 0.00554642197676003,
+      "batch_coeffs": 0.12319730396848172,
+      "sumcheck_checks": 0.012635726947337389,
+      "openings": 0.1858940119855106,
+      "total": 0.3312181930523366
+     },
+     "native_8_threads": {
+      "transcript": 0.00555087102111429,
+      "batch_coeffs": 0.08736888400744647,
+      "sumcheck_checks": 0.012555023888126016,
+      "openings": 0.18604623107239604,
+      "total": 0.29546114802360535
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.1432981830898825,
+    "prover_proof_only_s_per_query": 0.13453736705469055,
+    "verifier_s_per_query": {
+     "numpy": 0.010069454253880394,
+     "native_1_thread": 0.0012938210666106897,
+     "native_8_threads": 0.0011541451094672084
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.2530472519574687
+   }
+  ]
+ },
+ "pod_gpu": {
+  "date": "2026-12-15 21:33:26 UTC",
+  "machine": "4688beb785b8",
+  "cpu": "AMD EPYC 7742 64-Core Processor",
+  "threads": 128,
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "mask_x": true
+  },
+  "d": 4096,
+  "prover_native_threads": 16,
+  "runs": [
+   {
+    "Q": 1,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.008982390048913658,
+     "commit": 0.03058692708145827,
+     "batch_coeffs": 0.01541051606182009,
+     "sumcheck": 0.1311606769450009,
+     "openings": 0.01698623097036034,
+     "total": 0.20350440801121294
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00018593308050185442,
+      "batch_coeffs": 0.6482122469460592,
+      "sumcheck_checks": 0.009804692934267223,
+      "openings": 0.03462428005877882,
+      "total": 0.6945393669884652
+     },
+     "native_1_thread": {
+      "transcript": 0.0001834590220823884,
+      "batch_coeffs": 0.01952455402351916,
+      "sumcheck_checks": 0.009822626947425306,
+      "openings": 0.03404669195879251,
+      "total": 0.06526594096794724
+     },
+     "native_8_threads": {
+      "transcript": 0.00018375890795141459,
+      "batch_coeffs": 0.010044468916021287,
+      "sumcheck_checks": 0.009929228923283517,
+      "openings": 0.034023678046651185,
+      "total": 0.055868481984362006
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.20350440801121294,
+    "prover_proof_only_s_per_query": 0.1945220179622993,
+    "verifier_s_per_query": {
+     "numpy": 0.6945393669884652,
+     "native_1_thread": 0.06526594096794724,
+     "native_8_threads": 0.055868481984362006
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07942358602304012
+   },
+   {
+    "Q": 16,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.1673991639399901,
+     "commit": 0.10807450395077467,
+     "batch_coeffs": 0.016641615075059235,
+     "sumcheck": 0.4402164330240339,
+     "openings": 0.05196258006617427,
+     "total": 0.7888881859835237
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00038181606214493513,
+      "batch_coeffs": 0.6576643500011414,
+      "sumcheck_checks": 0.011156641994602978,
+      "openings": 0.06299351307097822,
+      "total": 0.7340808600420132
+     },
+     "native_1_thread": {
+      "transcript": 0.00037532299757003784,
+      "batch_coeffs": 0.02139696292579174,
+      "sumcheck_checks": 0.01094922807533294,
+      "openings": 0.0630747270770371,
+      "total": 0.09764829894993454
+     },
+     "native_8_threads": {
+      "transcript": 0.00037520297337323427,
+      "batch_coeffs": 0.011929881991818547,
+      "sumcheck_checks": 0.010900325025431812,
+      "openings": 0.06281237804796547,
+      "total": 0.08787231100723147
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.04930551162397023,
+    "prover_proof_only_s_per_query": 0.03884306387772085,
+    "verifier_s_per_query": {
+     "numpy": 0.04588005375262583,
+     "native_1_thread": 0.006103018684370909,
+     "native_8_threads": 0.005492019437951967
+    },
+    "prover_reps": 3,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07942358602304012
+   },
+   {
+    "Q": 64,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.6158800529083237,
+     "commit": 0.31473581097088754,
+     "batch_coeffs": 0.018861102988012135,
+     "sumcheck": 0.6619982150150463,
+     "openings": 0.268193242023699,
+     "total": 1.8821585669647902
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0009368099272251129,
+      "batch_coeffs": 0.6492107940139249,
+      "sumcheck_checks": 0.011821776046417654,
+      "openings": 0.10800999100320041,
+      "total": 0.7723567589418963
+     },
+     "native_1_thread": {
+      "transcript": 0.0008720969781279564,
+      "batch_coeffs": 0.024277286021970212,
+      "sumcheck_checks": 0.011691469000652432,
+      "openings": 0.10486973391380161,
+      "total": 0.1438872020225972
+     },
+     "native_8_threads": {
+      "transcript": 0.0008724180515855551,
+      "batch_coeffs": 0.014887241064570844,
+      "sumcheck_checks": 0.011888872948475182,
+      "openings": 0.10482137103099376,
+      "total": 0.13461841805838048
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.029408727608824847,
+    "prover_proof_only_s_per_query": 0.01978560178213229,
+    "verifier_s_per_query": {
+     "numpy": 0.012068074358467129,
+     "native_1_thread": 0.002248237531603081,
+     "native_8_threads": 0.002103412782162195
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07942358602304012
+   },
+   {
+    "Q": 256,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 10048,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 0.2550149579765275,
+     "commit": 0.8887385799316689,
+     "batch_coeffs": 0.03428100701421499,
+     "sumcheck": 0.8870450219837949,
+     "openings": 0.8467664970085025,
+     "total": 2.918162097921595
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.002884511020965874,
+      "batch_coeffs": 0.629736614995636,
+      "sumcheck_checks": 0.012768946005962789,
+      "openings": 0.18547663802746683,
+      "total": 0.8340192829491571
+     },
+     "native_1_thread": {
+      "transcript": 0.0028585820691660047,
+      "batch_coeffs": 0.03660002502147108,
+      "sumcheck_checks": 0.012822268065065145,
+      "openings": 0.18570440099574625,
+      "total": 0.24113494995981455
+     },
+     "native_8_threads": {
+      "transcript": 0.002866177004761994,
+      "batch_coeffs": 0.02632824401371181,
+      "sumcheck_checks": 0.012849890044890344,
+      "openings": 0.186375126009807,
+      "total": 0.23161238501779735
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.01139907069500623,
+    "prover_proof_only_s_per_query": 0.01040291851541042,
+    "verifier_s_per_query": {
+     "numpy": 0.0032578878240201448,
+     "native_1_thread": 0.0009419333982805256,
+     "native_8_threads": 0.0009047358789757709
+    },
+    "prover_reps": 1,
+    "n": 1024,
+    "m": 2048,
+    "K": 1153,
+    "L": 10048,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'demo') + relation.build_relation",
+    "prepare_key_s": 0.07942358602304012
+   },
+   {
+    "Q": 1,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 1,
+     "Q_pad": 1,
+     "s": 0,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 14,
+     "kt": 14,
+     "m1": 4,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.0025333149824291468,
+     "commit": 0.026311712921597064,
+     "batch_coeffs": 0.00653285498265177,
+     "sumcheck": 0.13272646197583526,
+     "openings": 0.018231877009384334,
+     "total": 0.1867130979662761
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.00019000109750777483,
+      "batch_coeffs": 2.1690419469960034,
+      "sumcheck_checks": 0.00979684793855995,
+      "openings": 0.03429802902974188,
+      "total": 2.2150336399208754
+     },
+     "native_1_thread": {
+      "transcript": 0.0001901609357446432,
+      "batch_coeffs": 0.05707479396369308,
+      "sumcheck_checks": 0.009762302041053772,
+      "openings": 0.03416878404095769,
+      "total": 0.1028835279867053
+     },
+     "native_8_threads": {
+      "transcript": 0.0001893690787255764,
+      "batch_coeffs": 0.023091904004104435,
+      "sumcheck_checks": 0.009857292985543609,
+      "openings": 0.03450857999268919,
+      "total": 0.06934629497118294
+     }
+    },
+    "proof_bytes": 301956,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 896,
+     "scalars": 64,
+     "opening_tail": 187024,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 301956.0,
+    "prover_s_per_query": 0.1867130979662761,
+    "prover_proof_only_s_per_query": 0.18417978298384696,
+    "verifier_s_per_query": {
+     "numpy": 2.2150336399208754,
+     "native_1_thread": 0.1028835279867053,
+     "native_8_threads": 0.06934629497118294
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.26211124297697097
+   },
+   {
+    "Q": 16,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 16,
+     "Q_pad": 16,
+     "s": 4,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 18,
+     "kt": 18,
+     "m1": 6,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.01828329497948289,
+     "commit": 0.10323370399419218,
+     "batch_coeffs": 0.014407810987904668,
+     "sumcheck": 0.44387572701089084,
+     "openings": 0.04953073791693896,
+     "total": 0.6309566149720922
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.000541539047844708,
+      "batch_coeffs": 2.1405551109928638,
+      "sumcheck_checks": 0.011032675975002348,
+      "openings": 0.0637178790057078,
+      "total": 2.217863527010195
+     },
+     "native_1_thread": {
+      "transcript": 0.0005154599202796817,
+      "batch_coeffs": 0.056613117922097445,
+      "sumcheck_checks": 0.01099331199657172,
+      "openings": 0.06327773199882358,
+      "total": 0.13332659204024822
+     },
+     "native_8_threads": {
+      "transcript": 0.0005143969319760799,
+      "batch_coeffs": 0.02609809604473412,
+      "sumcheck_checks": 0.010946672991849482,
+      "openings": 0.06347079004626721,
+      "total": 0.10296377097256482
+     }
+    },
+    "proof_bytes": 508724,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1152,
+     "scalars": 304,
+     "opening_tail": 393296,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 31795.25,
+    "prover_s_per_query": 0.03943478843575576,
+    "prover_proof_only_s_per_query": 0.03829208249953808,
+    "verifier_s_per_query": {
+     "numpy": 0.13861647043813718,
+     "native_1_thread": 0.008332912002515513,
+     "native_8_threads": 0.006435235685785301
+    },
+    "prover_reps": 3,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.26211124297697097
+   },
+   {
+    "Q": 64,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 64,
+     "Q_pad": 64,
+     "s": 6,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 20,
+     "kt": 20,
+     "m1": 7,
+     "q_len": 64,
+     "kq": 7
+    },
+    "prover_s": {
+     "ciphertext": 0.6438434839947149,
+     "commit": 0.2894811279838905,
+     "batch_coeffs": 0.02243203006219119,
+     "sumcheck": 0.665743222925812,
+     "openings": 0.2439948960673064,
+     "total": 1.8686423909384757
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.0014316909946501255,
+      "batch_coeffs": 2.1752562560141087,
+      "sumcheck_checks": 0.011696428060531616,
+      "openings": 0.1051552559947595,
+      "total": 2.2960982639342546
+     },
+     "native_1_thread": {
+      "transcript": 0.0014888999285176396,
+      "batch_coeffs": 0.06417850404977798,
+      "sumcheck_checks": 0.011789996060542762,
+      "openings": 0.10633442702237517,
+      "total": 0.18613928800914437
+     },
+     "native_8_threads": {
+      "transcript": 0.0014734799042344093,
+      "batch_coeffs": 0.0342492270283401,
+      "sumcheck_checks": 0.012087079929187894,
+      "openings": 0.10712460801005363,
+      "total": 0.1573292569955811
+     }
+    },
+    "proof_bytes": 771796,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1280,
+     "scalars": 1072,
+     "opening_tail": 655472,
+     "opening_mask_poly": 113888
+    },
+    "proof_bytes_per_query": 12059.3125,
+    "prover_s_per_query": 0.029197537358413683,
+    "prover_proof_only_s_per_query": 0.019137482920996263,
+    "verifier_s_per_query": {
+     "numpy": 0.03587653537397273,
+     "native_1_thread": 0.0029084263751428807,
+     "native_8_threads": 0.0024582696405559545
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.26211124297697097
+   },
+   {
+    "Q": 256,
+    "backend_prover": "gpu",
+    "layout": {
+     "Q": 256,
+     "Q_pad": 256,
+     "s": 8,
+     "d_pad": 4096,
+     "md": 12,
+     "kx": 13,
+     "L": 13120,
+     "L_pad": 16384,
+     "ell": 14,
+     "klow": 14,
+     "k": 22,
+     "kt": 22,
+     "m1": 8,
+     "q_len": 128,
+     "kq": 8
+    },
+    "prover_s": {
+     "ciphertext": 3.2462667250074446,
+     "commit": 0.8603859900031239,
+     "batch_coeffs": 0.09097628993913531,
+     "sumcheck": 1.1612534550949931,
+     "openings": 0.8538670800626278,
+     "total": 6.219178847968578
+    },
+    "verifier_s": {
+     "numpy": {
+      "transcript": 0.005485604051500559,
+      "batch_coeffs": 2.001133414916694,
+      "sumcheck_checks": 0.012847034027799964,
+      "openings": 0.1853607379598543,
+      "total": 2.20888270996511
+     },
+     "native_1_thread": {
+      "transcript": 0.005380023969337344,
+      "batch_coeffs": 0.09204014297574759,
+      "sumcheck_checks": 0.012977442005649209,
+      "openings": 0.1859323940007016,
+      "total": 0.30020498705562204
+     },
+     "native_8_threads": {
+      "transcript": 0.005521873012185097,
+      "batch_coeffs": 0.06288187101017684,
+      "sumcheck_checks": 0.012917158077470958,
+      "openings": 0.18609542399644852,
+      "total": 0.2714338500518352
+     }
+    },
+    "proof_bytes": 1293684,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1408,
+     "scalars": 4144,
+     "opening_tail": 1172112,
+     "opening_mask_poly": 115936
+    },
+    "proof_bytes_per_query": 5053.453125,
+    "prover_s_per_query": 0.02429366737487726,
+    "prover_proof_only_s_per_query": 0.011612937980316929,
+    "verifier_s_per_query": {
+     "numpy": 0.00862844808580121,
+     "native_1_thread": 0.0011726757306860236,
+     "native_8_threads": 0.0010602884767649812
+    },
+    "prover_reps": 1,
+    "n": 2560,
+    "m": 5120,
+    "K": 2689,
+    "L": 13120,
+    "sparse_rows": 7968,
+    "relation": "keys.keygen(preset 'standard') + relation.build_relation",
+    "prepare_key_s": 0.26211124297697097
+   }
+  ],
+  "gpu": "CUDA device 0, CuPy 14.2.0, memory pool capped at 8 GiB"
+ },
+ "opening_size_comparison": {
+  "note": "ligero_zk: exact size of ONE hiding opening (proof.opening_bytes: 241 queries, blow-up 4, the row split the proof uses). basefold: basefold.expected_proof_size with Params.for_security(100) (121 queries, rate 1/8, arity 8, multiproofs); basefold is NOT hiding and no basefold opening was run for this file.",
+  "basefold_params": {
+   "log_blowup": 3,
+   "queries": 121,
+   "arity_log": 3,
+   "final_log": 10
+  },
+  "rows": [
+   {
+    "log2_table": 14,
+    "ligero_zk_bytes": 187024,
+    "basefold_non_hiding": {
+     "mean": 64361.0,
+     "min": 62256,
+     "max": 66032,
+     "bound": 124848
+    }
+   },
+   {
+    "log2_table": 18,
+    "ligero_zk_bytes": 393296,
+    "basefold_non_hiding": {
+     "mean": 131434.0,
+     "min": 128504,
+     "max": 133144,
+     "bound": 222104
+    }
+   },
+   {
+    "log2_table": 20,
+    "ligero_zk_bytes": 655472,
+    "basefold_non_hiding": {
+     "mean": 178538.0,
+     "min": 175168,
+     "max": 180608,
+     "bound": 299456
+    }
+   },
+   {
+    "log2_table": 22,
+    "ligero_zk_bytes": 1172112,
+    "basefold_non_hiding": {
+     "mean": 221991.0,
+     "min": 218720,
+     "max": 223936,
+     "bound": 342816
+    }
+   }
+  ]
+ }
+}

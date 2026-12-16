@@ -1,0 +1,16 @@
+04:44:40 preset demo {'n': 1024, 'delta_log2': 30, 'n_s': 512, 'N': 1024, 'bsk_base_log2': 8, 'bsk_levels': 8, 'sigma_bsk': 274877906944.0, 'ks_base_log2': 8, 'ks_levels': 8, 'sigma_ks': 68719476736.0, 'out_scale_div': 8, 'center_rounding': True}
+04:44:45 keygen 4.8 s, upload 0.4 s, BSK 134 MB, KSK 34 MB (field elements), ordering: bit-reversal permutation
+04:44:45 model: rounding 4.54, key switch 0.05, input 0.000 -> total 4.54 units of p/(2N); blind rotation output noise 2^55.7
+04:44:49 far sample: 1024 scores with |s + 1/2| >= 3.545% of score_max (and as far from +-score_max): 0 wrong bits, 0 outputs not matching the switched phase (3.6 s)
+04:44:56 near wrap (chain digits): 0.0 sigma inside: 0 / 0 wrong (model one-sided 0.5000)
+04:44:56 near wrap (chain digits): 1.0 sigma inside: 6 / 64 wrong (model one-sided 0.1587)
+04:44:56 near wrap (chain digits): 2.0 sigma inside: 2 / 64 wrong (model one-sided 0.0228)
+04:44:56 near wrap (chain digits): 4.0 sigma inside: 0 / 64 wrong (model one-sided 0.0000)
+04:44:56 near wrap (chain digits): 8.0 sigma inside: 0 / 64 wrong (model one-sided 0.0000)
+04:44:56 measured total noise of the switched phase: 4.472 units (model 4.537), mean 0.001, max 16.0; blind-rotation output noise 2^55.76 (model 2^55.71), max |noise| / (p/8) = 0.0858
+04:44:56 GPU output bit-identical to numpy on 0 / 0 ciphertexts
+04:45:03 batch     1: mean 0.737 s (min 0.729, max 0.741) = 736.87 ms each, 1.4 per s, pool 0.25 GiB, steps 1-3 0.020 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:45:09 batch    64: mean 0.767 s (min 0.761, max 0.770) = 11.99 ms each, 83.4 per s, pool 0.33 GiB, steps 1-3 0.040 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:45:19 batch   256: mean 0.969 s (min 0.967, max 0.972) = 3.79 ms each, 264.2 per s, pool 0.74 GiB, steps 1-3 0.134 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:45:46 batch  1024: mean 3.563 s (min 3.559, max 3.567) = 3.48 ms each, 287.4 per s, pool 2.25 GiB, steps 1-3 0.478 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:45:46 wrote final_logs/bench/sign_demo.json

@@ -1,0 +1,3801 @@
+{
+ "units": "bytes, seconds",
+ "sizes": [
+  {
+   "regime": "unique",
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "formula": {
+    "12": {
+     "mean": 66185.44,
+     "min": 64160,
+     "max": 68336,
+     "bound": 142512
+    },
+    "16": {
+     "mean": 225843.2,
+     "min": 219056,
+     "max": 231376,
+     "bound": 455440
+    },
+    "20": {
+     "mean": 461432.48,
+     "min": 454576,
+     "max": 468720,
+     "bound": 844144
+    },
+    "22": {
+     "mean": 607648.0,
+     "min": 596992,
+     "max": 614400,
+     "bound": 1066912
+    },
+    "24": {
+     "mean": 772374.08,
+     "min": 762672,
+     "max": 782672,
+     "bound": 1308624
+    },
+    "26": {
+     "mean": 956274.24,
+     "min": 943488,
+     "max": 966848,
+     "bound": 1569280
+    }
+   },
+   "measured": {
+    "12": 66736,
+    "16": 224048,
+    "20": 457808
+   },
+   "measure_seconds": {
+    "12": 0.04,
+    "16": 0.44,
+    "20": 9.5
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "formula": {
+    "12": {
+     "mean": 40439.36,
+     "min": 39336,
+     "max": 41352,
+     "bound": 78536
+    },
+    "16": {
+     "mean": 125036.64,
+     "min": 121400,
+     "max": 127896,
+     "bound": 239832
+    },
+    "20": {
+     "mean": 247617.28,
+     "min": 243848,
+     "max": 251304,
+     "bound": 439016
+    },
+    "22": {
+     "mean": 323136.96,
+     "min": 317392,
+     "max": 326352,
+     "bound": 552816
+    },
+    "24": {
+     "mean": 407943.68,
+     "min": 403544,
+     "max": 413432,
+     "bound": 676088
+    },
+    "26": {
+     "mean": 502229.92,
+     "min": 495680,
+     "max": 507360,
+     "bound": 808832
+    }
+   },
+   "measured": {
+    "12": 40488,
+    "16": 124344,
+    "20": 241704
+   },
+   "measure_seconds": {
+    "12": 0.02,
+    "16": 0.22,
+    "20": 4.76
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "formula": {
+    "12": {
+     "mean": 32247.36,
+     "min": 31144,
+     "max": 33160,
+     "bound": 70344
+    },
+    "16": {
+     "mean": 96794.08,
+     "min": 93904,
+     "max": 98768,
+     "bound": 173488
+    },
+    "20": {
+     "mean": 192589.6,
+     "min": 189312,
+     "max": 195360,
+     "bound": 346176
+    },
+    "22": {
+     "mean": 243193.12,
+     "min": 239264,
+     "max": 245376,
+     "bound": 396448
+    },
+    "24": {
+     "mean": 305500.16,
+     "min": 302152,
+     "max": 309000,
+     "bound": 497320
+    },
+    "26": {
+     "mean": 376697.76,
+     "min": 370928,
+     "max": 380752,
+     "bound": 607024
+    }
+   },
+   "measured": {
+    "12": 32616,
+    "16": 96752,
+    "20": 192384
+   },
+   "measure_seconds": {
+    "12": 0.02,
+    "16": 0.22,
+    "20": 4.95
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "formula": {
+    "12": {
+     "mean": 32413.6,
+     "min": 31144,
+     "max": 33640,
+     "bound": 70984
+    },
+    "16": {
+     "mean": 97191.52,
+     "min": 93808,
+     "max": 100528,
+     "bound": 175408
+    },
+    "20": {
+     "mean": 182211.04,
+     "min": 178008,
+     "max": 185144,
+     "bound": 298776
+    },
+    "22": {
+     "mean": 224237.28,
+     "min": 220248,
+     "max": 226584,
+     "bound": 339576
+    },
+    "24": {
+     "mean": 285959.68,
+     "min": 282816,
+     "max": 290112,
+     "bound": 441088
+    },
+    "26": {
+     "mean": 337585.44,
+     "min": 333120,
+     "max": 340576,
+     "bound": 491360
+    }
+   },
+   "measured": {
+    "12": 32552,
+    "16": 96688,
+    "20": 181976
+   },
+   "measure_seconds": {
+    "12": 0.02,
+    "16": 0.17,
+    "20": 4.56
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "formula": {
+    "12": {
+     "mean": 67117.44,
+     "min": 65248,
+     "max": 68896,
+     "bound": 127360
+    },
+    "16": {
+     "mean": 217701.68,
+     "min": 211648,
+     "max": 222816,
+     "bound": 398752
+    },
+    "20": {
+     "mean": 430055.84,
+     "min": 423136,
+     "max": 436640,
+     "bound": 732096
+    },
+    "22": {
+     "mean": 559661.76,
+     "min": 551344,
+     "max": 566576,
+     "bound": 922000
+    },
+    "24": {
+     "mean": 704822.08,
+     "min": 696480,
+     "max": 714208,
+     "bound": 1127392
+    },
+    "26": {
+     "mean": 864881.12,
+     "min": 857264,
+     "max": 873200,
+     "bound": 1348272
+    }
+   },
+   "measured": {
+    "12": 66976,
+    "16": 215424,
+    "20": 429632
+   },
+   "measure_seconds": {
+    "12": 0.05,
+    "16": 0.87,
+    "20": 21.55
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "formula": {
+    "12": {
+     "mean": 41071.36,
+     "min": 39912,
+     "max": 41992,
+     "bound": 71176
+    },
+    "16": {
+     "mean": 120309.44,
+     "min": 117528,
+     "max": 122808,
+     "bound": 210840
+    },
+    "20": {
+     "mean": 230410.08,
+     "min": 226856,
+     "max": 233992,
+     "bound": 381480
+    },
+    "22": {
+     "mean": 297248.8,
+     "min": 292944,
+     "max": 300880,
+     "bound": 478416
+    },
+    "24": {
+     "mean": 371794.08,
+     "min": 367864,
+     "max": 377304,
+     "bound": 583096
+    },
+    "26": {
+     "mean": 453779.36,
+     "min": 449280,
+     "max": 459136,
+     "bound": 695520
+    }
+   },
+   "measured": {
+    "12": 40520,
+    "16": 120184,
+    "20": 229608
+   },
+   "measure_seconds": {
+    "12": 0.04,
+    "16": 0.71,
+    "20": 17.63
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "formula": {
+    "12": {
+     "mean": 32879.36,
+     "min": 31720,
+     "max": 33800,
+     "bound": 62984
+    },
+    "16": {
+     "mean": 92325.12,
+     "min": 89968,
+     "max": 94128,
+     "bound": 152720
+    },
+    "20": {
+     "mean": 178454.56,
+     "min": 175680,
+     "max": 181152,
+     "bound": 299456
+    },
+    "22": {
+     "mean": 222001.92,
+     "min": 218784,
+     "max": 224480,
+     "bound": 342816
+    },
+    "24": {
+     "mean": 276711.04,
+     "min": 273448,
+     "max": 280072,
+     "bound": 427688
+    },
+    "26": {
+     "mean": 339140.48,
+     "min": 335760,
+     "max": 342096,
+     "bound": 520528
+    }
+   },
+   "measured": {
+    "12": 32744,
+    "16": 93840,
+    "20": 177728
+   },
+   "measure_seconds": {
+    "12": 0.03,
+    "16": 0.62,
+    "20": 13.25
+   }
+  },
+  {
+   "regime": "unique",
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "formula": {
+    "12": {
+     "mean": 32499.68,
+     "min": 31336,
+     "max": 33544,
+     "bound": 62760
+    },
+    "16": {
+     "mean": 91088.64,
+     "min": 88240,
+     "max": 93488,
+     "bound": 152048
+    },
+    "20": {
+     "mean": 165561.28,
+     "min": 163160,
+     "max": 167768,
+     "bound": 256824
+    },
+    "22": {
+     "mean": 201711.84,
+     "min": 199128,
+     "max": 203992,
+     "bound": 292440
+    },
+    "24": {
+     "mean": 255650.24,
+     "min": 252800,
+     "max": 258464,
+     "bound": 377088
+    },
+    "26": {
+     "mean": 299435.04,
+     "min": 296768,
+     "max": 301984,
+     "bound": 420448
+    }
+   },
+   "measured": {
+    "12": 33352,
+    "16": 91248,
+    "20": 165496
+   },
+   "measure_seconds": {
+    "12": 0.03,
+    "16": 0.48,
+    "20": 13.06
+   }
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 100,
+   "formula": {
+    "12": {
+     "mean": 53731.92,
+     "min": 52128,
+     "max": 55328,
+     "bound": 101808
+    },
+    "16": {
+     "mean": 169249.68,
+     "min": 164752,
+     "max": 172816,
+     "bound": 313360
+    },
+    "20": {
+     "mean": 335417.12,
+     "min": 328144,
+     "max": 341520,
+     "bound": 576112
+    },
+    "22": {
+     "mean": 438044.64,
+     "min": 430976,
+     "max": 444992,
+     "bound": 726688
+    },
+    "24": {
+     "mean": 553335.84,
+     "min": 544784,
+     "max": 560304,
+     "bound": 890064
+    },
+    "26": {
+     "mean": 680863.84,
+     "min": 669472,
+     "max": 688864,
+     "bound": 1066240
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 100,
+   "formula": {
+    "12": {
+     "mean": 34535.84,
+     "min": 33512,
+     "max": 35432,
+     "bound": 58568
+    },
+    "16": {
+     "mean": 95574.24,
+     "min": 93304,
+     "max": 97336,
+     "bound": 167640
+    },
+    "20": {
+     "mean": 181935.04,
+     "min": 178536,
+     "max": 184648,
+     "bound": 302312
+    },
+    "22": {
+     "mean": 234895.84,
+     "min": 230544,
+     "max": 238832,
+     "bound": 379248
+    },
+    "24": {
+     "mean": 294195.2,
+     "min": 289976,
+     "max": 297592,
+     "bound": 462584
+    },
+    "26": {
+     "mean": 359597.12,
+     "min": 353760,
+     "max": 364096,
+     "bound": 552320
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 100,
+   "formula": {
+    "12": {
+     "mean": 26343.84,
+     "min": 25320,
+     "max": 27240,
+     "bound": 50376
+    },
+    "16": {
+     "mean": 74687.36,
+     "min": 73104,
+     "max": 76112,
+     "bound": 122800
+    },
+    "20": {
+     "mean": 139071.52,
+     "min": 136384,
+     "max": 141696,
+     "bound": 235584
+    },
+    "22": {
+     "mean": 177301.28,
+     "min": 174048,
+     "max": 179744,
+     "bound": 273568
+    },
+    "24": {
+     "mean": 218730.24,
+     "min": 214856,
+     "max": 221416,
+     "bound": 339112
+    },
+    "26": {
+     "mean": 267242.72,
+     "min": 261904,
+     "max": 270544,
+     "bound": 411952
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 100,
+   "formula": {
+    "12": {
+     "mean": 25220.8,
+     "min": 23880,
+     "max": 26248,
+     "bound": 49480
+    },
+    "16": {
+     "mean": 71305.12,
+     "min": 69168,
+     "max": 73168,
+     "bound": 120112
+    },
+    "20": {
+     "mean": 130481.76,
+     "min": 127224,
+     "max": 132728,
+     "bound": 203544
+    },
+    "22": {
+     "mean": 162721.6,
+     "min": 159832,
+     "max": 164728,
+     "bound": 235128
+    },
+    "24": {
+     "mean": 202669.28,
+     "min": 199712,
+     "max": 204960,
+     "bound": 299776
+    },
+    "26": {
+     "mean": 241222.4,
+     "min": 237408,
+     "max": 243904,
+     "bound": 337760
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 67,
+   "formula": {
+    "12": {
+     "mean": 48356.88,
+     "min": 46416,
+     "max": 50016,
+     "bound": 78112
+    },
+    "16": {
+     "mean": 139311.44,
+     "min": 134528,
+     "max": 142816,
+     "bound": 228544
+    },
+    "20": {
+     "mean": 264616.32,
+     "min": 259008,
+     "max": 269440,
+     "bound": 413280
+    },
+    "22": {
+     "mean": 339865.28,
+     "min": 333488,
+     "max": 344496,
+     "bound": 518512
+    },
+    "24": {
+     "mean": 424163.36,
+     "min": 416288,
+     "max": 431360,
+     "bound": 632320
+    },
+    "26": {
+     "mean": 516524.16,
+     "min": 508848,
+     "max": 520912,
+     "bound": 754704
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 67,
+   "formula": {
+    "12": {
+     "mean": 32118.4,
+     "min": 31208,
+     "max": 32936,
+     "bound": 46984
+    },
+    "16": {
+     "mean": 79832.32,
+     "min": 77400,
+     "max": 81720,
+     "bound": 124440
+    },
+    "20": {
+     "mean": 144713.6,
+     "min": 141864,
+     "max": 147208,
+     "bound": 219048
+    },
+    "22": {
+     "mean": 183463.2,
+     "min": 180560,
+     "max": 186192,
+     "bound": 272784
+    },
+    "24": {
+     "mean": 226768.32,
+     "min": 222296,
+     "max": 230648,
+     "bound": 330808
+    },
+    "26": {
+     "mean": 274001.6,
+     "min": 270400,
+     "max": 276928,
+     "bound": 393120
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 67,
+   "formula": {
+    "12": {
+     "mean": 23926.4,
+     "min": 23016,
+     "max": 24744,
+     "bound": 38792
+    },
+    "16": {
+     "mean": 62474.08,
+     "min": 60432,
+     "max": 64048,
+     "bound": 92240
+    },
+    "20": {
+     "mean": 108629.28,
+     "min": 106016,
+     "max": 110560,
+     "bound": 168128
+    },
+    "22": {
+     "mean": 138098.08,
+     "min": 135744,
+     "max": 139840,
+     "bound": 197664
+    },
+    "24": {
+     "mean": 166701.6,
+     "min": 163720,
+     "max": 169512,
+     "bound": 241064
+    },
+    "26": {
+     "mean": 201339.68,
+     "min": 198736,
+     "max": 203024,
+     "bound": 290704
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "johnson",
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 67,
+   "formula": {
+    "12": {
+     "mean": 21929.44,
+     "min": 20936,
+     "max": 22760,
+     "bound": 36840
+    },
+    "16": {
+     "mean": 56477.6,
+     "min": 54704,
+     "max": 57936,
+     "bound": 86384
+    },
+    "20": {
+     "mean": 99733.6,
+     "min": 97688,
+     "max": 101432,
+     "bound": 144504
+    },
+    "22": {
+     "mean": 125035.68,
+     "min": 122680,
+     "max": 126616,
+     "bound": 169752
+    },
+    "24": {
+     "mean": 151572.32,
+     "min": 148576,
+     "max": 154176,
+     "bound": 211200
+    },
+    "26": {
+     "mean": 181140.48,
+     "min": 178592,
+     "max": 182880,
+     "bound": 240736
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 50,
+   "formula": {
+    "12": {
+     "mean": 38567.68,
+     "min": 36816,
+     "max": 39696,
+     "bound": 59408
+    },
+    "16": {
+     "mean": 102886.96,
+     "min": 99184,
+     "max": 105520,
+     "bound": 165360
+    },
+    "20": {
+     "mean": 192707.04,
+     "min": 186544,
+     "max": 196944,
+     "bound": 296912
+    },
+    "22": {
+     "mean": 247282.88,
+     "min": 241664,
+     "max": 251936,
+     "bound": 372288
+    },
+    "24": {
+     "mean": 308201.28,
+     "min": 301968,
+     "max": 314576,
+     "bound": 454064
+    },
+    "26": {
+     "mean": 375304.48,
+     "min": 370048,
+     "max": 379680,
+     "bound": 542240
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 50,
+   "formula": {
+    "12": {
+     "mean": 27352.64,
+     "min": 26504,
+     "max": 27976,
+     "bound": 37768
+    },
+    "16": {
+     "mean": 61211.04,
+     "min": 59320,
+     "max": 62808,
+     "bound": 92440
+    },
+    "20": {
+     "mean": 107795.2,
+     "min": 104520,
+     "max": 109864,
+     "bound": 159912
+    },
+    "22": {
+     "mean": 135939.84,
+     "min": 132816,
+     "max": 138352,
+     "bound": 198448
+    },
+    "24": {
+     "mean": 167272.48,
+     "min": 164216,
+     "max": 170776,
+     "bound": 240184
+    },
+    "26": {
+     "mean": 201643.52,
+     "min": 198560,
+     "max": 204352,
+     "bound": 285120
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 50,
+   "formula": {
+    "12": {
+     "mean": 19160.64,
+     "min": 18312,
+     "max": 19784,
+     "bound": 29576
+    },
+    "16": {
+     "mean": 49165.76,
+     "min": 47792,
+     "max": 50288,
+     "bound": 70000
+    },
+    "20": {
+     "mean": 78638.72,
+     "min": 76000,
+     "max": 80192,
+     "bound": 120384
+    },
+    "22": {
+     "mean": 103907.04,
+     "min": 101888,
+     "max": 105440,
+     "bound": 145568
+    },
+    "24": {
+     "mean": 122195.2,
+     "min": 120232,
+     "max": 124680,
+     "bound": 174312
+    },
+    "26": {
+     "mean": 146080.64,
+     "min": 143728,
+     "max": 147760,
+     "bound": 208752
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 50,
+   "formula": {
+    "12": {
+     "mean": 16609.44,
+     "min": 15688,
+     "max": 17288,
+     "bound": 27080
+    },
+    "16": {
+     "mean": 41523.2,
+     "min": 39920,
+     "max": 42736,
+     "bound": 62512
+    },
+    "20": {
+     "mean": 72868.0,
+     "min": 70360,
+     "max": 74104,
+     "bound": 104344
+    },
+    "22": {
+     "mean": 95006.24,
+     "min": 93048,
+     "max": 96280,
+     "bound": 126328
+    },
+    "24": {
+     "mean": 110683.84,
+     "min": 108800,
+     "max": 112960,
+     "bound": 152576
+    },
+    "26": {
+     "mean": 135984.8,
+     "min": 134272,
+     "max": 137792,
+     "bound": 177760
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 34,
+   "formula": {
+    "12": {
+     "mean": 35062.96,
+     "min": 33488,
+     "max": 35856,
+     "bound": 48016
+    },
+    "16": {
+     "mean": 85759.92,
+     "min": 83248,
+     "max": 88368,
+     "bound": 124528
+    },
+    "20": {
+     "mean": 153757.6,
+     "min": 150000,
+     "max": 157456,
+     "bound": 218448
+    },
+    "22": {
+     "mean": 194161.6,
+     "min": 189760,
+     "max": 197984,
+     "bound": 271936
+    },
+    "24": {
+     "mean": 239168.0,
+     "min": 232464,
+     "max": 242960,
+     "bound": 329776
+    },
+    "26": {
+     "mean": 288152.96,
+     "min": 284128,
+     "max": 292512,
+     "bound": 391968
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 34,
+   "formula": {
+    "12": {
+     "mean": 25722.72,
+     "min": 25000,
+     "max": 26344,
+     "bound": 32200
+    },
+    "16": {
+     "mean": 52258.08,
+     "min": 50712,
+     "max": 53592,
+     "bound": 71640
+    },
+    "20": {
+     "mean": 87448.64,
+     "min": 85480,
+     "max": 89352,
+     "bound": 119784
+    },
+    "22": {
+     "mean": 108225.92,
+     "min": 106192,
+     "max": 109936,
+     "bound": 147120
+    },
+    "24": {
+     "mean": 131331.04,
+     "min": 127864,
+     "max": 133432,
+     "bound": 176632
+    },
+    "26": {
+     "mean": 156404.8,
+     "min": 154240,
+     "max": 158944,
+     "bound": 208320
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 34,
+   "formula": {
+    "12": {
+     "mean": 17530.72,
+     "min": 16808,
+     "max": 18152,
+     "bound": 24008
+    },
+    "16": {
+     "mean": 42350.88,
+     "min": 41232,
+     "max": 43312,
+     "bound": 55280
+    },
+    "20": {
+     "mean": 61968.16,
+     "min": 60352,
+     "max": 63200,
+     "bound": 87872
+    },
+    "22": {
+     "mean": 83019.52,
+     "min": 81536,
+     "max": 84224,
+     "bound": 108960
+    },
+    "24": {
+     "mean": 94639.2,
+     "min": 92360,
+     "max": 96296,
+     "bound": 127016
+    },
+    "26": {
+     "mean": 111291.36,
+     "min": 109744,
+     "max": 112848,
+     "bound": 150256
+    }
+   },
+   "measured": {}
+  },
+  {
+   "regime": "conjectured",
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 34,
+   "formula": {
+    "12": {
+     "mean": 14510.72,
+     "min": 13736,
+     "max": 15144,
+     "bound": 21000
+    },
+    "16": {
+     "mean": 33281.12,
+     "min": 31760,
+     "max": 34224,
+     "bound": 46256
+    },
+    "20": {
+     "mean": 56414.72,
+     "min": 54648,
+     "max": 57528,
+     "bound": 75864
+    },
+    "22": {
+     "mean": 75320.8,
+     "min": 74008,
+     "max": 76248,
+     "bound": 94776
+    },
+    "24": {
+     "mean": 83908.32,
+     "min": 81856,
+     "max": 85248,
+     "bound": 109824
+    },
+    "26": {
+     "mean": 104940.16,
+     "min": 103776,
+     "max": 106560,
+     "bound": 130912
+    }
+   },
+   "measured": {}
+  }
+ ],
+ "ligero_bytes": {
+  "formula": {
+   "12": 187136,
+   "16": 578880,
+   "20": 2099584,
+   "22": 4114336,
+   "24": 8136128,
+   "26": 16172000
+  },
+  "measured": {
+   "12": 187136,
+   "16": 578880,
+   "20": 2099584
+  }
+ },
+ "gpu_fri_kernels_best": [
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.007,
+   "open_s": 0.0378,
+   "verify_s": 0.0784,
+   "proof_bytes": 461392,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 0.54,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0033,
+   "open_s": 0.0135,
+   "verify_s": 0.0599,
+   "proof_bytes": 249160,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 0.37,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0022,
+   "open_s": 0.012,
+   "verify_s": 0.0513,
+   "proof_bytes": 191712,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 0.29,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0018,
+   "open_s": 0.0085,
+   "verify_s": 0.0424,
+   "proof_bytes": 179928,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 0.27,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.008,
+   "open_s": 0.045,
+   "verify_s": 0.0754,
+   "proof_bytes": 426976,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 0.88,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0062,
+   "open_s": 0.0145,
+   "verify_s": 0.0611,
+   "proof_bytes": 232360,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 0.51,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0041,
+   "open_s": 0.0116,
+   "verify_s": 0.044,
+   "proof_bytes": 177952,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 0.38,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0027,
+   "open_s": 0.0088,
+   "verify_s": 0.0451,
+   "proof_bytes": 167320,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 0.32,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0142,
+   "open_s": 0.0481,
+   "verify_s": 0.0901,
+   "proof_bytes": 611072,
+   "size_formula_exact": true,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 2.16,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0081,
+   "open_s": 0.0197,
+   "verify_s": 0.0661,
+   "proof_bytes": 322352,
+   "size_formula_exact": true,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 1.47,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0059,
+   "open_s": 0.0129,
+   "verify_s": 0.0553,
+   "proof_bytes": 244256,
+   "size_formula_exact": true,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 1.16,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0049,
+   "open_s": 0.0107,
+   "verify_s": 0.0519,
+   "proof_bytes": 224792,
+   "size_formula_exact": true,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 1.09,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0311,
+   "open_s": 0.0831,
+   "verify_s": 0.0888,
+   "proof_bytes": 560400,
+   "size_formula_exact": true,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 3.53,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0157,
+   "open_s": 0.0763,
+   "verify_s": 0.1062,
+   "proof_bytes": 299216,
+   "size_formula_exact": true,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 2.03,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0099,
+   "open_s": 0.0147,
+   "verify_s": 0.0549,
+   "proof_bytes": 222976,
+   "size_formula_exact": true,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 1.53,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0075,
+   "open_s": 0.0111,
+   "verify_s": 0.0591,
+   "proof_bytes": 202904,
+   "size_formula_exact": true,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 1.28,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0498,
+   "open_s": 0.0945,
+   "verify_s": 0.1014,
+   "proof_bytes": 770256,
+   "size_formula_exact": true,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 8.62,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0369,
+   "open_s": 0.0312,
+   "verify_s": 0.0788,
+   "proof_bytes": 407128,
+   "size_formula_exact": true,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 5.87,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0171,
+   "open_s": 0.0261,
+   "verify_s": 0.0578,
+   "proof_bytes": 305864,
+   "size_formula_exact": true,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 4.62,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0136,
+   "open_s": 0.0158,
+   "verify_s": 0.0545,
+   "proof_bytes": 286400,
+   "size_formula_exact": true,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 4.37,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0981,
+   "open_s": 0.1333,
+   "verify_s": 0.1069,
+   "proof_bytes": 705184,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 14.12,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0555,
+   "open_s": 0.0404,
+   "verify_s": 0.0766,
+   "proof_bytes": 372216,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 8.12,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0343,
+   "open_s": 0.0308,
+   "verify_s": 0.0569,
+   "proof_bytes": 276360,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 6.12,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0247,
+   "open_s": 0.0193,
+   "verify_s": 0.0526,
+   "proof_bytes": 254656,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 5.12,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.1662,
+   "open_s": 0.0762,
+   "verify_s": 0.0881,
+   "proof_bytes": 504640,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 12.0,
+   "run": "bench_gpu_kernels_a12.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.07,
+   "open_s": 0.0432,
+   "verify_s": 0.074,
+   "proof_bytes": 376816,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 18.5,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.0531,
+   "open_s": 0.0335,
+   "verify_s": 0.0701,
+   "proof_bytes": 339968,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 17.5,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.2439,
+   "open_s": 0.0766,
+   "verify_s": 0.0778,
+   "proof_bytes": 340240,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 13.0,
+   "run": "bench_gpu_kernels.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu+fri_kernels",
+   "commit_s": 0.3251,
+   "open_s": 0.052,
+   "verify_s": 0.0602,
+   "proof_bytes": 300576,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 9.5,
+   "run": "bench_gpu_kernels.log"
+  }
+ ],
+ "gpu_generic_cupy_best": [
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0469,
+   "open_s": 0.3654,
+   "verify_s": 0.0846,
+   "proof_bytes": 461392,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 1.5,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0288,
+   "open_s": 0.4345,
+   "verify_s": 0.306,
+   "proof_bytes": 249160,
+   "soundness_bits": 100.33,
+   "gpu_pool_gb": 1.34,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0277,
+   "open_s": 0.2141,
+   "verify_s": 0.0449,
+   "proof_bytes": 191712,
+   "soundness_bits": 100.33,
+   "gpu_peak_gb": 1.3,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0239,
+   "open_s": 0.1893,
+   "verify_s": 0.0441,
+   "proof_bytes": 179928,
+   "soundness_bits": 100.33,
+   "gpu_peak_gb": 1.28,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.7921,
+   "open_s": 3.2028,
+   "verify_s": 0.5988,
+   "proof_bytes": 426976,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 1.81,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.111,
+   "open_s": 0.4784,
+   "verify_s": 0.0511,
+   "proof_bytes": 232360,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 2.64,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.0809,
+   "open_s": 0.2659,
+   "verify_s": 0.0441,
+   "proof_bytes": 177952,
+   "soundness_bits": 100.38,
+   "gpu_peak_gb": 2.55,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.034,
+   "open_s": 0.2385,
+   "verify_s": 0.0412,
+   "proof_bytes": 167320,
+   "soundness_bits": 100.38,
+   "gpu_peak_gb": 2.52,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.1329,
+   "open_s": 0.8901,
+   "verify_s": 0.0924,
+   "proof_bytes": 611072,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 2.66,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0752,
+   "open_s": 0.5725,
+   "verify_s": 0.0653,
+   "proof_bytes": 322352,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 3.0,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0677,
+   "open_s": 0.377,
+   "verify_s": 0.0521,
+   "proof_bytes": 244256,
+   "soundness_bits": 100.24,
+   "gpu_peak_gb": 5.19,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0507,
+   "open_s": 0.3501,
+   "verify_s": 0.0483,
+   "proof_bytes": 224792,
+   "size_formula_exact": true,
+   "soundness_bits": 100.24,
+   "gpu_pool_gb": 5.12,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.2427,
+   "open_s": 1.0207,
+   "verify_s": 0.087,
+   "proof_bytes": 560400,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 3.97,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.1211,
+   "open_s": 0.6278,
+   "verify_s": 0.0699,
+   "proof_bytes": 299216,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 3.69,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.1583,
+   "open_s": 0.4345,
+   "verify_s": 0.0515,
+   "proof_bytes": 222976,
+   "size_formula_exact": true,
+   "soundness_bits": 100.21,
+   "gpu_pool_gb": 5.5,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 22,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.0995,
+   "open_s": 0.556,
+   "verify_s": 0.0506,
+   "proof_bytes": 202904,
+   "soundness_bits": 100.21,
+   "gpu_peak_gb": 8.94,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.4001,
+   "open_s": 4.7,
+   "verify_s": 0.8073,
+   "proof_bytes": 770256,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 8.87,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.2028,
+   "open_s": 3.1973,
+   "verify_s": 0.7,
+   "proof_bytes": 407128,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 5.87,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.0693,
+   "open_s": 0.5983,
+   "verify_s": 0.0573,
+   "proof_bytes": 305864,
+   "size_formula_exact": true,
+   "soundness_bits": 99.95,
+   "gpu_pool_gb": 6.5,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.174,
+   "open_s": 1.0241,
+   "verify_s": 0.0598,
+   "proof_bytes": 286400,
+   "soundness_bits": 99.95,
+   "gpu_peak_gb": 11.0,
+   "run": "bench_gpu.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 1,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.6001,
+   "open_s": 5.8156,
+   "verify_s": 0.7954,
+   "proof_bytes": 705184,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 14.12,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.701,
+   "open_s": 4.2014,
+   "verify_s": 0.6011,
+   "proof_bytes": 372216,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 8.12,
+   "run": "bench_gpu_a12.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.2003,
+   "open_s": 1.5068,
+   "verify_s": 0.066,
+   "proof_bytes": 276360,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 7.87,
+   "hook_s": {
+    "rs_encode": 0.106,
+    "merkle_layers": 0.1053,
+    "sumcheck_round": 0.0621,
+    "fold_table": 0.0113,
+    "fold_codeword": 1.219
+   },
+   "run": "bench_gpu_profile.log"
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.1083,
+   "open_s": 0.5883,
+   "verify_s": 0.0514,
+   "proof_bytes": 254656,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 11.87,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 2,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 2.4002,
+   "open_s": 6.2109,
+   "verify_s": 0.091,
+   "proof_bytes": 504640,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 12.38,
+   "run": "bench_gpu_a12_k26.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.2576,
+   "open_s": 1.6546,
+   "verify_s": 0.0751,
+   "proof_bytes": 376816,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 19.5,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "gpu",
+   "commit_s": 0.5545,
+   "open_s": 2.163,
+   "verify_s": 0.0624,
+   "proof_bytes": 339968,
+   "size_formula_exact": true,
+   "soundness_bits": 99.17,
+   "gpu_pool_gb": 17.5,
+   "run": "bench_gpu_r3.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 1.6158,
+   "open_s": 5.2059,
+   "verify_s": 0.0625,
+   "proof_bytes": 340240,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 15.44,
+   "hook_s": {
+    "rs_encode": 1.2327,
+    "merkle_layers": 0.4069,
+    "sumcheck_round": 0.0172,
+    "fold_table": 0.0266,
+    "fold_codeword": 5.1055
+   },
+   "run": "bench_gpu_profile2.log"
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.5563,
+   "open_s": 2.1122,
+   "verify_s": 0.0599,
+   "proof_bytes": 300576,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 15.94,
+   "hook_s": {
+    "rs_encode": 0.4849,
+    "merkle_layers": 0.0776,
+    "sumcheck_round": 0.0086,
+    "fold_table": 0.0261,
+    "fold_codeword": 2.0437
+   },
+   "run": "bench_gpu_profile2.log"
+  }
+ ],
+ "gpu_not_run": {
+  "fri_kernels": [
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 4,294,967,296 bytes (allocated so far: 17,716,740,096 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 17,179,869,184 bytes (allocated so far: 5,905,580,032 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 2,147,483,648 bytes (allocated so far: 20,401,094,656 bytes, limit set to: 21,474,836,480 bytes)"
+   }
+  ],
+  "generic_cupy": [
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 4,294,967,296 bytes (allocated so far: 17,716,740,096 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 17,179,869,184 bytes (allocated so far: 5,905,580,032 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "reason": "exceeds the GPU memory cap (Out of memory allocating 2,147,483,648 bytes (allocated so far: 20,401,094,656 bytes, limit set to: 21,474,836,480 bytes)"
+   }
+  ]
+ },
+ "gpu_runs_fri_kernels": {
+  "bench_gpu_kernels.log": [
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0022,
+    "open_s": 0.012,
+    "verify_s": 0.0513,
+    "proof_bytes": 191712,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 0.29
+   },
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0018,
+    "open_s": 0.0085,
+    "verify_s": 0.0424,
+    "proof_bytes": 179928,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 0.27
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0041,
+    "open_s": 0.0116,
+    "verify_s": 0.044,
+    "proof_bytes": 177952,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 0.38
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0027,
+    "open_s": 0.0088,
+    "verify_s": 0.0451,
+    "proof_bytes": 167320,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 0.32
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0059,
+    "open_s": 0.0129,
+    "verify_s": 0.0553,
+    "proof_bytes": 244256,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 1.16
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0049,
+    "open_s": 0.0107,
+    "verify_s": 0.0519,
+    "proof_bytes": 224792,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 1.09
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0099,
+    "open_s": 0.0147,
+    "verify_s": 0.0549,
+    "proof_bytes": 222976,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 1.53
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0075,
+    "open_s": 0.0111,
+    "verify_s": 0.0591,
+    "proof_bytes": 202904,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 1.28
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0171,
+    "open_s": 0.0261,
+    "verify_s": 0.0578,
+    "proof_bytes": 305864,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 4.62
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0136,
+    "open_s": 0.0158,
+    "verify_s": 0.0545,
+    "proof_bytes": 286400,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 4.37
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0343,
+    "open_s": 0.0308,
+    "verify_s": 0.0569,
+    "proof_bytes": 276360,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 6.12
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0247,
+    "open_s": 0.0193,
+    "verify_s": 0.0526,
+    "proof_bytes": 254656,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 5.12
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.07,
+    "open_s": 0.0432,
+    "verify_s": 0.074,
+    "proof_bytes": 376816,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 18.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0531,
+    "open_s": 0.0335,
+    "verify_s": 0.0701,
+    "proof_bytes": 339968,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 17.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.2439,
+    "open_s": 0.0766,
+    "verify_s": 0.0778,
+    "proof_bytes": 340240,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 13.0
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.3251,
+    "open_s": 0.052,
+    "verify_s": 0.0602,
+    "proof_bytes": 300576,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 9.5
+   }
+  ],
+  "bench_gpu_kernels_a12.log": [
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.007,
+    "open_s": 0.0378,
+    "verify_s": 0.0784,
+    "proof_bytes": 461392,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 0.54
+   },
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0033,
+    "open_s": 0.0135,
+    "verify_s": 0.0599,
+    "proof_bytes": 249160,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 0.37
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.008,
+    "open_s": 0.045,
+    "verify_s": 0.0754,
+    "proof_bytes": 426976,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 0.88
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0062,
+    "open_s": 0.0145,
+    "verify_s": 0.0611,
+    "proof_bytes": 232360,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 0.51
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0142,
+    "open_s": 0.0481,
+    "verify_s": 0.0901,
+    "proof_bytes": 611072,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 2.16
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0081,
+    "open_s": 0.0197,
+    "verify_s": 0.0661,
+    "proof_bytes": 322352,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 1.47
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0311,
+    "open_s": 0.0831,
+    "verify_s": 0.0888,
+    "proof_bytes": 560400,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 3.53
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0157,
+    "open_s": 0.0763,
+    "verify_s": 0.1062,
+    "proof_bytes": 299216,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 2.03
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0498,
+    "open_s": 0.0945,
+    "verify_s": 0.1014,
+    "proof_bytes": 770256,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 8.62
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0369,
+    "open_s": 0.0312,
+    "verify_s": 0.0788,
+    "proof_bytes": 407128,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 5.87
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0981,
+    "open_s": 0.1333,
+    "verify_s": 0.1069,
+    "proof_bytes": 705184,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 14.12
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.0555,
+    "open_s": 0.0404,
+    "verify_s": 0.0766,
+    "proof_bytes": 372216,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 8.12
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 4,294,967,296 bytes (allocated so far: 17,716,740,096 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu+fri_kernels",
+    "commit_s": 0.1662,
+    "open_s": 0.0762,
+    "verify_s": 0.0881,
+    "proof_bytes": 504640,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 12.0
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 17,179,869,184 bytes (allocated so far: 5,905,580,032 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu+fri_kernels",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 2,147,483,648 bytes (allocated so far: 20,401,094,656 bytes, limit set to: 21,474,836,480 bytes)"
+   }
+  ]
+ },
+ "gpu_runs_generic_cupy": {
+  "bench_gpu.log": [
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0277,
+    "open_s": 0.2141,
+    "verify_s": 0.0449,
+    "proof_bytes": 191712,
+    "soundness_bits": 100.33,
+    "gpu_peak_gb": 1.3
+   },
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0239,
+    "open_s": 0.1893,
+    "verify_s": 0.0441,
+    "proof_bytes": 179928,
+    "soundness_bits": 100.33,
+    "gpu_peak_gb": 1.28
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.0809,
+    "open_s": 0.2659,
+    "verify_s": 0.0457,
+    "proof_bytes": 177952,
+    "soundness_bits": 100.38,
+    "gpu_peak_gb": 2.55
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.034,
+    "open_s": 0.2385,
+    "verify_s": 0.0473,
+    "proof_bytes": 167320,
+    "soundness_bits": 100.38,
+    "gpu_peak_gb": 2.52
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0677,
+    "open_s": 0.377,
+    "verify_s": 0.0521,
+    "proof_bytes": 244256,
+    "soundness_bits": 100.24,
+    "gpu_peak_gb": 5.19
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0544,
+    "open_s": 0.347,
+    "verify_s": 0.0524,
+    "proof_bytes": 224792,
+    "soundness_bits": 100.24,
+    "gpu_peak_gb": 5.12
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.1083,
+    "open_s": 0.5962,
+    "verify_s": 0.0515,
+    "proof_bytes": 222976,
+    "soundness_bits": 100.21,
+    "gpu_peak_gb": 5.5
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.0995,
+    "open_s": 0.556,
+    "verify_s": 0.0506,
+    "proof_bytes": 202904,
+    "soundness_bits": 100.21,
+    "gpu_peak_gb": 8.94
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.2016,
+    "open_s": 1.0867,
+    "verify_s": 0.0624,
+    "proof_bytes": 305864,
+    "soundness_bits": 99.95,
+    "gpu_peak_gb": 6.5
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.174,
+    "open_s": 1.0241,
+    "verify_s": 0.0598,
+    "proof_bytes": 286400,
+    "soundness_bits": 99.95,
+    "gpu_peak_gb": 11.0
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.3917,
+    "open_s": 2.1202,
+    "verify_s": 0.0694,
+    "proof_bytes": 276360,
+    "soundness_bits": 99.69,
+    "gpu_peak_gb": 7.87
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.426,
+    "open_s": 2.0922,
+    "verify_s": 0.0663,
+    "proof_bytes": 254656,
+    "soundness_bits": 99.69,
+    "gpu_peak_gb": 11.87
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.2794,
+    "open_s": 1.6367,
+    "verify_s": 0.0762,
+    "proof_bytes": 376816,
+    "soundness_bits": 99.17,
+    "gpu_peak_gb": 19.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.7065,
+    "open_s": 3.6118,
+    "verify_s": 0.0624,
+    "proof_bytes": 339968,
+    "soundness_bits": 99.17,
+    "gpu_peak_gb": 17.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 1.8985,
+    "open_s": 7.6744,
+    "verify_s": 0.0762,
+    "proof_bytes": 340240,
+    "soundness_bits": 98.55,
+    "gpu_peak_gb": 15.44
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 1.8078,
+    "open_s": 8.0509,
+    "verify_s": 0.2215,
+    "proof_bytes": 300576,
+    "soundness_bits": 98.55,
+    "gpu_peak_gb": 15.94
+   }
+  ],
+  "bench_gpu_r3.log": [
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0593,
+    "open_s": 0.332,
+    "verify_s": 0.0608,
+    "proof_bytes": 191712,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 1.3
+   },
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0414,
+    "open_s": 0.3715,
+    "verify_s": 0.055,
+    "proof_bytes": 179928,
+    "size_formula_exact": true,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 1.28
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.054,
+    "open_s": 0.4675,
+    "verify_s": 0.0604,
+    "proof_bytes": 177952,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 2.55
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.0345,
+    "open_s": 0.2566,
+    "verify_s": 0.0412,
+    "proof_bytes": 167320,
+    "size_formula_exact": true,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 2.52
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0869,
+    "open_s": 0.7194,
+    "verify_s": 0.2027,
+    "proof_bytes": 244256,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 5.19
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0507,
+    "open_s": 0.3501,
+    "verify_s": 0.0483,
+    "proof_bytes": 224792,
+    "size_formula_exact": true,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 5.12
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.1583,
+    "open_s": 0.4345,
+    "verify_s": 0.106,
+    "proof_bytes": 222976,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 5.5
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.0964,
+    "open_s": 0.8224,
+    "verify_s": 0.1027,
+    "proof_bytes": 202904,
+    "size_formula_exact": true,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 8.94
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0693,
+    "open_s": 0.5983,
+    "verify_s": 0.0573,
+    "proof_bytes": 305864,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 6.5
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.2664,
+    "open_s": 1.2664,
+    "verify_s": 0.0626,
+    "proof_bytes": 286400,
+    "size_formula_exact": true,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 11.0
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.6059,
+    "open_s": 1.965,
+    "verify_s": 0.066,
+    "proof_bytes": 276360,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 7.87
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.1083,
+    "open_s": 0.5883,
+    "verify_s": 0.0514,
+    "proof_bytes": 254656,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 11.87
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.2576,
+    "open_s": 1.6546,
+    "verify_s": 0.0751,
+    "proof_bytes": 376816,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 19.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.5545,
+    "open_s": 2.163,
+    "verify_s": 0.075,
+    "proof_bytes": 339968,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 17.5
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 2.1985,
+    "open_s": 6.7777,
+    "verify_s": 0.0625,
+    "proof_bytes": 340240,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 15.44
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 2.0197,
+    "open_s": 8.0252,
+    "verify_s": 0.0748,
+    "proof_bytes": 300576,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 15.44
+   }
+  ],
+  "bench_gpu_a12.log": [
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0469,
+    "open_s": 0.3654,
+    "verify_s": 0.0846,
+    "proof_bytes": 461392,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 1.5
+   },
+   {
+    "k": 20,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0288,
+    "open_s": 0.4345,
+    "verify_s": 0.306,
+    "proof_bytes": 249160,
+    "soundness_bits": 100.33,
+    "gpu_pool_gb": 1.34
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.7921,
+    "open_s": 3.2028,
+    "verify_s": 0.5988,
+    "proof_bytes": 426976,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 1.81
+   },
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.111,
+    "open_s": 0.4784,
+    "verify_s": 0.0511,
+    "proof_bytes": 232360,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 2.64
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.1329,
+    "open_s": 0.8901,
+    "verify_s": 0.0924,
+    "proof_bytes": 611072,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 2.66
+   },
+   {
+    "k": 22,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.0752,
+    "open_s": 0.5725,
+    "verify_s": 0.0653,
+    "proof_bytes": 322352,
+    "soundness_bits": 100.24,
+    "gpu_pool_gb": 3.0
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.2427,
+    "open_s": 1.0207,
+    "verify_s": 0.087,
+    "proof_bytes": 560400,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 3.97
+   },
+   {
+    "k": 22,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.1211,
+    "open_s": 0.6278,
+    "verify_s": 0.0699,
+    "proof_bytes": 299216,
+    "soundness_bits": 100.21,
+    "gpu_pool_gb": 3.69
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.4001,
+    "open_s": 4.7,
+    "verify_s": 0.8073,
+    "proof_bytes": 770256,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 8.87
+   },
+   {
+    "k": 24,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 0.2028,
+    "open_s": 3.1973,
+    "verify_s": 0.7,
+    "proof_bytes": 407128,
+    "soundness_bits": 99.95,
+    "gpu_pool_gb": 5.87
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.6001,
+    "open_s": 5.8156,
+    "verify_s": 0.7954,
+    "proof_bytes": 705184,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 14.12
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.701,
+    "open_s": 4.2014,
+    "verify_s": 0.6011,
+    "proof_bytes": 372216,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 8.12
+   }
+  ],
+  "bench_gpu_a12_k26.log": [
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 4,294,967,296 bytes (allocated so far: 17,716,740,096 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 2,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 148,
+    "device": "gpu",
+    "commit_s": 2.4002,
+    "open_s": 6.2109,
+    "verify_s": 0.091,
+    "proof_bytes": 504640,
+    "size_formula_exact": true,
+    "soundness_bits": 99.17,
+    "gpu_pool_gb": 12.38
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 1,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 17,179,869,184 bytes (allocated so far: 5,905,580,032 bytes, limit set to: 21,474,836,480 bytes)"
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 2,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "error": "exceeds the GPU memory cap (Out of memory allocating 2,147,483,648 bytes (allocated so far: 20,401,094,656 bytes, limit set to: 21,474,836,480 bytes)"
+   }
+  ],
+  "bench_gpu_profile.log": [
+   {
+    "k": 20,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.5689,
+    "open_s": 0.5914,
+    "verify_s": 0.0441,
+    "proof_bytes": 177952,
+    "soundness_bits": 100.38,
+    "gpu_pool_gb": 2.55,
+    "hook_s": {
+     "rs_encode": 0.5629,
+     "merkle_layers": 0.0079,
+     "sumcheck_round": 0.0029,
+     "fold_table": 0.0781,
+     "fold_codeword": 0.4875
+    }
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.2003,
+    "open_s": 1.5068,
+    "verify_s": 0.2046,
+    "proof_bytes": 276360,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 7.87,
+    "hook_s": {
+     "rs_encode": 0.106,
+     "merkle_layers": 0.1053,
+     "sumcheck_round": 0.0621,
+     "fold_table": 0.0113,
+     "fold_codeword": 1.219
+    }
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 1.9946,
+    "open_s": 6.798,
+    "verify_s": 0.5072,
+    "proof_bytes": 340240,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 15.44,
+    "hook_s": {
+     "rs_encode": 1.7878,
+     "merkle_layers": 0.4813,
+     "sumcheck_round": 0.483,
+     "fold_table": 0.4297,
+     "fold_codeword": 5.2887
+    }
+   }
+  ],
+  "bench_gpu_profile2.log": [
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.3351,
+    "open_s": 1.5248,
+    "verify_s": 0.0722,
+    "proof_bytes": 276360,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 7.87,
+    "hook_s": {
+     "rs_encode": 0.2438,
+     "merkle_layers": 0.1158,
+     "sumcheck_round": 0.0471,
+     "fold_table": 0.1219,
+     "fold_codeword": 1.2715
+    }
+   },
+   {
+    "k": 24,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.1469,
+    "open_s": 0.755,
+    "verify_s": 0.0678,
+    "proof_bytes": 254656,
+    "size_formula_exact": true,
+    "soundness_bits": 99.69,
+    "gpu_pool_gb": 11.87,
+    "hook_s": {
+     "rs_encode": 0.1136,
+     "merkle_layers": 0.0364,
+     "sumcheck_round": 0.0067,
+     "fold_table": 0.0105,
+     "fold_codeword": 0.7133
+    }
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 3,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 1.6158,
+    "open_s": 5.2059,
+    "verify_s": 0.0633,
+    "proof_bytes": 340240,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 15.44,
+    "hook_s": {
+     "rs_encode": 1.2327,
+     "merkle_layers": 0.4069,
+     "sumcheck_round": 0.0172,
+     "fold_table": 0.0266,
+     "fold_codeword": 5.1055
+    }
+   },
+   {
+    "k": 26,
+    "log_blowup": 3,
+    "arity_log": 4,
+    "final_log": 10,
+    "queries": 121,
+    "device": "gpu",
+    "commit_s": 0.5563,
+    "open_s": 2.1122,
+    "verify_s": 0.0599,
+    "proof_bytes": 300576,
+    "size_formula_exact": true,
+    "soundness_bits": 98.55,
+    "gpu_pool_gb": 15.94,
+    "hook_s": {
+     "rs_encode": 0.4849,
+     "merkle_layers": 0.0776,
+     "sumcheck_round": 0.0086,
+     "fold_table": 0.0261,
+     "fold_codeword": 2.0437
+    }
+   }
+  ]
+ },
+ "gpu_generic_profile": [
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.5689,
+   "open_s": 0.5914,
+   "verify_s": 0.0441,
+   "proof_bytes": 177952,
+   "soundness_bits": 100.38,
+   "gpu_pool_gb": 2.55,
+   "hook_s": {
+    "rs_encode": 0.5629,
+    "merkle_layers": 0.0079,
+    "sumcheck_round": 0.0029,
+    "fold_table": 0.0781,
+    "fold_codeword": 0.4875
+   }
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.2003,
+   "open_s": 1.5068,
+   "verify_s": 0.2046,
+   "proof_bytes": 276360,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 7.87,
+   "hook_s": {
+    "rs_encode": 0.106,
+    "merkle_layers": 0.1053,
+    "sumcheck_round": 0.0621,
+    "fold_table": 0.0113,
+    "fold_codeword": 1.219
+   }
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 1.9946,
+   "open_s": 6.798,
+   "verify_s": 0.5072,
+   "proof_bytes": 340240,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 15.44,
+   "hook_s": {
+    "rs_encode": 1.7878,
+    "merkle_layers": 0.4813,
+    "sumcheck_round": 0.483,
+    "fold_table": 0.4297,
+    "fold_codeword": 5.2887
+   }
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.3351,
+   "open_s": 1.5248,
+   "verify_s": 0.0722,
+   "proof_bytes": 276360,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 7.87,
+   "hook_s": {
+    "rs_encode": 0.2438,
+    "merkle_layers": 0.1158,
+    "sumcheck_round": 0.0471,
+    "fold_table": 0.1219,
+    "fold_codeword": 1.2715
+   }
+  },
+  {
+   "k": 24,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.1469,
+   "open_s": 0.755,
+   "verify_s": 0.0678,
+   "proof_bytes": 254656,
+   "size_formula_exact": true,
+   "soundness_bits": 99.69,
+   "gpu_pool_gb": 11.87,
+   "hook_s": {
+    "rs_encode": 0.1136,
+    "merkle_layers": 0.0364,
+    "sumcheck_round": 0.0067,
+    "fold_table": 0.0105,
+    "fold_codeword": 0.7133
+   }
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 1.6158,
+   "open_s": 5.2059,
+   "verify_s": 0.0633,
+   "proof_bytes": 340240,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 15.44,
+   "hook_s": {
+    "rs_encode": 1.2327,
+    "merkle_layers": 0.4069,
+    "sumcheck_round": 0.0172,
+    "fold_table": 0.0266,
+    "fold_codeword": 5.1055
+   }
+  },
+  {
+   "k": 26,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "gpu",
+   "commit_s": 0.5563,
+   "open_s": 2.1122,
+   "verify_s": 0.0599,
+   "proof_bytes": 300576,
+   "size_formula_exact": true,
+   "soundness_bits": 98.55,
+   "gpu_pool_gb": 15.94,
+   "hook_s": {
+    "rs_encode": 0.4849,
+    "merkle_layers": 0.0776,
+    "sumcheck_round": 0.0086,
+    "fold_table": 0.0261,
+    "fold_codeword": 2.0437
+   }
+  }
+ ],
+ "numpy_local": [
+  {
+   "k": 12,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 0.0045,
+   "open_s": 0.0091,
+   "verify_s": 0.0085,
+   "proof_bytes": 33000,
+   "size_formula_exact": true,
+   "soundness_bits": 100.35
+  },
+  {
+   "k": 12,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 0.004,
+   "open_s": 0.0091,
+   "verify_s": 0.0077,
+   "proof_bytes": 32200,
+   "size_formula_exact": true,
+   "soundness_bits": 100.35
+  },
+  {
+   "k": 12,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 0.0089,
+   "open_s": 0.0094,
+   "verify_s": 0.0082,
+   "proof_bytes": 32968,
+   "size_formula_exact": true,
+   "soundness_bits": 100.44
+  },
+  {
+   "k": 12,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 0.0072,
+   "open_s": 0.0091,
+   "verify_s": 0.0079,
+   "proof_bytes": 32616,
+   "size_formula_exact": true,
+   "soundness_bits": 100.44
+  },
+  {
+   "k": 16,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 0.1349,
+   "open_s": 0.1376,
+   "verify_s": 0.013,
+   "proof_bytes": 96176,
+   "size_formula_exact": true,
+   "soundness_bits": 100.35
+  },
+  {
+   "k": 16,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 0.1009,
+   "open_s": 0.1488,
+   "verify_s": 0.0131,
+   "proof_bytes": 98224,
+   "size_formula_exact": true,
+   "soundness_bits": 100.35
+  },
+  {
+   "k": 16,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 0.2948,
+   "open_s": 0.1944,
+   "verify_s": 0.0127,
+   "proof_bytes": 92784,
+   "size_formula_exact": true,
+   "soundness_bits": 100.44
+  },
+  {
+   "k": 16,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 0.2437,
+   "open_s": 0.2152,
+   "verify_s": 0.0118,
+   "proof_bytes": 91216,
+   "size_formula_exact": true,
+   "soundness_bits": 100.44
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 2.92,
+   "open_s": 2.168,
+   "verify_s": 0.0183,
+   "proof_bytes": 191712,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33
+  },
+  {
+   "k": 20,
+   "log_blowup": 2,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 148,
+   "device": "numpy",
+   "commit_s": 2.7878,
+   "open_s": 2.4095,
+   "verify_s": 0.0167,
+   "proof_bytes": 179928,
+   "size_formula_exact": true,
+   "soundness_bits": 100.33
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 3,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 6.5258,
+   "open_s": 2.5959,
+   "verify_s": 0.0173,
+   "proof_bytes": 177952,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38
+  },
+  {
+   "k": 20,
+   "log_blowup": 3,
+   "arity_log": 4,
+   "final_log": 10,
+   "queries": 121,
+   "device": "numpy",
+   "commit_s": 5.7251,
+   "open_s": 2.8806,
+   "verify_s": 0.0156,
+   "proof_bytes": 167320,
+   "size_formula_exact": true,
+   "soundness_bits": 100.38
+  }
+ ]
+}

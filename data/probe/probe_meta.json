@@ -1,0 +1,97 @@
+{
+  "probe_kind": "JumpReLU SAE latent == linear probe with threshold",
+  "decision_rule": "fires at a token iff  w . x + bias > threshold  (x = residual stream, float)",
+  "model_id": "google/gemma-2-9b",
+  "ungated_mirror_id": "unsloth/gemma-2-9b",
+  "ungated_mirror_alt": "unsloth/gemma-2-9b-it",
+  "d_model": 3584,
+  "n_layers": 42,
+  "layer": 20,
+  "hook_point": "blocks.20.hook_resid_post (TransformerLens) == output of model.model.layers[20] == transformers output_hidden_states[21]",
+  "hf_hidden_states_index": 21,
+  "normalisation": "none at inference: Gemma Scope parameters are released rescaled to act on raw residual activations. Always prepend <bos>; the <bos> position has a huge norm and must be masked out.",
+  "sae_repo": "google/gemma-scope-9b-pt-res",
+  "sae_path": "layer_20/width_16k/average_l0_68/params.npz",
+  "sae_tensor_shapes": {
+    "W_enc": [
+      3584,
+      16384
+    ],
+    "b_enc": [
+      16384
+    ],
+    "threshold": [
+      16384
+    ],
+    "W_dec": [
+      16384,
+      3584
+    ],
+    "b_dec": [
+      3584
+    ]
+  },
+  "download_bytes": 469908696,
+  "latents": [
+    651,
+    4517,
+    7686,
+    1421,
+    8687
+  ],
+  "latent_info": {
+    "651": {
+      "explanation": "technical details about machine learning, neural network training, and data processing (like cross-validation ...)",
+      "neuronpedia_live": [
+        " terms related to data analysis and model evaluation",
+        "technical details about machine learning, neural network training, and data processing (like cross-validation, training/test data splits, model architecture)."
+      ],
+      "url": "https://www.neuronpedia.org/gemma-2-9b/20-gemmascope-res-16k/651"
+    },
+    "4517": {
+      "explanation": "technical terms and concepts related to model training and evaluation",
+      "neuronpedia_live": [
+        "technical terms and concepts related to model training and evaluation",
+        "technical and computational terms related to machine learning and data processing."
+      ],
+      "url": "https://www.neuronpedia.org/gemma-2-9b/20-gemmascope-res-16k/4517"
+    },
+    "7686": {
+      "explanation": "references to machine learning algorithms and their components",
+      "neuronpedia_live": [
+        " references to machine learning algorithms and their components"
+      ],
+      "url": "https://www.neuronpedia.org/gemma-2-9b/20-gemmascope-res-16k/7686"
+    },
+    "1421": {
+      "explanation": "neural network architecture details, specifically the number of layers, nodes, and computational configurations",
+      "neuronpedia_live": [
+        " numeric representations and structures related to artificial neural networks",
+        "neural network architecture details, specifically the number of layers, nodes, and computational configuration."
+      ],
+      "url": "https://www.neuronpedia.org/gemma-2-9b/20-gemmascope-res-16k/1421"
+    },
+    "8687": {
+      "explanation": "programming elements related to model performance metrics and output logging",
+      "neuronpedia_live": [
+        " programming elements related to model performance metrics and output logging"
+      ],
+      "url": "https://www.neuronpedia.org/gemma-2-9b/20-gemmascope-res-16k/8687"
+    }
+  },
+  "source_urls": [
+    "https://huggingface.co/google/gemma-scope-9b-pt-res/resolve/main/layer_20/width_16k/average_l0_68/params.npz",
+    "https://huggingface.co/google/gemma-scope-9b-pt-res",
+    "https://arxiv.org/abs/2408.05147",
+    "https://www.neuronpedia.org/api/explanation/search",
+    "https://huggingface.co/unsloth/gemma-2-9b"
+  ],
+  "licence": "Gemma Scope SAE weights: CC-BY-4.0 (Google DeepMind). Model: Gemma Terms of Use.",
+  "npz_fields": {
+    "w": "[k, d] float32 encoder directions",
+    "bias": "[k] b_enc",
+    "threshold": "[k] JumpReLU threshold",
+    "w_dec": "[k, d] decoder directions (unit norm, for reference)",
+    "b_dec": "[d] SAE decoder bias (not used by the encoder)"
+  }
+}

@@ -1,0 +1,113 @@
+--- before sanity 04:13:21 loadavg: 5.40 7.19 8.39
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### sanity: python3 -B bench/final_runs/sanity_claims.py both --cache cache
+    rc=0  36 s
+--- after sanity 04:13:57 loadavg: 20.92 11.19 9.70
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 26 %
+    gpu processes: 
+--- before chain_sec128_fast 04:13:57 loadavg: 20.92 11.19 9.70
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 42 %
+    gpu processes: 
+### chain_sec128_fast: python3 -B bench/final_runs/chain_c_headline.py --d 4096 --mode gpu-fused --mem-gb 72 --cache cache --warmup --reps 7 --numpy-verify --native-threads 1 --out final_logs/bench/chain_c.jsonl --preset sec128_fast --batches 1,4 --tag idle
+    rc=0  73 s
+--- after chain_sec128_fast 04:15:10 loadavg: 10.67 10.09 9.42
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 36 %
+    gpu processes: 
+--- before chain_sec128_fast_r2 04:15:10 loadavg: 11.02 10.17 9.45
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### chain_sec128_fast_r2: python3 -B bench/final_runs/chain_c_headline.py --d 4096 --mode gpu-fused --mem-gb 72 --cache cache --warmup --reps 7 --numpy-verify --native-threads 1 --out final_logs/bench/chain_c.jsonl --preset sec128_fast --batches 8 --log-blowup 1 --tag idle_rate_half
+    rc=0  44 s
+--- after chain_sec128_fast_r2 04:15:55 loadavg: 8.91 9.73 9.33
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 2 %
+    gpu processes: 
+--- before chain_sec128 04:15:55 loadavg: 8.91 9.73 9.33
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### chain_sec128: python3 -B bench/final_runs/chain_c_headline.py --d 4096 --mode gpu-fused --mem-gb 72 --cache cache --warmup --reps 7 --numpy-verify --native-threads 1 --out final_logs/bench/chain_c.jsonl --preset sec128 --batches 1 --tag idle
+    rc=0  67 s
+--- after chain_sec128 04:17:02 loadavg: 8.57 9.76 9.39
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 18 %
+    gpu processes: 
+--- before chain_demo 04:17:02 loadavg: 8.57 9.76 9.39
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 25 %
+    gpu processes: 
+### chain_demo: python3 -B bench/final_runs/chain_c_headline.py --d 4096 --mode gpu-fused --mem-gb 72 --cache cache --warmup --reps 7 --numpy-verify --native-threads 1 --out final_logs/bench/chain_c.jsonl --preset demo --batches 1,8 --tag idle
+    rc=0  43 s
+--- after chain_demo 04:17:45 loadavg: 7.51 9.37 9.28
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 1 %
+    gpu processes: 
+--- before deferred_gpu 04:17:45 loadavg: 7.51 9.37 9.28
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 1 %
+    gpu processes: 
+### deferred_gpu: OPENBLAS_NUM_THREADS=12 python3 -B bench/final_runs/deferred_headline.py --gpu --n 3072 --threads 12 --reps 5 --out final_logs/bench/deferred_gpu.json
+    rc=0  742 s
+--- after deferred_gpu 04:30:07 loadavg: 13.68 10.75 9.98
+    gpu: NVIDIA A100-SXM4-80GB, 4 MiB, 8 %
+    gpu processes: 
+--- before deferred_cpu 04:30:08 loadavg: 13.68 10.75 9.98
+    gpu: NVIDIA A100-SXM4-80GB, 4 MiB, 0 %
+    gpu processes: 
+### deferred_cpu: OPENBLAS_NUM_THREADS=12 python3 -B bench/final_runs/deferred_headline.py --n 3072 --threads 12 --reps 5 --any-prompts 12 --out final_logs/bench/deferred_cpu.json
+    rc=0  489 s
+--- after deferred_cpu 04:38:17 loadavg: 6.80 8.41 9.11
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+--- before simple_gpu 04:38:18 loadavg: 6.80 8.41 9.11
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### simple_gpu: python3 -B bench/final_runs/simple_probe_headline.py gpu --reps 21 --reps-tokens 50 --out final_logs/bench/simple_probe_gpu.json
+    rc=0  34 s
+--- after simple_gpu 04:38:52 loadavg: 6.82 8.22 9.02
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+--- before simple_cpu 04:38:52 loadavg: 6.82 8.22 9.02
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 12 %
+    gpu processes: 
+### simple_cpu: python3 -B bench/final_runs/simple_probe_headline.py numpy --reps 15 --reps-tokens 50 --out final_logs/bench/simple_probe_pod_cpu.json
+    rc=0  70 s
+--- after simple_cpu 04:40:02 loadavg: 6.42 7.85 8.83
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+--- before linear 04:40:02 loadavg: 6.42 7.85 8.83
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### linear: python3 -B bench/final_runs/linear_headline.py --d 4096 --n 2560 --reps 15 --reps-numpy 5 --out final_logs/bench/linear.json
+    rc=0  18 s
+--- after linear 04:40:20 loadavg: 6.38 7.77 8.79
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+--- before linear_driver 04:40:20 loadavg: 6.38 7.77 8.79
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 9 %
+    gpu processes: 
+### linear_driver: python3 -B bench/bench_sign_params.py linear --n 2560 --d 4096 --batches 1,16 --reps 7 --mem-gib 12 --out final_logs/bench/linear_driver.json
+    rc=0  6 s
+--- after linear_driver 04:40:26 loadavg: 6.25 7.70 8.76
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+--- before sign_sec128_fast 04:40:26 loadavg: 6.25 7.70 8.76
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 9 %
+    gpu processes: 
+### sign_sec128_fast: python3 -B bench/bench_sign_params.py sign --preset sec128_fast --far 1024 --near-sigmas '' --ks-samples 0 --numpy-check 0 --batches 1,64,256,1024 --reps 5 --mem-gib 40 --out final_logs/bench/sign_sec128_fast.json
+    rc=0  253 s
+--- after sign_sec128_fast 04:44:39 loadavg: 5.63 6.69 8.09
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 50 %
+    gpu processes: 
+--- before sign_demo 04:44:39 loadavg: 5.63 6.69 8.09
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### sign_demo: python3 -B bench/bench_sign_params.py sign --preset demo --far 1024 --near-sigmas '' --ks-samples 0 --numpy-check 0 --batches 1,64,256,1024 --reps 5 --mem-gib 40 --out final_logs/bench/sign_demo.json
+    rc=0  67 s
+--- after sign_demo 04:45:46 loadavg: 4.62 6.19 7.82
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 4 %
+    gpu processes: 
+--- before deferred_gpu_rerun 04:49:34 loadavg: 6.59 6.64 7.66
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 0 %
+    gpu processes: 
+### deferred_gpu_rerun: OPENBLAS_NUM_THREADS=12 python3 -B bench/final_runs/deferred_headline.py --gpu --n 3072 --threads 12 --reps 5 --out final_logs/bench_rerun/deferred_gpu_rerun.json
+    rc=0  459 s
+--- after deferred_gpu_rerun 04:57:13 loadavg: 5.59 6.95 7.59
+    gpu: NVIDIA A100-SXM4-80GB, 0 MiB, 8 %
+    gpu processes: 
+ALL STEPS DONE

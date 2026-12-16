@@ -1,0 +1,13 @@
+04:17:46 loading the real activations
+04:19:03 n=3072 key 'mean': keygen 1.57 s (min of 5), public key 10.07 MB, key proof 1.78 MB in 9.32 s (min of 5, gpu)
+04:21:24   mean      gpu    Q=1   T=16   proofs=16  | Bob ct 0.764 ms + proof 179.00 ms per score (301956 B/score) | verify numpy 7694.21 / native_1_thread 120.79 ms/score | phase 2: Alice 584 us, Bob 201 us per decision | 16/16 = plain rule, 16/16 = labels
+04:22:07   mean      gpu    Q=1   T=80   proofs=80  | Bob ct 0.747 ms + proof 180.98 ms per score (301956 B/score) | verify native_1_thread 118.87 ms/score | phase 2: Alice 274 us, Bob 102 us per decision | 80/80 = plain rule, 80/80 = labels
+04:23:00   mean      gpu    Q=16  T=80   proofs=5   | Bob ct 0.286 ms + proof 38.63 ms per score (31795 B/score) | verify numpy 492.72 / native_1_thread 9.68 ms/score | phase 2: Alice 273 us, Bob 103 us per decision | 80/80 = plain rule, 80/80 = labels
+04:23:12 n=3072 key 'any': keygen 1.63 s (min of 1), public key 10.07 MB, key proof 1.78 MB in 9.63 s (min of 1, gpu)
+04:23:46   token     gpu    Q=256 T=256  proofs=1   | Bob ct 0.100 ms + proof 24.37 ms per score (5053 B/score) | verify numpy 30.43 / native_1_thread 1.32 ms/score | phase 2: Alice 214 us, Bob 85 us per decision | 256/256 = plain rule
+04:24:11   token     gpu    Q=256 T=256  proofs=1   | Bob ct 0.118 ms + proof 24.02 ms per score (5053 B/score) | verify numpy 30.37 / native_1_thread 1.40 ms/score | phase 2: Alice 235 us, Bob 85 us per decision | 256/256 = plain rule
+04:24:37   token     gpu    Q=256 T=256  proofs=1   | Bob ct 0.130 ms + proof 24.26 ms per score (5053 B/score) | verify numpy 30.18 / native_1_thread 1.32 ms/score | phase 2: Alice 215 us, Bob 84 us per decision | 256/256 = plain rule
+04:25:02   token     gpu    Q=256 T=256  proofs=1   | Bob ct 0.120 ms + proof 24.05 ms per score (5053 B/score) | verify numpy 30.73 / native_1_thread 1.35 ms/score | phase 2: Alice 215 us, Bob 85 us per decision | 256/256 = plain rule
+04:25:28   token     gpu    Q=256 T=256  proofs=1   | Bob ct 0.117 ms + proof 23.94 ms per score (5053 B/score) | verify numpy 30.33 / native_1_thread 1.58 ms/score | phase 2: Alice 214 us, Bob 84 us per decision | 256/256 = plain rule
+04:30:06   any       gpu    Q=256 T=7994 proofs=32  | Bob ct 0.291 ms + proof 21.95 ms per score (5113 B/score) | verify native_1_thread 1.68 ms/score | phase 2: Alice 21078 us, Bob 7859 us per decision | 80/80 = plain rule, 74/80 = labels
+04:30:07 wrote final_logs/bench/deferred_gpu.json

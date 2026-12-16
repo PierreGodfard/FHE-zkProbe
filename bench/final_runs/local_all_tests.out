@@ -1,0 +1,34 @@
+PASS  tests/test_any_token.py   | ALL ANY-TOKEN TESTS PASSED  (210s, mode default)
+PASS  tests/test_basefold.py   | ALL BASEFOLD TESTS PASSED (825 checks) in 21.7s
+PASS  tests/test_chain_c.py   | total 121.7s
+PASS  tests/test_committed.py   |   [range cheat fake_S] rejected: sumcheck: round 0 sum check failed
+PASS  tests/test_composition.py   | tampering: 21 single-element modifications + Merkle path + swap, all rejected
+PASS  tests/test_core_crosscheck.py   | SUMMARY ./tests/..: 6/6 checks passed
+PASS  tests/test_core.py   | [standard preset d=4096 n=2560] prover 1.645s  verifier(+stub) 1.627s  proof 592 bytes  score 310103
+PASS  tests/test_deferred_e2e.py   | OK (skipped=1)
+PASS  tests/test_deferred_keyproof.py   | OK (skipped=1)
+PASS  tests/test_deferred_proof.py   | OK (skipped=1)
+PASS  tests/test_deferred.py   | OK
+PASS  tests/test_delegate.py   | d=4096 n=1024 m1=8 (R=256 rows, K=32768 cols) t=241: setup Bob 41.56s, Alice's own check 26.06s | prover overh
+PASS  tests/test_end_to_end.py   | test_end_to_end PASSED
+PASS  tests/test_gpu.py   | OK (skipped=5)
+PASS  tests/test_hardening.py   | test_hardening PASSED (16 tests, 1 skipped, 9.6 s)
+PASS  tests/test_lwe_boot.py   | OK (skipped=1)
+PASS  tests/test_meanpool.py   | test_meanpool PASSED (T = 204, d = [3584, 4096])
+PASS  tests/test_native.py   | OK
+PASS  tests/test_params_128.py   | ALL TESTS PASSED
+PASS  tests/test_pbsproof_c.py   | OK: 53 tests, 0 failures, 0 errors, 3 skipped, 100.1s
+PASS  tests/test_pcs_policy.py   | test_pcs_policy PASSED
+PASS  tests/test_pcs.py   | ALL PCS TESTS PASSED in 36.2s
+PASS  tests/test_review_fixes_deferred.py   | OK
+PASS  tests/test_review_fixes_linear.py   | OK
+PASS  tests/test_simple_probe.py   | ok test_review_b6_masked_activations_bind_once
+PASS  tests/test_tfhe_gpu.py   | SKIP: no CuPy / CUDA device
+PASS  tests/test_threshold.py   | ALL TESTS PASSED
+PASS  tests/test_zkproof.py   | OK
+PASS  tests/cuda/test_reference.py   | OK
+PASS  host check arithmetic   | PASS: 56 cases, 226796 field elements
+PASS  host check pcs   | PASS: 4 known SHA-256 vectors and 34 hashlib/Ligero vector cases
+PASS  host check fri   | FRI serial kernels OK
+PASS  host check sumcheck   | Blind-rotation serial kernels OK
+logs: (temporary directory)

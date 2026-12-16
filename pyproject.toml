@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zkprobe"
+version = "0.1.0"
+description = "Research prototype: proofs that a (possibly LWE-encrypted) linear probe was run correctly on a model's activations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+# CUDA kernels and GPU provers (CuPy built for CUDA 12)
+gpu = ["cupy-cuda12x"]
+
+[tool.setuptools.packages.find]
+include = ["zkprobe*"]
+
+[tool.setuptools.package-data]
+# CUDA headers loaded at run time, and the C source of the optional CPU helpers
+"zkprobe.cuda" = ["*.cuh"]
+"zkprobe.native" = ["gl.c", "build.sh"]

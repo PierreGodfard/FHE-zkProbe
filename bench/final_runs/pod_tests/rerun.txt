@@ -1,0 +1,3 @@
+0 15 tests/test_hardening.py test_hardening PASSED (16 tests, 0 skipped, 14.7 s)
+0 27 tests/test_chain_c.py --gpu TestGpu total 26.2s
+0 10 tests/cuda/test_sc_kernels_gpu.py (1024, 3, 8, 8, 1) identical proof verified 835f1d9a79b6c9f532a54efd9b78d82bb6d50cf6b654a02b0f037103247b37a2

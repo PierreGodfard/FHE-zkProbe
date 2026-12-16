@@ -1,0 +1,12 @@
+chain_c sec128_fast d=4096 n=2560 n_s=1024 N=2048 B=1: proved in 1.04 s (first call, includes kernel compilation), proof 330104 bytes, Params(log_blowup=3, queries=121, arity_log=3, final_log=10)
+  ACCEPTED  honest proof, honest output; decrypted bit 1, sign of the plaintext score 1
+  REJECTED  same proof, body of the output ciphertext + 1  ->  VerificationError: chain: rejected at stage 'main'
+  REJECTED  same proof, first mask coordinate of the output ciphertext + 1  ->  VerificationError: chain: rejected at stage 'main'
+  ACCEPTED  honest proof again, after the two refusals
+deferred n=3072 d=3584: BobSession without a key proof  ->  VerificationError: key proof: wrong proof type
+deferred n=3072, key proof of 1783220 bytes verified by BobSession in 1.28 s (native)
+  one proof of 16 scores: 1 proof(s), 508724 bytes of proof, 25608 bytes per ciphertext
+  REJECTED  same proof, mask coordinate a[0,0] of the first ciphertext + 1  ->  VerificationError: deferred proof: round 0 sum check failed
+  REJECTED  same proof, body coordinate b[0,0] of the first ciphertext + 1  ->  VerificationError: deferred proof: round 0 sum check failed
+  ACCEPTED  honest submission; 16 / 16 decisions equal the plaintext integer rule
+SANITY OK

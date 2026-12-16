@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Built C helpers and host-test binaries
+*.so
+*.o
+tests/cuda/host_*/
+
+# Large or regenerated data (scripts/extract_activations.py)
+data/activations/acts.npz
+
+# Local scratch: key caches and run logs of the bench scripts
+cache/
+final_logs/
+*.log.tmp
+
+# Editors / tools
+.claude/
+.idea/
+.vscode/

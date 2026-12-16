@@ -1,0 +1,288 @@
+{
+ "preset": "demo",
+ "machine": {
+  "gpu": "?",
+  "cupy": "14.2.0",
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "loadavg": [],
+  "cpu_quota": "?",
+  "device_mem_total": 85094825984,
+  "time_utc": "2026-12-16 04:44:40"
+ },
+ "score_max": 66584576,
+ "params": {
+  "n": 1024,
+  "delta_log2": 30,
+  "n_s": 512,
+  "N": 1024,
+  "bsk_base_log2": 8,
+  "bsk_levels": 8,
+  "sigma_bsk": 274877906944.0,
+  "ks_base_log2": 8,
+  "ks_levels": 8,
+  "sigma_ks": 68719476736.0,
+  "out_scale_div": 8,
+  "center_rounding": true
+ },
+ "mem_cap_gib": 40.0,
+ "input_noise_std": 26214.4,
+ "keys": {
+  "keygen_numpy_s": 4.800542599987239,
+  "upload_s": 0.3608932592906058,
+  "bsk_ordering": "bit-reversal permutation",
+  "bsk_bytes": 134217728,
+  "ksk_bytes_field_elements": 33619968,
+  "ksk_bytes_in_memory": 67239936,
+  "ksk_rows": 8192,
+  "small_key_hamming_weight": 246,
+  "gpu_pool_after_upload_bytes": 268722176
+ },
+ "model": {
+  "sigma_round_units": 4.536885862938733,
+  "sigma_ks_noise": 459653725800639.56,
+  "sigma_ks_units": 0.051031814985742614,
+  "sigma_in_units": 3.754394129792786e-10,
+  "sigma_total_units": 4.537172861978489,
+  "sigma_total_fraction_of_score_max": 0.0044311033250780405,
+  "kappa": 129,
+  "rho": 0.9999389650765664,
+  "bands_fraction_of_score_max": {
+   "2^-20": 0.02333214159071343,
+   "2^-40": 0.03299663107679628,
+   "2^-64": 0.04173780372598824,
+   "2^-128": 0.05902616809295886
+  },
+  "sigma_br": 5.8835676902481864e+16,
+  "out_margin_sigmas": 39.19123786913644,
+  "log2_br_failure": -1114.5741860549524
+ },
+ "far": {
+  "count": 1024,
+  "excluded_band_sigmas": 8.0,
+  "excluded_band_fraction_of_score_max": 0.0354488252654789,
+  "wrong_bits": 0,
+  "bit_differs_from_switched_phase": 0,
+  "seconds": 3.6423064288683236
+ },
+ "near": [],
+ "near_wrap_chain": [
+  {
+   "offset_sigmas_nominal": 0.0,
+   "count": 0,
+   "wrong_bits": 0,
+   "model_rate_one_sided": 0.5
+  },
+  {
+   "offset_sigmas_nominal": 1.0,
+   "count": 64,
+   "wrong_bits": 6,
+   "mean_dev_noiseless_units": -1.203125,
+   "std_dev_noiseless_units": 4.158891836535253,
+   "model_rate_one_sided": 0.15865525393145707
+  },
+  {
+   "offset_sigmas_nominal": 2.0,
+   "count": 64,
+   "wrong_bits": 2,
+   "mean_dev_noiseless_units": -0.640625,
+   "std_dev_noiseless_units": 4.833446143346538,
+   "model_rate_one_sided": 0.02275013194817922
+  },
+  {
+   "offset_sigmas_nominal": 4.0,
+   "count": 64,
+   "wrong_bits": 0,
+   "mean_dev_noiseless_units": -0.06249999999996092,
+   "std_dev_noiseless_units": 4.00215967411451,
+   "model_rate_one_sided": 3.1671241833119965e-05
+  },
+  {
+   "offset_sigmas_nominal": 8.0,
+   "count": 64,
+   "wrong_bits": 0,
+   "mean_dev_noiseless_units": -0.23437499999996625,
+   "std_dev_noiseless_units": 3.3262344570640905,
+   "model_rate_one_sided": 6.220960574271819e-16
+  }
+ ],
+ "kappa": 129,
+ "circle_fraction_used": 0.9999389650765664,
+ "noise_groups": [
+  {
+   "samples": 1024,
+   "mean_units": 0.0008848961388544518,
+   "std_units": 4.47176829092436,
+   "mean_units_noiseless_centre": 0.0008848961256068266,
+   "std_units_noiseless_centre": 4.471768290945069
+  }
+ ],
+ "noise": {
+  "samples": 1024,
+  "sigma_total_units_measured": 4.47176829092436,
+  "mean_units": 0.0008848961388544518,
+  "sigma_units_from_noiseless_centre": 4.471768290945069,
+  "mean_units_from_noiseless_centre": 0.0008848961256068266,
+  "max_abs_units_from_noiseless_centre": 16.00933689286694,
+  "output_residual": "signed, centred, from the expected phase +-p/8 of the switched bit",
+  "max_abs_units": 16.00933689329395,
+  "sigma_total_units_model": 4.537172861978489,
+  "sigma_br_measured": 6.10144262532413e+16,
+  "sigma_br_model": 5.8835676902481864e+16,
+  "max_abs_br": 1.9780790688572854e+17,
+  "out_value": 2.305843008676823e+18,
+  "max_abs_br_over_out_value": 0.0857855049721004
+ },
+ "numpy_identity": {
+  "count": 0,
+  "identical": 0
+ },
+ "batches": [
+  {
+   "batch": 1,
+   "gpu_util_percent_before": 0,
+   "other_processes_mib": 0,
+   "times_s": [
+    0.7291133077815175,
+    0.7401202088221908,
+    0.7409043409861624,
+    0.7388780391775072,
+    0.7353344401344657
+   ],
+   "mean_s": 0.7368700673803688,
+   "min_s": 0.7291133077815175,
+   "max_s": 0.7409043409861624,
+   "ms_per_bootstrap": 736.8700673803687,
+   "bootstraps_per_s": 1.3570913574425392,
+   "pool_total_bytes": 268574720,
+   "keys_bytes_on_gpu": 201474048,
+   "bits_ok": true,
+   "profiled_total_s": 0.7692301026545465,
+   "steps_1_3_s": 0.01951203914359212,
+   "profile": {
+    "steps 1-3 (scale, key switch, mod switch)": 0.019485468976199627,
+    "rotate+diff": 0.21303875977173448,
+    "decompose": 0.23196684382855892,
+    "forward NTT": 0.07982613984495401,
+    "key products": 0.03813881007954478,
+    "row sum": 0.09231117367744446,
+    "inverse NTT+add": 0.09409159468486905
+   },
+   "loadavg": [
+    "5.42",
+    "6.55",
+    "8.01"
+   ]
+  },
+  {
+   "batch": 64,
+   "gpu_util_percent_before": 0,
+   "other_processes_mib": 0,
+   "times_s": [
+    0.7688193870708346,
+    0.7698462880216539,
+    0.761128616053611,
+    0.7698877467773855,
+    0.7656687288545072
+   ],
+   "mean_s": 0.7670701533555985,
+   "min_s": 0.761128616053611,
+   "max_s": 0.7698877467773855,
+   "ms_per_bootstrap": 11.985471146181226,
+   "bootstraps_per_s": 83.4343504567709,
+   "pool_total_bytes": 352460800,
+   "keys_bytes_on_gpu": 201474048,
+   "bits_ok": true,
+   "profiled_total_s": 0.0,
+   "steps_1_3_s": 0.04034935403615236,
+   "profile": {},
+   "loadavg": [
+    "5.47",
+    "6.54",
+    "8.00"
+   ]
+  },
+  {
+   "batch": 256,
+   "gpu_util_percent_before": 0,
+   "other_processes_mib": 0,
+   "times_s": [
+    0.9724189070984721,
+    0.9674435211345553,
+    0.9679392222315073,
+    0.9687625779770315,
+    0.968491846229881
+   ],
+   "mean_s": 0.9690112149342894,
+   "min_s": 0.9674435211345553,
+   "max_s": 0.9724189070984721,
+   "ms_per_bootstrap": 3.785200058337068,
+   "bootstraps_per_s": 264.18682885662975,
+   "pool_total_bytes": 797057024,
+   "keys_bytes_on_gpu": 201474048,
+   "bits_ok": true,
+   "profiled_total_s": 1.3007928738370538,
+   "steps_1_3_s": 0.13423589803278446,
+   "profile": {
+    "steps 1-3 (scale, key switch, mod switch)": 0.13379038590937853,
+    "rotate+diff": 0.20990409096702933,
+    "decompose": 0.2257754006423056,
+    "forward NTT": 0.29450769210234284,
+    "key products": 0.14741443609818816,
+    "row sum": 0.1847055098041892,
+    "inverse NTT+add": 0.09582311427220702
+   },
+   "loadavg": [
+    "5.24",
+    "6.46",
+    "7.95"
+   ]
+  },
+  {
+   "batch": 1024,
+   "gpu_util_percent_before": 0,
+   "other_processes_mib": 0,
+   "times_s": [
+    3.5633413991890848,
+    3.5665170629508793,
+    3.563607170712203,
+    3.5616058567538857,
+    3.5589731791988015
+   ],
+   "mean_s": 3.5628089337609707,
+   "min_s": 3.5589731791988015,
+   "max_s": 3.5665170629508793,
+   "ms_per_bootstrap": 3.479305599375948,
+   "bootstraps_per_s": 287.41367248089995,
+   "pool_total_bytes": 2416058368,
+   "keys_bytes_on_gpu": 201474048,
+   "bits_ok": true,
+   "profiled_total_s": 3.7468855842016637,
+   "steps_1_3_s": 0.47837971709668636,
+   "profile": {
+    "steps 1-3 (scale, key switch, mod switch)": 0.4792736880481243,
+    "rotate+diff": 0.2200522292405367,
+    "decompose": 0.6582529000006616,
+    "forward NTT": 1.0539603224024177,
+    "key products": 0.49352402007207274,
+    "row sum": 0.6702690203674138,
+    "inverse NTT+add": 0.13479259004816413
+   },
+   "loadavg": [
+    "4.62",
+    "6.19",
+    "7.82"
+   ]
+  }
+ ],
+ "machine_end": {
+  "gpu": "?",
+  "cupy": "14.2.0",
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "loadavg": [],
+  "cpu_quota": "?",
+  "device_mem_total": 85094825984,
+  "time_utc": "2026-12-16 04:45:46"
+ }
+}

@@ -1,0 +1,16 @@
+04:40:27 preset sec128_fast {'n': 2560, 'delta_log2': 30, 'n_s': 1024, 'N': 2048, 'bsk_base_log2': 16, 'bsk_levels': 4, 'sigma_bsk': 4194304.0, 'ks_base_log2': 4, 'ks_levels': 16, 'sigma_ks': 4398046511104.0, 'out_scale_div': 8, 'center_rounding': True}
+04:40:43 keygen 14.4 s, upload 1.3 s, BSK 268 MB, KSK 336 MB (field elements), ordering: bit-reversal permutation
+04:40:43 model: rounding 6.37, key switch 0.92, input 0.000 -> total 6.44 units of p/(2N); blind rotation output noise 2^48.2
+04:40:52 far sample: 1024 scores with |s + 1/2| >= 2.514% of score_max (and as far from +-score_max): 0 wrong bits, 0 outputs not matching the switched phase (8.7 s)
+04:42:52 near wrap (chain digits): 0.0 sigma inside: 0 / 0 wrong (model one-sided 0.5000)
+04:42:52 near wrap (chain digits): 1.0 sigma inside: 5 / 64 wrong (model one-sided 0.1587)
+04:42:52 near wrap (chain digits): 2.0 sigma inside: 3 / 64 wrong (model one-sided 0.0228)
+04:42:52 near wrap (chain digits): 4.0 sigma inside: 0 / 64 wrong (model one-sided 0.0000)
+04:42:52 near wrap (chain digits): 8.0 sigma inside: 0 / 64 wrong (model one-sided 0.0000)
+04:42:52 measured total noise of the switched phase: 6.364 units (model 6.436), mean 0.320, max 22.7; blind-rotation output noise 2^48.21 (model 2^48.21), max |noise| / (p/8) = 0.0005
+04:42:52 GPU output bit-identical to numpy on 0 / 0 ciphertexts
+04:43:04 batch     1: mean 1.486 s (min 1.479, max 1.496) = 1486.13 ms each, 0.7 per s, pool 0.88 GiB, steps 1-3 0.096 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:43:16 batch    64: mean 1.586 s (min 1.568, max 1.599) = 24.78 ms each, 40.4 per s, pool 1.02 GiB, steps 1-3 0.146 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:43:34 batch   256: mean 2.191 s (min 2.187, max 2.195) = 8.56 ms each, 116.9 per s, pool 1.46 GiB, steps 1-3 0.367 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:44:38 batch  1024: mean 8.682 s (min 8.642, max 8.730) = 8.48 ms each, 117.9 per s, pool 3.23 GiB, steps 1-3 1.401 s, bits ok True, other GPU load before: 0% / 0 MiB
+04:44:38 wrote final_logs/bench/sign_sec128_fast.json

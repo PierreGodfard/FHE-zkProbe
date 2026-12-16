@@ -1,0 +1,44 @@
+{
+ "machine": {
+  "gpu": "?",
+  "cupy": "14.2.0",
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "loadavg": [],
+  "cpu_quota": "?",
+  "device_mem_total": 85094825984,
+  "time_utc": "2026-12-16 04:40:22"
+ },
+ "d": 4096,
+ "reps": 7,
+ "rows": [
+  {
+   "d": 4096,
+   "n": 2560,
+   "vectors": 1,
+   "eval_mean_s": 0.001752003894320556,
+   "eval_min_s": 0.0017064260318875313,
+   "prove_mean_s": 0.010129484813660383,
+   "prove_min_s": 0.009813342709094286,
+   "verify_gpu_mean_s": 0.015683163423091173,
+   "verify_gpu_min_s": 0.015492851380258799,
+   "proof_bytes": 592,
+   "eval_matches_numpy": true,
+   "A_bytes": 83886080
+  },
+  {
+   "d": 4096,
+   "n": 2560,
+   "vectors": 16,
+   "eval_mean_s": 0.027333594925169433,
+   "eval_min_s": 0.027056362945586443,
+   "prove_mean_s": 0.15731274695800884,
+   "prove_min_s": 0.15682012122124434,
+   "verify_gpu_mean_s": 0.24782185362918036,
+   "verify_gpu_min_s": 0.2450413410551846,
+   "proof_bytes": 592,
+   "eval_matches_numpy": true,
+   "A_bytes": 83886080
+  }
+ ]
+}

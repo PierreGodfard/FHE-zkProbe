@@ -1,0 +1,10 @@
+04:30:08 loading the real activations
+04:31:21 n=3072 key 'mean': keygen 1.40 s (min of 5), public key 10.07 MB, key proof 1.78 MB in 12.30 s (min of 5, native)
+04:31:46   Bob's key check, numpy: 4.82 s (min of 5)
+04:31:52   Bob's key check, native_1_thread: 1.30 s (min of 5)
+04:32:40   mean      native Q=1   T=80   proofs=80  | Bob ct 24.252 ms + proof 244.42 ms per score (301956 B/score) | verify native_1_thread 118.00 ms/score | phase 2: Alice 276 us, Bob 103 us per decision | 80/80 = plain rule, 80/80 = labels
+04:32:54   mean      native Q=16  T=80   proofs=5   | Bob ct 3.016 ms + proof 104.46 ms per score (31795 B/score) | verify native_1_thread 9.53 ms/score | phase 2: Alice 280 us, Bob 104 us per decision | 80/80 = plain rule, 80/80 = labels
+04:33:09 n=3072 key 'any': keygen 1.40 s (min of 1), public key 10.07 MB, key proof 1.78 MB in 12.86 s (min of 1, native)
+04:33:53   token     native Q=256 T=256  proofs=1   | Bob ct 1.086 ms + proof 137.32 ms per score (5053 B/score) | verify native_1_thread 1.40 ms/score | phase 2: Alice 211 us, Bob 83 us per decision | 256/256 = plain rule
+04:38:17   any       native Q=256 T=1421 proofs=6   | Bob ct 1.010 ms + proof 148.91 ms per score (5461 B/score) | verify numpy 17.29 / native_1_thread 1.69 ms/score | phase 2: Alice 23301 us, Bob 9196 us per decision | 12/12 = plain rule, 12/12 = labels
+04:38:17 wrote final_logs/bench/deferred_cpu.json

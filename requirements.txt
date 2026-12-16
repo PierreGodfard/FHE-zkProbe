@@ -1,0 +1,9 @@
+# Core (CPU): everything in zkprobe/, tests/ and examples/ runs with numpy alone.
+numpy
+# Optional, GPU provers and kernels (CUDA 12):
+#   cupy-cuda12x
+# Optional, only for scripts/extract_activations.py (regenerates data/activations/acts.npz on a GPU):
+#   torch
+#   transformers
+# Optional, only for scripts/estimate_lwe.py: the lattice estimator
+#   (https://github.com/malb/lattice-estimator, run under Sage)

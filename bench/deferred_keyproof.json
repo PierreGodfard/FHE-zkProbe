@@ -1,0 +1,1919 @@
+{
+ "what": "zkprobe/deferred/keyproof.py: Alice's one-time proof of key well-formedness; produced by tests/test_deferred_keyproof.py --bench; every prover and verifier run in its own process",
+ "pod": {
+  "date": "2026-12-15 22:28:08 UTC",
+  "machine": "4688beb785b8",
+  "cpu": "AMD EPYC 7742 64-Core Processor",
+  "cpu_threads": 128,
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "error_bits": 6
+  },
+  "runs": [
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 67776,
+     "n_misc": 100663,
+     "nm": 787,
+     "nlr": 68563,
+     "nl": 131072,
+     "kh": 17,
+     "k": 24,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8775991,
+    "table_entries": 16777216,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 1.9413742769975215,
+    "prover_s": {
+     "witness": 1.0648346689995378,
+     "statement": 0.008175826980732381,
+     "commit": 68.72308991500176,
+     "public_coeffs": 2.775298521039076,
+     "sumcheck": 14.327028056955896,
+     "self_check": 0.04501508502289653,
+     "openings": 2.5865765489870682,
+     "total": 89.56898004200775
+    },
+    "prover_reps": 2,
+    "proof_bytes": 2315284,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1536,
+     "scalars": 48,
+     "opening_table": 2197680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1174.69921875,
+    "peak_rss_mb": 3039.79296875,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16974848,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 182.01869378203992,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.004730470012873411,
+       "expand_masks": 0.8667193369474262,
+       "statement": 0.008783511933870614,
+       "public_coeffs": 3.0118601239519194,
+       "sumcheck_checks": 0.04437400703318417,
+       "openings": 0.37352247000671923,
+       "total": 4.3110283829737455
+      },
+      "peak_rss_mb": 1000.203125,
+      "rejected_malformed": true,
+      "process_wall_s": 21.548889868077822
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005708739045076072,
+       "expand_masks": 0.8623863420216367,
+       "statement": 0.008622445981018245,
+       "public_coeffs": 0.10028928599786013,
+       "sumcheck_checks": 0.04449312295764685,
+       "openings": 0.37894278101157397,
+       "total": 1.4016493110684678
+      },
+      "peak_rss_mb": 1000.390625,
+      "rejected_malformed": true,
+      "process_wall_s": 6.859995160950348
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.007303991005755961,
+       "expand_masks": 0.8768641849746928,
+       "statement": 0.008604070986621082,
+       "public_coeffs": 0.05108659400139004,
+       "sumcheck_checks": 0.043819401995278895,
+       "openings": 0.38351177400909364,
+       "total": 1.37241065595299
+      },
+      "peak_rss_mb": 1000.4765625,
+      "rejected_malformed": true,
+      "process_wall_s": 6.703063342021778
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 67776,
+     "n_misc": 100663,
+     "nm": 787,
+     "nlr": 68563,
+     "nl": 131072,
+     "kh": 17,
+     "k": 24,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8775991,
+    "table_entries": 16777216,
+    "backend": "native",
+    "threads": 16,
+    "keygen_s": 1.9463818130316213,
+    "prover_s": {
+     "witness": 1.0666048029670492,
+     "statement": 0.009104451048187912,
+     "commit": 8.104799768072553,
+     "public_coeffs": 0.04644656600430608,
+     "sumcheck": 5.982673687045462,
+     "self_check": 0.049814866040833294,
+     "openings": 2.6203058370156214,
+     "total": 18.083882175036706
+    },
+    "prover_reps": 2,
+    "proof_bytes": 2315284,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1536,
+     "scalars": 48,
+     "opening_table": 2197680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1175.21484375,
+    "peak_rss_mb": 3056.75390625,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16974848,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 39.75714268197771,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006693721050396562,
+       "expand_masks": 0.9055736940354109,
+       "statement": 0.008820262039080262,
+       "public_coeffs": 3.0419278839835897,
+       "sumcheck_checks": 0.04517823492642492,
+       "openings": 0.3727635679533705,
+       "total": 4.381948166992515
+      },
+      "peak_rss_mb": 998.796875,
+      "rejected_malformed": true,
+      "process_wall_s": 21.8033257588977
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.004305241978727281,
+       "expand_masks": 0.8928761940915138,
+       "statement": 0.008664845954626799,
+       "public_coeffs": 0.11284163093660027,
+       "sumcheck_checks": 0.044178565964102745,
+       "openings": 0.38455586798954755,
+       "total": 1.448371049016714
+      },
+      "peak_rss_mb": 992.24609375,
+      "rejected_malformed": true,
+      "process_wall_s": 7.011835944023915
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.0045065239537507296,
+       "expand_masks": 0.8803045330569148,
+       "statement": 0.008998460019938648,
+       "public_coeffs": 0.05033583706244826,
+       "sumcheck_checks": 0.04444610408972949,
+       "openings": 0.390347464941442,
+       "total": 1.3801609450019896
+      },
+      "peak_rss_mb": 1000.5390625,
+      "rejected_malformed": true,
+      "process_wall_s": 6.749317863024771
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 67776,
+     "n_misc": 100663,
+     "nm": 787,
+     "nlr": 68563,
+     "nl": 131072,
+     "kh": 17,
+     "k": 24,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8775991,
+    "table_entries": 16777216,
+    "backend": "gpu",
+    "threads": 16,
+    "keygen_s": 2.012772019021213,
+    "prover_s": {
+     "witness": 0.9965700709726661,
+     "statement": 0.00829643604811281,
+     "commit": 2.208525472902693,
+     "public_coeffs": 0.15142782893963158,
+     "sumcheck": 0.8847785049583763,
+     "self_check": 0.04484252794645727,
+     "openings": 2.6772286019986495,
+     "total": 7.009506297996268
+    },
+    "prover_reps": 2,
+    "proof_bytes": 2315284,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1536,
+     "scalars": 48,
+     "opening_table": 2197680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1176.6875,
+    "peak_rss_mb": 2958.37109375,
+    "gpu": {
+     "pool_total_bytes": 2592354816,
+     "pool_limit_bytes": 21474836480
+    },
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16974848,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 18.25135966297239,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006235369015485048,
+       "expand_masks": 0.8748478640336543,
+       "statement": 0.00897923402953893,
+       "public_coeffs": 3.0116812150226906,
+       "sumcheck_checks": 0.044963037013076246,
+       "openings": 0.38570174598135054,
+       "total": 4.333445023978129
+      },
+      "peak_rss_mb": 997.8046875,
+      "rejected_malformed": true,
+      "process_wall_s": 21.61402881599497
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00445871299598366,
+       "expand_masks": 0.8728491450892761,
+       "statement": 0.008615231956355274,
+       "public_coeffs": 0.10377206595148891,
+       "sumcheck_checks": 0.04441223992034793,
+       "openings": 0.38176800997462124,
+       "total": 1.4169014859944582
+      },
+      "peak_rss_mb": 1000.3828125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.9951861429726705
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.004359906073659658,
+       "expand_masks": 0.8951714469585568,
+       "statement": 0.009289372945204377,
+       "public_coeffs": 0.051366645959205925,
+       "sumcheck_checks": 0.04716884798835963,
+       "openings": 0.4124247489962727,
+       "total": 1.4210965470410883
+      },
+      "peak_rss_mb": 1000.46484375,
+      "rejected_malformed": true,
+      "process_wall_s": 6.8499256239738315
+     },
+     {
+      "backend": "gpu",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.004795302054844797,
+       "expand_masks": 0.8665634400676936,
+       "statement": 0.008785155019722879,
+       "public_coeffs": 0.1561711630783975,
+       "sumcheck_checks": 0.04453342000488192,
+       "openings": 0.37495023396331817,
+       "total": 1.4568540710024536
+      },
+      "peak_rss_mb": 1453.6015625,
+      "rejected_malformed": true,
+      "process_wall_s": 8.812465994968079
+     }
+    ]
+   },
+   {
+    "d": 3584,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 9760,
+    "layout": {
+     "d": 3584,
+     "n": 3072,
+     "m": 6144,
+     "rows": 9760,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 64704,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 65435,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8375607,
+    "table_entries": 8388608,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 1.8404241650132462,
+    "prover_s": {
+     "witness": 0.8579778240527958,
+     "statement": 0.007851902046240866,
+     "commit": 32.53366310801357,
+     "public_coeffs": 1.6310641940217465,
+     "sumcheck": 12.71746801910922,
+     "self_check": 0.03654328500851989,
+     "openings": 1.254843815928325,
+     "total": 49.05963795399293
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10072352,
+    "peak_rss_mb_after_keygen": 1125.3828125,
+    "peak_rss_mb": 2377.42578125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 14877696,
+     "score_max": 58720256,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 101.09458352997899,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00625051895622164,
+       "expand_masks": 0.8297960381023586,
+       "statement": 0.008445009007118642,
+       "public_coeffs": 2.964175336062908,
+       "sumcheck_checks": 0.03619778901338577,
+       "openings": 0.19158076401799917,
+       "total": 4.037585902027786
+      },
+      "peak_rss_mb": 943.453125,
+      "rejected_malformed": true,
+      "process_wall_s": 20.43206000898499
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005599921918474138,
+       "expand_masks": 0.8296531669329852,
+       "statement": 0.008265607990324497,
+       "public_coeffs": 0.09453564300201833,
+       "sumcheck_checks": 0.03571491199545562,
+       "openings": 0.19290822697803378,
+       "total": 1.1680171929765493
+      },
+      "peak_rss_mb": 949.28125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.02678332105279
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.006801304989494383,
+       "expand_masks": 0.8320300140185282,
+       "statement": 0.00817061704583466,
+       "public_coeffs": 0.047596541000530124,
+       "sumcheck_checks": 0.03542206506244838,
+       "openings": 0.1897091680439189,
+       "total": 1.1209964270237833
+      },
+      "peak_rss_mb": 944.171875,
+      "rejected_malformed": true,
+      "process_wall_s": 5.83893732400611
+     }
+    ]
+   },
+   {
+    "d": 3584,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 9760,
+    "layout": {
+     "d": 3584,
+     "n": 3072,
+     "m": 6144,
+     "rows": 9760,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 64704,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 65435,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8375607,
+    "table_entries": 8388608,
+    "backend": "native",
+    "threads": 16,
+    "keygen_s": 1.8563411630457267,
+    "prover_s": {
+     "witness": 0.9928624749882147,
+     "statement": 0.009286426939070225,
+     "commit": 3.8779599140398204,
+     "public_coeffs": 0.047075821086764336,
+     "sumcheck": 5.411756171961315,
+     "self_check": 0.03720426093786955,
+     "openings": 1.3900115649448708,
+     "total": 11.885587999946438
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10072352,
+    "peak_rss_mb_after_keygen": 1126.1953125,
+    "peak_rss_mb": 2328.17578125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 14877696,
+     "score_max": 58720256,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 26.251997816958465,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005708729033358395,
+       "expand_masks": 0.8300169790163636,
+       "statement": 0.008265738026238978,
+       "public_coeffs": 2.969483774038963,
+       "sumcheck_checks": 0.03621784702409059,
+       "openings": 0.19508353096898645,
+       "total": 4.046001054113731
+      },
+      "peak_rss_mb": 943.45703125,
+      "rejected_malformed": true,
+      "process_wall_s": 20.5664574339753
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005611883942037821,
+       "expand_masks": 0.8225069169420749,
+       "statement": 0.008448334992863238,
+       "public_coeffs": 0.09350682806689292,
+       "sumcheck_checks": 0.03590045403689146,
+       "openings": 0.18960361694917083,
+       "total": 1.1568073109956458
+      },
+      "peak_rss_mb": 949.26953125,
+      "rejected_malformed": true,
+      "process_wall_s": 5.97510715702083
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.0065290279453620315,
+       "expand_masks": 0.824088271940127,
+       "statement": 0.008152522961609066,
+       "public_coeffs": 0.045862645958550274,
+       "sumcheck_checks": 0.03521292796358466,
+       "openings": 0.18857800809200853,
+       "total": 1.1096692209830508
+      },
+      "peak_rss_mb": 944.3125,
+      "rejected_malformed": true,
+      "process_wall_s": 5.7836853039916605
+     }
+    ]
+   },
+   {
+    "d": 3584,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 9760,
+    "layout": {
+     "d": 3584,
+     "n": 3072,
+     "m": 6144,
+     "rows": 9760,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 64704,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 65435,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8375607,
+    "table_entries": 8388608,
+    "backend": "gpu",
+    "threads": 16,
+    "keygen_s": 1.9331342179793864,
+    "prover_s": {
+     "witness": 0.9594852559966967,
+     "statement": 0.007785064983181655,
+     "commit": 1.0997478159843013,
+     "public_coeffs": 0.13507523306179792,
+     "sumcheck": 0.6909277479862794,
+     "self_check": 0.03549295000266284,
+     "openings": 1.2625545389018953,
+     "total": 4.223881553043611
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10072352,
+    "peak_rss_mb_after_keygen": 1127.421875,
+    "peak_rss_mb": 2412.10546875,
+    "gpu": {
+     "pool_total_bytes": 1307324928,
+     "pool_limit_bytes": 21474836480
+    },
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 14877696,
+     "score_max": 58720256,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 12.321038076072,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006317185005173087,
+       "expand_masks": 0.8258237800328061,
+       "statement": 0.008260677917860448,
+       "public_coeffs": 2.9563492039451376,
+       "sumcheck_checks": 0.03606644901446998,
+       "openings": 0.18987313890829682,
+       "total": 4.0238911670167
+      },
+      "peak_rss_mb": 948.046875,
+      "rejected_malformed": true,
+      "process_wall_s": 20.428381768986583
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005651119048707187,
+       "expand_masks": 0.8240894440095872,
+       "statement": 0.009691818035207689,
+       "public_coeffs": 0.10348364699166268,
+       "sumcheck_checks": 0.03551954997237772,
+       "openings": 0.18770440795924515,
+       "total": 1.167232190957293
+      },
+      "peak_rss_mb": 945.30078125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.08466444700025
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.006890184013172984,
+       "expand_masks": 0.8254350109491497,
+       "statement": 0.008182469988241792,
+       "public_coeffs": 0.048950655036605895,
+       "sumcheck_checks": 0.035273220972158015,
+       "openings": 0.19018307700753212,
+       "total": 1.1164877889677882
+      },
+      "peak_rss_mb": 943.609375,
+      "rejected_malformed": true,
+      "process_wall_s": 5.793834612937644
+     },
+     {
+      "backend": "gpu",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.003999460954219103,
+       "expand_masks": 0.8225786529947072,
+       "statement": 0.008281377027742565,
+       "public_coeffs": 0.14826872595585883,
+       "sumcheck_checks": 0.03546927496790886,
+       "openings": 0.19201294495724142,
+       "total": 1.211618843022734
+      },
+      "peak_rss_mb": 1407.0625,
+      "rejected_malformed": true,
+      "process_wall_s": 7.6811661690007895
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 2560,
+    "m": 5120,
+    "error_bits": 6,
+    "rows": 9248,
+    "layout": {
+     "d": 4096,
+     "n": 2560,
+     "m": 5120,
+     "rows": 9248,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 60608,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 61339,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7851319,
+    "table_entries": 8388608,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 1.4651849420042709,
+    "prover_s": {
+     "witness": 0.6312631930923089,
+     "statement": 0.007425180985592306,
+     "commit": 32.414150269003585,
+     "public_coeffs": 1.4192360430024564,
+     "sumcheck": 12.031750313006341,
+     "self_check": 0.034703138982877135,
+     "openings": 1.1386735900305212,
+     "total": 47.70079907902982
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 9543968,
+    "peak_rss_mb_after_keygen": 931.86328125,
+    "peak_rss_mb": 2283.95703125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16942080,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 97.76690689695533,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.004396795993670821,
+       "expand_masks": 0.6519622689811513,
+       "statement": 0.008216334041208029,
+       "public_coeffs": 2.39070999994874,
+       "sumcheck_checks": 0.03553011000622064,
+       "openings": 0.19366065703798085,
+       "total": 3.2855101209133863
+      },
+      "peak_rss_mb": 791.92578125,
+      "rejected_malformed": true,
+      "process_wall_s": 16.509041998069733
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00418610405176878,
+       "expand_masks": 0.6499925750540569,
+       "statement": 0.008270857972092927,
+       "public_coeffs": 0.08460547204595059,
+       "sumcheck_checks": 0.03520717704668641,
+       "openings": 0.18919208506122231,
+       "total": 0.9724807830061764
+      },
+      "peak_rss_mb": 791.984375,
+      "rejected_malformed": true,
+      "process_wall_s": 5.059777923976071
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.005538916913792491,
+       "expand_masks": 0.6600240699481219,
+       "statement": 0.008217807044275105,
+       "public_coeffs": 0.04497906693723053,
+       "sumcheck_checks": 0.03815464791841805,
+       "openings": 0.19151857600081712,
+       "total": 0.9496189859928563
+      },
+      "peak_rss_mb": 792.0703125,
+      "rejected_malformed": true,
+      "process_wall_s": 4.872111537959427
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 2560,
+    "m": 5120,
+    "error_bits": 6,
+    "rows": 9248,
+    "layout": {
+     "d": 4096,
+     "n": 2560,
+     "m": 5120,
+     "rows": 9248,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 60608,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 61339,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7851319,
+    "table_entries": 8388608,
+    "backend": "native",
+    "threads": 16,
+    "keygen_s": 1.457156174001284,
+    "prover_s": {
+     "witness": 0.8773256419226527,
+     "statement": 0.008755738963373005,
+     "commit": 3.789057457004674,
+     "public_coeffs": 0.04265297600068152,
+     "sumcheck": 5.599309443961829,
+     "self_check": 0.03966186195611954,
+     "openings": 1.5089831340592355,
+     "total": 11.973540353006683
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 9543968,
+    "peak_rss_mb_after_keygen": 931.8828125,
+    "peak_rss_mb": 2198.76953125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16942080,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 26.204727937001735,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00441980897448957,
+       "expand_masks": 0.6533572900807485,
+       "statement": 0.007817166042514145,
+       "public_coeffs": 2.3649581719655544,
+       "sumcheck_checks": 0.035171027993783355,
+       "openings": 0.19258890999481082,
+       "total": 3.2593262220034376
+      },
+      "peak_rss_mb": 794.03125,
+      "rejected_malformed": true,
+      "process_wall_s": 16.425644071074203
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.004035167978145182,
+       "expand_masks": 0.6506456270581111,
+       "statement": 0.008166839950717986,
+       "public_coeffs": 0.08396053605247289,
+       "sumcheck_checks": 0.03594974800944328,
+       "openings": 0.1889769360423088,
+       "total": 0.9728105890098959
+      },
+      "peak_rss_mb": 796.63671875,
+      "rejected_malformed": true,
+      "process_wall_s": 5.086183975101449
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.005092406994663179,
+       "expand_masks": 0.6550155009608716,
+       "statement": 0.007924709003418684,
+       "public_coeffs": 0.044768135994672775,
+       "sumcheck_checks": 0.03463597106747329,
+       "openings": 0.19032809406053275,
+       "total": 0.9387391009368002
+      },
+      "peak_rss_mb": 798.234375,
+      "rejected_malformed": true,
+      "process_wall_s": 4.8186189129482955
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 2560,
+    "m": 5120,
+    "error_bits": 6,
+    "rows": 9248,
+    "layout": {
+     "d": 4096,
+     "n": 2560,
+     "m": 5120,
+     "rows": 9248,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 60608,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 61339,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7851319,
+    "table_entries": 8388608,
+    "backend": "gpu",
+    "threads": 16,
+    "keygen_s": 1.3885920769535005,
+    "prover_s": {
+     "witness": 0.7851109800394624,
+     "statement": 0.007292659021914005,
+     "commit": 1.1183301000855863,
+     "public_coeffs": 0.1308674969477579,
+     "sumcheck": 0.6917751369765028,
+     "self_check": 0.03545654099434614,
+     "openings": 1.2448923339834437,
+     "total": 4.044950396986678
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 9543968,
+    "peak_rss_mb_after_keygen": 933.359375,
+    "peak_rss_mb": 2318.921875,
+    "gpu": {
+     "pool_total_bytes": 1307324928,
+     "pool_limit_bytes": 21474836480
+    },
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16942080,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 11.636534727993421,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0043204500107094646,
+       "expand_masks": 0.654950036900118,
+       "statement": 0.00818130699917674,
+       "public_coeffs": 2.364889843040146,
+       "sumcheck_checks": 0.03550770797301084,
+       "openings": 0.19211901701055467,
+       "total": 3.2610071160597727
+      },
+      "peak_rss_mb": 797.4921875,
+      "rejected_malformed": true,
+      "process_wall_s": 16.618092864984646
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005502126063220203,
+       "expand_masks": 0.6597024779766798,
+       "statement": 0.007944648037664592,
+       "public_coeffs": 0.08897907298523933,
+       "sumcheck_checks": 0.035326484008692205,
+       "openings": 0.1901371009880677,
+       "total": 0.9889327969867736
+      },
+      "peak_rss_mb": 791.953125,
+      "rejected_malformed": true,
+      "process_wall_s": 5.065707992995158
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.0050239169504493475,
+       "expand_masks": 0.6531366700073704,
+       "statement": 0.007931352010928094,
+       "public_coeffs": 0.045073034008964896,
+       "sumcheck_checks": 0.03461490897461772,
+       "openings": 0.19033991999458522,
+       "total": 0.9370995539939031
+      },
+      "peak_rss_mb": 792.4453125,
+      "rejected_malformed": true,
+      "process_wall_s": 4.872712388983928
+     },
+     {
+      "backend": "gpu",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00399379909504205,
+       "expand_masks": 0.6525392750045285,
+       "statement": 0.007767640985548496,
+       "public_coeffs": 0.1393050659680739,
+       "sumcheck_checks": 0.035219929995946586,
+       "openings": 0.19013674394227564,
+       "total": 1.0299972409848124
+      },
+      "peak_rss_mb": 1249.63671875,
+      "rejected_malformed": true,
+      "process_wall_s": 6.873844575020485
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 5,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 5,
+     "wb": 8,
+     "nlm": 57504,
+     "n_misc": 90391,
+     "nm": 707,
+     "nlr": 58211,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7450903,
+    "table_entries": 8388608,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 1.9462940730154514,
+    "prover_s": {
+     "witness": 0.8898432709975168,
+     "statement": 0.00834793399553746,
+     "commit": 32.15435000695288,
+     "public_coeffs": 1.7219486610265449,
+     "sumcheck": 10.586101512075402,
+     "self_check": 0.0338421220658347,
+     "openings": 0.9212366889696568,
+     "total": 46.33209141297266
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1175.19921875,
+    "peak_rss_mb": 2257.984375,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 16,
+     "w_bound": 128,
+     "noise_max": 8487424,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 97.11848021799233,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006040188949555159,
+       "expand_masks": 0.8933015839429572,
+       "statement": 0.009215872967615724,
+       "public_coeffs": 3.13011058291886,
+       "sumcheck_checks": 0.03458885999862105,
+       "openings": 0.1912932210834697,
+       "total": 4.265578063088469
+      },
+      "peak_rss_mb": 987.64453125,
+      "rejected_malformed": true,
+      "process_wall_s": 21.57150066399481
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00490765692666173,
+       "expand_masks": 0.8735086809610948,
+       "statement": 0.008607026073150337,
+       "public_coeffs": 0.09636430500540882,
+       "sumcheck_checks": 0.03395763097796589,
+       "openings": 0.18944389699026942,
+       "total": 1.207818099996075
+      },
+      "peak_rss_mb": 988.61328125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.303998186951503
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.007039638003334403,
+       "expand_masks": 0.8763692460488528,
+       "statement": 0.008666189038194716,
+       "public_coeffs": 0.05072905297856778,
+       "sumcheck_checks": 0.033838956034742296,
+       "openings": 0.1884594769217074,
+       "total": 1.1664082580246031
+      },
+      "peak_rss_mb": 983.01953125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.031883045914583
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 5,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 5,
+     "wb": 8,
+     "nlm": 57504,
+     "n_misc": 90391,
+     "nm": 707,
+     "nlr": 58211,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7450903,
+    "table_entries": 8388608,
+    "backend": "native",
+    "threads": 16,
+    "keygen_s": 1.955827540019527,
+    "prover_s": {
+     "witness": 1.0668165399692953,
+     "statement": 0.008670878014527261,
+     "commit": 3.7379909289302304,
+     "public_coeffs": 0.0462411850458011,
+     "sumcheck": 4.537911608000286,
+     "self_check": 0.03465351404156536,
+     "openings": 1.3122381339780986,
+     "total": 10.852364982943982
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1175.21484375,
+    "peak_rss_mb": 2204.75,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 16,
+     "w_bound": 128,
+     "noise_max": 8487424,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 24.547579125035554,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.00624153099488467,
+       "expand_masks": 0.8705640350235626,
+       "statement": 0.008737744996324182,
+       "public_coeffs": 3.20898178499192,
+       "sumcheck_checks": 0.03471526107750833,
+       "openings": 0.19625719403848052,
+       "total": 4.326533338055015
+      },
+      "peak_rss_mb": 987.4453125,
+      "rejected_malformed": true,
+      "process_wall_s": 21.653933544061147
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.005876056966371834,
+       "expand_masks": 0.8687033980386332,
+       "statement": 0.008551781065762043,
+       "public_coeffs": 0.10381047509144992,
+       "sumcheck_checks": 0.0338429429102689,
+       "openings": 0.1911163249751553,
+       "total": 1.212962897028774
+      },
+      "peak_rss_mb": 987.80078125,
+      "rejected_malformed": true,
+      "process_wall_s": 6.326745845028199
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.00735552900005132,
+       "expand_masks": 0.872532906010747,
+       "statement": 0.008635531063191593,
+       "public_coeffs": 0.049231015029363334,
+       "sumcheck_checks": 0.03384558798279613,
+       "openings": 0.19187417498324066,
+       "total": 1.1646622399566695
+      },
+      "peak_rss_mb": 984.91796875,
+      "rejected_malformed": true,
+      "process_wall_s": 6.052274796995334
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 5,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 5,
+     "wb": 8,
+     "nlm": 57504,
+     "n_misc": 90391,
+     "nm": 707,
+     "nlr": 58211,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7450903,
+    "table_entries": 8388608,
+    "backend": "gpu",
+    "threads": 16,
+    "keygen_s": 1.9114393671043217,
+    "prover_s": {
+     "witness": 0.9907398489303887,
+     "statement": 0.008760327007621527,
+     "commit": 1.0925256260670722,
+     "public_coeffs": 0.14309022994711995,
+     "sumcheck": 0.6995355429826304,
+     "self_check": 0.0343002820154652,
+     "openings": 1.2592890929663554,
+     "total": 4.258865926996805
+    },
+    "prover_reps": 2,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1176.4453125,
+    "peak_rss_mb": 2411.08203125,
+    "gpu": {
+     "pool_total_bytes": 1307324928,
+     "pool_limit_bytes": 21474836480
+    },
+    "proven_bounds": {
+     "error_bound": 16,
+     "w_bound": 128,
+     "noise_max": 8487424,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 13.764213614049368,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006030961056239903,
+       "expand_masks": 0.8723989719292149,
+       "statement": 0.00868600606918335,
+       "public_coeffs": 3.1277151899412274,
+       "sumcheck_checks": 0.03436556598171592,
+       "openings": 0.1936149139655754,
+       "total": 4.243797812960111
+      },
+      "peak_rss_mb": 987.3203125,
+      "rejected_malformed": true,
+      "process_wall_s": 22.03088602097705
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.006036181002855301,
+       "expand_masks": 0.8808442200534046,
+       "statement": 0.008614892023615539,
+       "public_coeffs": 0.0973387360572815,
+       "sumcheck_checks": 0.03450266702566296,
+       "openings": 0.18952146405354142,
+       "total": 1.2179059310583398
+      },
+      "peak_rss_mb": 986.171875,
+      "rejected_malformed": true,
+      "process_wall_s": 6.29344699496869
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.007069534971378744,
+       "expand_masks": 0.8689073259010911,
+       "statement": 0.008669534930959344,
+       "public_coeffs": 0.05064750800374895,
+       "sumcheck_checks": 0.033704119035974145,
+       "openings": 0.1875204120296985,
+       "total": 1.157742801005952
+      },
+      "peak_rss_mb": 983.046875,
+      "rejected_malformed": true,
+      "process_wall_s": 5.9875375049887225
+     },
+     {
+      "backend": "gpu",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0053651060443371534,
+       "expand_masks": 0.867281727027148,
+       "statement": 0.010122425970621407,
+       "public_coeffs": 0.1670514140278101,
+       "sumcheck_checks": 0.034940939978696406,
+       "openings": 0.19346746301744133,
+       "total": 1.2793529310729355
+      },
+      "peak_rss_mb": 1441.0703125,
+      "rejected_malformed": true,
+      "process_wall_s": 8.32162323303055
+     }
+    ]
+   }
+  ],
+  "note": "GPU pod shared with other jobs (load average about 9 of 128 threads); one A100 80 GB, CuPy memory pool capped at 20 GiB"
+ },
+ "laptop": {
+  "date": "2026-12-15 22:32:36 UTC",
+  "machine": "ms-a2",
+  "cpu": "AMD Ryzen 9 8945HX with Radeon Graphics",
+  "cpu_threads": 32,
+  "numpy": "2.3.5",
+  "python": "3.14.4",
+  "params": {
+   "blowup": 4,
+   "queries": 241,
+   "error_bits": 6
+  },
+  "runs": [
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 67776,
+     "n_misc": 100663,
+     "nm": 787,
+     "nlr": 68563,
+     "nl": 131072,
+     "kh": 17,
+     "k": 24,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8775991,
+    "table_entries": 16777216,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 2.034029854054097,
+    "prover_s": {
+     "witness": 1.4603943839902058,
+     "statement": 0.006404739979188889,
+     "commit": 26.720844617986586,
+     "public_coeffs": 2.175564098986797,
+     "sumcheck": 12.152318551030476,
+     "self_check": 0.02436896099243313,
+     "openings": 2.077432860969566,
+     "total": 44.634557935991324
+    },
+    "prover_reps": 1,
+    "proof_bytes": 2315284,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1536,
+     "scalars": 48,
+     "opening_table": 2197680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1030.71875,
+    "peak_rss_mb": 2886.76953125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16974848,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 46.78688509500353,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0049535249709151685,
+       "expand_masks": 0.6125222980044782,
+       "statement": 0.011236999998800457,
+       "public_coeffs": 2.1819188370136544,
+       "sumcheck_checks": 0.021786366996821016,
+       "openings": 0.23840699798893183,
+       "total": 3.0719469849718735
+      },
+      "peak_rss_mb": 852.7578125,
+      "rejected_malformed": true,
+      "process_wall_s": 16.603609494981356
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0027243189979344606,
+       "expand_masks": 0.5853808380197734,
+       "statement": 0.0063239699811674654,
+       "public_coeffs": 0.06227273598778993,
+       "sumcheck_checks": 0.020300937991123646,
+       "openings": 0.17960089398548007,
+       "total": 0.8576437630108558
+      },
+      "peak_rss_mb": 853.0390625,
+      "rejected_malformed": true,
+      "process_wall_s": 4.250200807990041
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.0021757360082119703,
+       "expand_masks": 0.5865569899906404,
+       "statement": 0.006363753986079246,
+       "public_coeffs": 0.026577578973956406,
+       "sumcheck_checks": 0.0201678600278683,
+       "openings": 0.16276446502888575,
+       "total": 0.8056473949691281
+      },
+      "peak_rss_mb": 852.7890625,
+      "rejected_malformed": true,
+      "process_wall_s": 3.974492378998548
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 3072,
+    "m": 6144,
+    "error_bits": 6,
+    "rows": 10272,
+    "layout": {
+     "d": 4096,
+     "n": 3072,
+     "m": 6144,
+     "rows": 10272,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 67776,
+     "n_misc": 100663,
+     "nm": 787,
+     "nlr": 68563,
+     "nl": 131072,
+     "kh": 17,
+     "k": 24,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 8775991,
+    "table_entries": 16777216,
+    "backend": "native",
+    "threads": 8,
+    "keygen_s": 2.136199588945601,
+    "prover_s": {
+     "witness": 1.438733731978573,
+     "statement": 0.006306724972091615,
+     "commit": 16.045205011963844,
+     "public_coeffs": 0.02928641898324713,
+     "sumcheck": 5.235895607038401,
+     "self_check": 0.025698771991301328,
+     "openings": 2.698334406944923,
+     "total": 25.65390217397362
+    },
+    "prover_reps": 1,
+    "proof_bytes": 2315284,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1536,
+     "scalars": 48,
+     "opening_table": 2197680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 10600736,
+    "peak_rss_mb_after_keygen": 1031.23828125,
+    "peak_rss_mb": 2872.8984375,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16974848,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 27.955349277995992,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.003703233029227704,
+       "expand_masks": 0.6523125740350224,
+       "statement": 0.007097229012288153,
+       "public_coeffs": 2.8008893340011127,
+       "sumcheck_checks": 0.025299686996731907,
+       "openings": 0.2656228599953465,
+       "total": 3.756108033005148
+      },
+      "peak_rss_mb": 852.73046875,
+      "rejected_malformed": true,
+      "process_wall_s": 18.532034852018114
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.002650540031027049,
+       "expand_masks": 0.6435557419899851,
+       "statement": 0.00826418399810791,
+       "public_coeffs": 0.06911800301168114,
+       "sumcheck_checks": 0.025382320978678763,
+       "openings": 0.25509926496306434,
+       "total": 1.005404924042523
+      },
+      "peak_rss_mb": 853.0859375,
+      "rejected_malformed": true,
+      "process_wall_s": 4.678359341982286
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.0033595829736441374,
+       "expand_masks": 0.6697073579998687,
+       "statement": 0.007280129007995129,
+       "public_coeffs": 0.03896936698583886,
+       "sumcheck_checks": 0.02441277401521802,
+       "openings": 0.23515189299359918,
+       "total": 0.9802757640136406
+      },
+      "peak_rss_mb": 852.5703125,
+      "rejected_malformed": true,
+      "process_wall_s": 4.581875309988391
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 2560,
+    "m": 5120,
+    "error_bits": 6,
+    "rows": 9248,
+    "layout": {
+     "d": 4096,
+     "n": 2560,
+     "m": 5120,
+     "rows": 9248,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 60608,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 61339,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7851319,
+    "table_entries": 8388608,
+    "backend": "numpy",
+    "threads": 1,
+    "keygen_s": 1.5689350289758295,
+    "prover_s": {
+     "witness": 1.1459202530095354,
+     "statement": 0.006976405973546207,
+     "commit": 13.511049249966163,
+     "public_coeffs": 1.8793510429677553,
+     "sumcheck": 10.993677842023317,
+     "self_check": 0.02314981899689883,
+     "openings": 1.4351577449706383,
+     "total": 29.00858727400191
+    },
+    "prover_reps": 1,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 9543968,
+    "peak_rss_mb_after_keygen": 788.234375,
+    "peak_rss_mb": 2101.9375,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16942080,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 30.70333287300309,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0033070750068873167,
+       "expand_masks": 0.48859244299819693,
+       "statement": 0.007036508002784103,
+       "public_coeffs": 1.90935657301452,
+       "sumcheck_checks": 0.020016808004584163,
+       "openings": 0.10346113494597375,
+       "total": 2.5324267760151997
+      },
+      "peak_rss_mb": 647.63671875,
+      "rejected_malformed": true,
+      "process_wall_s": 13.279767847969197
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0046528439852409065,
+       "expand_masks": 0.4617437990382314,
+       "statement": 0.010563753952737898,
+       "public_coeffs": 0.0489042840199545,
+       "sumcheck_checks": 0.019642901024781168,
+       "openings": 0.11872439098078758,
+       "total": 0.6651781750260852
+      },
+      "peak_rss_mb": 648.015625,
+      "rejected_malformed": true,
+      "process_wall_s": 3.2236769080045633
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.002558480016887188,
+       "expand_masks": 0.4413677909760736,
+       "statement": 0.005634765024296939,
+       "public_coeffs": 0.022842726029921323,
+       "sumcheck_checks": 0.01657492102822289,
+       "openings": 0.09733887098263949,
+       "total": 0.5872962480061688
+      },
+      "peak_rss_mb": 648.2890625,
+      "rejected_malformed": true,
+      "process_wall_s": 2.9969669179990888
+     }
+    ]
+   },
+   {
+    "d": 4096,
+    "n": 2560,
+    "m": 5120,
+    "error_bits": 6,
+    "rows": 9248,
+    "layout": {
+     "d": 4096,
+     "n": 2560,
+     "m": 5120,
+     "rows": 9248,
+     "guard": 8,
+     "eb": 6,
+     "wb": 8,
+     "nlm": 60608,
+     "n_misc": 93495,
+     "nm": 731,
+     "nlr": 61339,
+     "nl": 65536,
+     "kh": 16,
+     "k": 23,
+     "m1": 9,
+     "q_len": 128,
+     "kq": 8
+    },
+    "witness_bits": 7851319,
+    "table_entries": 8388608,
+    "backend": "native",
+    "threads": 8,
+    "keygen_s": 1.592455126985442,
+    "prover_s": {
+     "witness": 1.1694106169743463,
+     "statement": 0.007228305970784277,
+     "commit": 4.2572935709613375,
+     "public_coeffs": 0.03168059297604486,
+     "sumcheck": 3.6877714790171012,
+     "self_check": 0.020156658021733165,
+     "openings": 1.045822529005818,
+     "total": 10.31054444302572
+    },
+    "prover_reps": 1,
+    "proof_bytes": 1783220,
+    "proof_breakdown": {
+     "commitments": 84,
+     "sumcheck_rounds": 1472,
+     "scalars": 48,
+     "opening_table": 1665680,
+     "opening_mask_poly": 115936
+    },
+    "public_key_bytes": 9543968,
+    "peak_rss_mb_after_keygen": 787.9296875,
+    "peak_rss_mb": 2044.61328125,
+    "gpu": null,
+    "proven_bounds": {
+     "error_bound": 32,
+     "w_bound": 128,
+     "noise_max": 16942080,
+     "score_max": 67108864,
+     "noise_ok": true,
+     "score_ok": true
+    },
+    "process_wall_s": 12.021763464028481,
+    "verifiers": [
+     {
+      "backend": "numpy",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.0025623870315030217,
+       "expand_masks": 0.4509989569778554,
+       "statement": 0.005768424016423523,
+       "public_coeffs": 1.6156879210029729,
+       "sumcheck_checks": 0.018601568997837603,
+       "openings": 0.09894246002659202,
+       "total": 2.1934262000140734
+      },
+      "peak_rss_mb": 647.796875,
+      "rejected_malformed": true,
+      "process_wall_s": 11.92704658099683
+     },
+     {
+      "backend": "native",
+      "threads": 1,
+      "verifier_s": {
+       "receive_key": 0.002701776975300163,
+       "expand_masks": 0.4916048289742321,
+       "statement": 0.0068848360097035766,
+       "public_coeffs": 0.05603705201065168,
+       "sumcheck_checks": 0.0188307169592008,
+       "openings": 0.11367389396764338,
+       "total": 0.6905842099804431
+      },
+      "peak_rss_mb": 648.14453125,
+      "rejected_malformed": true,
+      "process_wall_s": 3.4090214800089598
+     },
+     {
+      "backend": "native",
+      "threads": 8,
+      "verifier_s": {
+       "receive_key": 0.003854395996313542,
+       "expand_masks": 0.4918883179780096,
+       "statement": 0.006832166982349008,
+       "public_coeffs": 0.031309249985497445,
+       "sumcheck_checks": 0.018036564986687154,
+       "openings": 0.12607274996116757,
+       "total": 0.6790640739491209
+      },
+      "peak_rss_mb": 647.31640625,
+      "rejected_malformed": true,
+      "process_wall_s": 3.2855949330260046
+     }
+    ]
+   }
+  ],
+  "note": "laptop shared with other jobs; row 2 (native, d=4096, n=3072) re-measured at 2026-12-15 22:46:16 UTC because the first measurement overlapped with another run"
+ }
+}
