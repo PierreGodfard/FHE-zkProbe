@@ -1,4 +1,4 @@
-# zkProbes
+# FHE-zkProbes
 
 **Write-up:** [How feasible are FHE probes? A first prototype and cost comparison](https://docs.google.com/document/d/1GZU4ilgVwQG9lmSN9sGMwpAHmdAJ6pC-r0LlkzNo044/edit?usp=drivesdk) (Google Doc). Comments on it are welcome.
 
